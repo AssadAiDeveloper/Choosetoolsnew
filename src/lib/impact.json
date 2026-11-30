@@ -1,0 +1,42 @@
+{
+  "verified": false,
+  "status": {
+    "en": "to be confirmed",
+    "ar": "للتأكيد",
+    "de": "noch zu bestätigen",
+    "es": "por confirmar",
+    "fr": "à confirmer",
+    "hi": "पुष्टि की जानी है",
+    "id": "masih perlu dikonfirmasi",
+    "nl": "nog te bevestigen",
+    "pt": "por confirmar",
+    "ru": "требует подтверждения",
+    "tr": "doğrulanacak"
+  },
+  "causes": [
+    {
+      "key": "trees",
+      "icon": "tree",
+      "value": null,
+      "homeLabelKey": "impact1t",
+      "homeDescKey": "impact1d",
+      "donateDescKey": "causes.trees.desc"
+    },
+    {
+      "key": "water",
+      "icon": "droplet",
+      "value": null,
+      "homeLabelKey": "impact2t",
+      "homeDescKey": "impact2d",
+      "donateDescKey": "causes.water.desc"
+    },
+    {
+      "key": "orphans",
+      "icon": "hand",
+      "value": null,
+      "homeLabelKey": "impact3t",
+      "homeDescKey": "impact3d",
+      "donateDescKey": "causes.orphans.desc"
+    }
+  ]
+}

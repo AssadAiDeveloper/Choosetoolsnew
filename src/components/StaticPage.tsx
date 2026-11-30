@@ -56,7 +56,13 @@ export async function staticPageMetadata(
 export async function StaticPage({ locale, page }: { locale: string; page: PageSlug }) {
   setRequestLocale(locale);
   const t = await getTranslations("pages");
-  const body = t.raw(`${page}.body`) as string[];
+  // Privacy copy source: messages/<locale>.json → pages.privacy.body. If
+  // analytics or advertising is ever introduced, a consent mechanism must be
+  // added before it runs and this copy must be updated to describe it.
+  const body = (t.raw(`${page}.body`) as string[]).map((paragraph) =>
+    paragraph.replace(/ChooseTools/g, OPERATOR.displayName)
+  );
+  const impactStatus = impact.status[locale as keyof typeof impact.status] ?? impact.status.en;
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-12">
@@ -81,6 +87,9 @@ export async function StaticPage({ locale, page }: { locale: string; page: PageS
             <p key={i} className="leading-relaxed text-ink-soft">{paragraph}</p>
           );
         })}
+        {page === "about" && (
+          <p className="leading-relaxed text-ink-soft">{impactStatus}</p>
+        )}
       </div>
     </article>
   );

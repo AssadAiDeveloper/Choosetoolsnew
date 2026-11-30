@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Get your tasks done privately — and make an impact in the world.",
     "heroSub": [
-      "A completely safe, free platform to process your files right in your browser. Your use of the tools directly contributes to planting trees, digging wells, and caring for orphans."
+      "A safe, free platform to process your files in your browser. Cause-specific figures are to be confirmed."
     ],
     "search": "Search tools… (e.g. merge PDF)",
     "noResults": "No tool matches your search.",
@@ -1220,12 +1220,11 @@
         "- Privacy. A file that is never transmitted cannot be leaked, logged or retained by anyone.",
         "- Speed. No upload or download time — even large files process instantly.",
         "- No hidden limits. No size caps, no daily quotas, no watermarks pushing you toward a paid plan.",
-        "## Languages",
-        "The platform is available in 11 languages. All explanations are written by people, not machine-translated. Arabic-specific tools — like tashkeel removal, Hijri date conversion and tafqit — are built for Arabic users, not adapted from English.",
+        "The platform is available in 11 languages. English source text is written by our team; other languages are translated with automated tools and improved over time as native reviews are completed — some pages have not been reviewed by a native speaker yet. Arabic-specific tools — like tashkeel removal, Hijri date conversion and tafqit — are built for Arabic users, not adapted from English.",
         "## Who is behind it",
-        "ChooseTools is built and maintained by hoursmedia. New tools ship regularly; if one is missing, we would like to hear about it.",
+        "ChooseTools is built and maintained by ChooseTools. New tools ship regularly; if one is missing, we would like to hear about it.",
         "## Give back",
-        "Running this project takes real time and resources. If it has helped you, consider supporting the causes on our Donate page: plant trees, bring clean water to communities and care for orphans worldwide."
+        "Running this project takes real time and resources. If it has helped you, you can support the causes on our Donate page; specific figures are to be confirmed."
       ]
     },
     "contact": {

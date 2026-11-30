@@ -4,6 +4,7 @@ import { routing } from "@/i18n/routing";
 import { ogImage, ogLocale } from "@/i18n/og";
 import { SITE_NAME, SITE_URL } from "@/lib/tools";
 import { DONATE_ORGS, SUPPORT_URL } from "@/lib/donate";
+import impact from "@/lib/impact.json";
 
 type Cause = keyof typeof DONATE_ORGS;
 
@@ -57,7 +58,10 @@ export default async function DonatePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("pages.donate");
-  const causes: Cause[] = ["trees", "water", "orphans"];
+  // Single source of truth: the same ordered cause list drives the home-page
+  // impact cards and this page (see src/lib/impact.json + check-impact-claims).
+  const causes = impact.causes;
+  const status = impact.status[locale as keyof typeof impact.status] ?? impact.status.en;
   const intro = t.raw("intro") as string[];
   const supportUrl = SUPPORT_URL || undefined;
 
@@ -73,14 +77,15 @@ export default async function DonatePage({
       <p className="mt-6 rounded-lg border border-line bg-surface p-4 text-sm leading-relaxed text-ink-soft">
         {t("trustNote")}
       </p>
+      <p className="mt-2 text-sm text-ink-soft">{status}</p>
 
       <div className="mt-10 space-y-8">
         {causes.map((cause) => (
-          <section key={cause}>
-            <h2 className="text-xl font-semibold text-ink">{t(`causes.${cause}.title`)}</h2>
-            <p className="mt-2 leading-relaxed text-ink-soft">{t(`causes.${cause}.desc`)}</p>
+          <section key={cause.key}>
+            <h2 className="text-xl font-semibold text-ink">{t(`causes.${cause.key}.title`)}</h2>
+            <p className="mt-2 leading-relaxed text-ink-soft">{t(cause.donateDescKey)}</p>
             <ul className="mt-4 space-y-3">
-              {DONATE_ORGS[cause].map((org) => (
+              {DONATE_ORGS[cause.key as Cause].map((org) => (
                 <li
                   key={org.key}
                   className="flex items-center justify-between gap-4 rounded-lg border border-line bg-surface p-4"
