@@ -25,7 +25,7 @@
 | التوجيه الدائم | `middleware.ts` | `/en` و`/en/*` → **308** دائم (`slice(4)`)، وتعيين `Content-Language` لكل استجابة HTML، مع بقاء `createMiddleware(routing)` |
 | robots | `app/robots.ts` | يسمح بالزحف، يستبعد فقط `/*_rsc=*` |
 | JSON-LD أداة | `app/[locale]/[category]/[slug]/page.tsx` | `WebSite` + `WebApplication` (يحمل `inLanguage: locale`، `applicationCategory: UtilitiesApplication`، OS أي، Offer $0) + `FAQPage` + `BreadcrumbList` |
-| JSON-LD مقالة | `app/[locale]/blog/[slug]/page.tsx` | `Article` (`inLanguage` + `about` + headline + صورة + تواريخ + author=`hoursmedia`) + `FAQPage` + `BreadcrumbList` |
+| JSON-LD مقالة | `app/[locale]/blog/[slug]/page.tsx` | `Article` (`inLanguage` + `about` + headline + صورة + تواريخ + author=`ChooseTools`) + `FAQPage` + `BreadcrumbList` |
 | تحويلات سليمة | — | http→https **308** · www→بدون **308** · شرطة مائلة→بدون **308** · صفحات غير موجودة → 404 حقيقي |
 
 ---

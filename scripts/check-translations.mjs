@@ -38,6 +38,8 @@ const SAME_BY_DESIGN = new Set([
   "tool.orientation",
   "tool.portrait",
   "tool.marginPx",
+  "tool.privacyLabel", // "Privacy" is the same word in Dutch
+
   "pdfEditor.text",
   "pdfEditor.font",
   "cv.linkedin",
@@ -55,6 +57,18 @@ const SAME_BY_DESIGN = new Set([
   "breadcrumb.home",
   "pages.contact.title",
   "pages.contact.emailAddress",
+  // Technical names/loanwords used unchanged in several locales.
+  "toolUi.javascript",
+  "toolUi.slug",
+  "toolUi.filterSepia",
+  "toolUi.filterInvert",
+  "toolUi.filterContrast",
+  "toolUi.regex",
+  "toolUi.format",
+  "toolUi.binaryToText",
+  "toolUi.textToBinary",
+  "toolUi.term",
+  "toolUi.color",
 ]);
 
 const SAME_BY_DESIGN_PATTERN = /^pages\.donate\.orgs\.[^.]+\.name$/;
@@ -151,6 +165,64 @@ for (const locale of LOCALES) {
   if (localFailures === 0 && !missing.length && !extra.length) {
     console.log(`  ok   ${locale}: ${keys.length} keys, placeholders intact, no English fallbacks`);
   }
+}
+
+// ── Audit item 8: duplicate / untranslated page titles ──────────────────────
+// Fail the build when a tool/category title repeats inside one locale or is
+// copied verbatim from English (the audit found 2 Dutch duplicates and one
+// untranslated title each in Dutch, French and Portuguese).
+console.log("\nPage titles (duplicates / English copies)");
+const enRaw = JSON.parse(readFileSync(join(ROOT, "messages", "en.json"), "utf8"));
+const checkOk = (name, ok, detail) => {
+  if (ok) console.log(`  ok   ${name}`);
+  else fail(`${name}${detail ? ` — ${detail}` : ""}`);
+};
+const titleNames = (m) => [
+  ...Object.entries(m.categories || {}).map(([slug, v]) => ({ id: `category:${slug}`, name: v?.name })),
+  ...Object.entries(m.tools || {}).map(([slug, v]) => ({ id: `tool:${slug}`, name: v?.name })),
+].filter((x) => typeof x.name === "string" && x.name.trim());
+
+// Product/format names that are identical in every language by design.
+const TITLE_SAME_PATTERN = /^(base64|json|css|csv|xlsx|xml|html|pdf|jpg|png|webp|svg|qr|uuid|mt940|url|ip|ascii|sha|md5)$/i;
+
+function duplicateTitles(items) {
+  const seen = new Map();
+  const dup = [];
+  for (const { id, name } of items) {
+    const key = name.trim().toLocaleLowerCase();
+    if (seen.has(key)) dup.push(`${id} repeats ${seen.get(key)} ("${name}")`);
+    else seen.set(key, id);
+  }
+  return dup;
+}
+
+for (const locale of LOCALES) {
+  const m = JSON.parse(readFileSync(join(ROOT, "messages", `${locale}.json`), "utf8"));
+  const items = titleNames(m);
+  const dup = duplicateTitles(items);
+  checkOk(`${locale}: no duplicate tool/category titles`, dup.length === 0, dup.slice(0, 4).join("; "));
+
+  if (locale === "en") continue;
+  const copied = items
+    .filter(({ name, id }) => {
+      const slug = id.split(":")[1];
+      const source = enRaw.tools?.[slug]?.name ?? enRaw.categories?.[slug]?.name;
+      return typeof source === "string" && name === source && !TITLE_SAME_PATTERN.test(name);
+    })
+    .map(({ id, name }) => `${id} ("${name}")`);
+  checkOk(`${locale}: no tool/category title copied from English`, copied.length === 0, copied.slice(0, 4).join("; "));
+}
+
+// The two UI strings the audit saw in English on translated pages must stay keyed.
+for (const locale of LOCALES) {
+  const m = JSON.parse(readFileSync(join(ROOT, "messages", `${locale}.json`), "utf8"));
+  const keys = ["tool.dropTitle", "tool.dropSingle", "tool.readGuide"];
+  if (locale === "en") continue;
+  const missing = keys.filter((k) => typeof get(m, k) !== "string" || !get(m, k).trim());
+  checkOk(`${locale}: file-button and guide-link strings present`, missing.length === 0, missing.join(", "));
+}
+function get(obj, path) {
+  return path.split(".").reduce((o, k) => (o == null ? undefined : o[k]), obj);
 }
 
 if (failures > 0) {

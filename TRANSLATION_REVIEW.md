@@ -395,3 +395,283 @@ Code changes (no translation impact):
 ## Phase 4 (CV Builder) — honest copy
 - `tools.cv-builder.desc`, `.long`, `.faq1a` updated in en (source) to reflect the hidden text layer.
 - Other locales: not auto-translated; blog articles (all locales) still contain "ATS-friendly"/"ATS" claims and need native review + rewrite. Marked as follow-up.
+
+## Audit follow-up — redaction, about, privacy
+
+| Key | Language | Old | New | Status |
+| --- | --- | --- | --- | --- |
+| `tool.redactionSearchLabel` | ar | — | الكلمات المراد إخفاؤها | changed |
+| `tool.redactionPlaceholder` | ar | — | الاسم، رقم البطاقة، الهاتف ⏎ افصل بينها بفواصل أو أسطر جديدة | changed |
+| `tool.redactionCount` | ar | — | تم إخفاء {count} من الكلمات · {size} | changed |
+| `tool.redactionRasterNote` | ar | — | تُصدَّر الصفحات المُخفاة كصور: تُزال الكلمات المخفية، لكن بقية النص لن يكون قابلاً للبحث أو التحديد. | changed |
+| `tools.pdf-redaction.desc` | ar | اسودّ النص الحساس نهائياً في ملف PDF. | أخفِ الكلمات الحساسة في ملف PDF. تُصدَّر الصفحات كصور حتى تُزال الكلمات المخفية فعليًا. | changed |
+| `tools.pdf-redaction.long` | ar | اكتب الكلمات التي تريد إخفاءها فتجدها الأداة في كل الصفحات وترسم مربعات سوداء فوقها قبل التصدير. النص المزال لا يظهر في الملف الناتج. | اكتب الكلمات التي تريد إخفاءها ليجدها الأداة في كل الصفحات ويغطيها بالأسود. ثم تُصدَّر الصفحات كصور: تُزال الكلمات المخفية من الملف، لكن بقية النص لن يكون قابلًا للبحث أو التحديد. | changed |
+| `tools.pdf-redaction.faq1a` | ar | نعم. يُغطى النص المطابق بمستطيل أسود دائم في الملف المُصدَّر وليس مجرد إخفاء. | نعم. تُصدَّر الصفحات كصور، لذا لا توجد الكلمات المخفية في الملف إطلاقًا. لاحظ أن بقية النص غير قابل للتحديد أو البحث. | changed |
+| `tool.redactionSearchLabel` | de | — | Zu verbergende Wörter | changed |
+| `tool.redactionPlaceholder` | de | — | Name, Kartennummer, Telefon ⏎ durch Kommas oder Zeilen trennen | changed |
+| `tool.redactionCount` | de | — | {count} Begriffe geschwärzt · {size} | changed |
+| `tool.redactionRasterNote` | de | — | Geschwärzte Seiten werden als Bilder exportiert: Die verborgenen Wörter sind entfernt, der übrige Text ist jedoch nicht durchsuchbar oder auswählbar. | changed |
+| `tools.pdf-redaction.desc` | de | Sensiblen Text in Ihrer PDF dauerhaft schwärzen. | Sensible Wörter in einer PDF schwärzen. Die Seiten werden als Bilder exportiert, damit die verborgenen Wörter wirklich entfernt sind. | changed |
+| `tools.pdf-redaction.long` | de | Geben Sie die Wörter ein, die Sie verbergen möchten, und dieses Tool findet jedes Vorkommen auf allen Seiten und legt vor dem Export solide schwarze Kästchen darüber. Der entfernte Text erscheint nicht mehr in der Ausgabe. | Gib die Wörter ein, die du verbergen möchtest. Die Schwärzungen werden auf allen Seiten vorgenommen. Danach werden die Seiten als Bilder exportiert: Die verborgenen Wörter sind aus der Datei entfernt, der übrige Text ist aber nicht mehr durchsuchbar oder auswählbar. | changed |
+| `tools.pdf-redaction.faq1a` | de | Ja. Der passende Text wird in der exportierten Datei mit einem dauerhaften schwarzen Rechteck abgedeckt, nicht nur unsichtbar gemacht. | Ja. Die Seiten werden als Bilder gespeichert, daher sind die verborgenen Wörter gar nicht mehr in der Datei. Der restliche Text ist allerdings nicht auswählbar oder durchsuchbar. | changed |
+| `tool.redactionSearchLabel` | en | — | Words to hide | changed |
+| `tool.redactionPlaceholder` | en | — | name, card number, phone ⏎ separate with commas or lines | changed |
+| `tool.redactionCount` | en | — | {count} terms redacted · {size} | changed |
+| `tool.redactionRasterNote` | en | — | Redacted pages are exported as images: the hidden text is removed, but the rest of the page is not searchable or selectable. | changed |
+| `tools.pdf-redaction.desc` | en | Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export. | Hide sensitive words in a PDF. Pages are exported as images so the hidden text is really gone. | changed |
+| `tools.pdf-redaction.long` | en | Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export. The removed text no longer appears in the output. | Type the words you want hidden and this tool finds every occurrence across all pages and blacks them out. The pages are then exported as images: the hidden words are removed from the file, but the rest of the page is no longer searchable or selectable. | changed |
+| `tools.pdf-redaction.faq1a` | en | Yes. The matching text is covered with a permanent black rectangle in the exported file, not merely hidden. | Yes. Pages are exported as images, so the hidden words are not in the file at all. Note that the remaining text is not selectable or searchable. | changed |
+| `tool.redactionSearchLabel` | es | — | Palabras que ocultar | changed |
+| `tool.redactionPlaceholder` | es | — | nombre, número de tarjeta, teléfono ⏎ sepáralas con comas o líneas | changed |
+| `tool.redactionCount` | es | — | {count} términos ocultados · {size} | changed |
+| `tool.redactionRasterNote` | es | — | Las páginas redactadas se exportan como imágenes: el texto oculto se elimina, pero el resto de la página no se puede buscar ni seleccionar. | changed |
+| `tools.pdf-redaction.name` | es | Redacción PDF | Ocultación de datos en PDF | changed |
+| `tools.pdf-redaction.desc` | es | Oscurece permanentemente el texto sensible de tu PDF. | Oculta palabras sensibles en un PDF. Las páginas se exportan como imágenes para que el texto oculto desaparezca realmente. | changed |
+| `tools.pdf-redaction.long` | es | Escribe las palabras que quieres ocultar y esta herramienta encuentra todas sus apariciones en todas las páginas, pintando cajas negras sólidas sobre ellas antes de exportar. El texto eliminado ya no aparece en el resultado. | Escribe las palabras que quieres ocultar y la herramienta las tapa en todas las páginas. Después las páginas se exportan como imágenes: las palabras ocultas se eliminan del archivo, pero el resto del texto ya no se puede buscar ni seleccionar. | changed |
+| `tools.pdf-redaction.faq1a` | es | Sí. El texto coincidente se cubre con un rectángulo negro permanente en el archivo exportado, no solo se oculta. | Sí. Las páginas se exportan como imágenes, así que las palabras ocultas no están en el archivo. El texto restante no se puede seleccionar ni buscar. | changed |
+| `tool.redactionSearchLabel` | fr | — | Mots à masquer | changed |
+| `tool.redactionPlaceholder` | fr | — | nom, numéro de carte, téléphone ⏎ séparez-les par des virgules ou des retours à la ligne | changed |
+| `tool.redactionCount` | fr | — | {count} termes masqués · {size} | changed |
+| `tool.redactionRasterNote` | fr | — | Les pages masquées sont exportées sous forme d'images : le texte masqué est supprimé, mais le reste de la page n'est pas consultable ni sélectionnable. | changed |
+| `tools.pdf-redaction.name` | fr | Rédaction de PDF | Masquage de données dans un PDF | changed |
+| `tools.pdf-redaction.desc` | fr | Noircissez définitivement le texte sensible de votre PDF. | Masquez les mots sensibles dans un PDF. Les pages sont exportées en images pour que le texte masqué soit réellement supprimé. | changed |
+| `tools.pdf-redaction.long` | fr | Saisissez les mots à masquer et cet outil trouve chaque occurrence sur toutes les pages, peignant des boîtes noires pleines par-dessus avant l'export. Le texte supprimé n'apparaît plus dans la sortie. | Saisissez les mots à masquer : l'outil les cache sur toutes les pages. Les pages sont ensuite exportées en images : les mots masqués sont retirés du fichier, mais le reste du texte n'est plus consultable ni sélectionnable. | changed |
+| `tools.pdf-redaction.faq1a` | fr | Oui. Le texte correspondant est couvert d'un rectangle noir permanent dans le fichier exporté, pas simplement masqué. | Oui. Les pages sont enregistrées comme images, donc les mots masqués ne figurent plus dans le fichier. Le reste du texte n'est ni sélectionnable ni consultable. | changed |
+| `tool.redactionSearchLabel` | hi | — | छिपाने के लिए शब्द | changed |
+| `tool.redactionPlaceholder` | hi | — | नाम, कार्ड नंबर, फ़ोन ⏎ कॉमा या नई पंक्तियों से अलग करें | changed |
+| `tool.redactionCount` | hi | — | {count} शब्द छिपाए गए · {size} | changed |
+| `tool.redactionRasterNote` | hi | — | संपादित पृष्ठ छवियों के रूप में निर्यात किए जाते हैं: छिपा हुआ पाठ हटा दिया जाता है, लेकिन शेष पाठ खोजने या चुनने योग्य नहीं होता। | changed |
+| `tools.pdf-redaction.name` | hi | PDF संपादन-सेंसरिंग | PDF डेटा सेंसरिंग | changed |
+| `tools.pdf-redaction.desc` | hi | अपनी PDF में संवेदनशील टेक्स्ट को स्थायी रूप से काला करें। | PDF में संवेदनशील शब्द छिपाएँ। पृष्ठ छवियों के रूप में निर्यात होते हैं ताकि छिपा पाठ वास्तव में हट जाए। | changed |
+| `tools.pdf-redaction.long` | hi | जिन शब्दों को आप छिपाना चाहते हैं उन्हें टाइप करें और यह टूल सभी पृष्ठों पर हर उपस्थिति ढूँढता है, निर्यात से पहले उन पर ठोस काले बॉक्स चित्रित करता है। हटाया गया टेक्स्ट अब आउटपुट में नहीं दिखता। | जिन शब्दों को छिपाना है वे लिखें; टूल उन्हें सभी पृष्ठों पर ढक देगा। फिर पृष्ठ छवियों के रूप में निर्यात होते हैं: छिपे शब्द फ़ाइल से हट जाते हैं, लेकिन शेष पाठ खोजने या चुनने योग्य नहीं रहता। | changed |
+| `tools.pdf-redaction.faq1a` | hi | हाँ। मिलान टेक्स्ट निर्यात की गई फ़ाइल में स्थायी काले आयत से ढक दिया जाता है, केवल छिपाया नहीं जाता। | हाँ। पृष्ठ छवियों के रूप में सहेजे जाते हैं, इसलिए छिपे शब्द फ़ाइल में नहीं होते। शेष पाठ चुनने या खोजने योग्य नहीं होता। | changed |
+| `tool.redactionSearchLabel` | id | — | Kata yang disembunyikan | changed |
+| `tool.redactionPlaceholder` | id | — | nama, nomor kartu, telepon ⏎ pisahkan dengan koma atau baris baru | changed |
+| `tool.redactionCount` | id | — | {count} kata disembunyikan · {size} | changed |
+| `tool.redactionRasterNote` | id | — | Halaman yang disunting diekspor sebagai gambar: teks yang disembunyikan dihapus, tetapi bagian lain halaman tidak dapat dicari atau dipilih. | changed |
+| `tools.pdf-redaction.name` | id | Redaksi PDF | Penyembunyian data dalam PDF | changed |
+| `tools.pdf-redaction.desc` | id | Hitungam teks sensitif secara permanen dalam PDF Anda. | Sembunyikan kata sensitif dalam PDF. Halaman diekspor sebagai gambar agar teks yang disembunyikan benar-benar hilang. | changed |
+| `tools.pdf-redaction.long` | id | Ketik kata-kata yang ingin disembunyikan dan alat ini menemukan setiap kemunculannya di semua halaman, mengecat kotak hitam pejal di atasnya sebelum Anda mengekspor. Teks yang dihapus tidak lagi muncul di keluaran. | Ketik kata yang ingin disembunyikan; alat ini menutupinya di semua halaman. Halaman lalu diekspor sebagai gambar: kata yang disembunyikan dihapus dari berkas, tetapi bagian lain tidak dapat dicari atau dipilih. | changed |
+| `tools.pdf-redaction.faq1a` | id | Ya. Teks yang cocok ditutup dengan persegi panjang hitam permanen di berkas yang diekspor, bukan sekadar disembunyikan. | Ya. Halaman disimpan sebagai gambar, jadi kata yang disembunyikan tidak ada lagi dalam berkas. Teks lainnya tidak dapat dipilih atau dicari. | changed |
+| `tool.redactionSearchLabel` | nl | — | Woorden die je wilt verbergen | changed |
+| `tool.redactionPlaceholder` | nl | — | naam, kaartnummer, telefoon ⏎ scheid met komma's of nieuwe regels | changed |
+| `tool.redactionCount` | nl | — | {count} termen zwart gemaakt · {size} | changed |
+| `tool.redactionRasterNote` | nl | — | Zwart gemaakte pagina's worden als afbeeldingen geëxporteerd: de verborgen tekst is verwijderd, maar de rest van de pagina is niet doorzoekbaar of selecteerbaar. | changed |
+| `tools.pdf-redaction.name` | nl | PDF-redactie | PDF-gegevens zwart maken | changed |
+| `tools.pdf-redaction.desc` | nl | Maak gevoelige tekst in je PDF permanent zwart. | Verberg gevoelige woorden in een PDF. Pagina's worden als afbeeldingen geëxporteerd, zodat de verborgen tekst echt verdwijnt. | changed |
+| `tools.pdf-redaction.long` | nl | Typ de woorden die je wilt verbergen en deze tool vindt elk voorkomen op alle pagina's, waarmee er vóór het exporteren effen zwarte vakken overheen worden geverfd. De verwijderde tekst verschijnt niet meer in de uitvoer. | Typ de woorden die je wilt verbergen; de tool zwart ze op alle pagina's. Daarna worden de pagina's als afbeeldingen geëxporteerd: de verborgen woorden zijn uit het bestand verwijderd, maar de rest van de tekst is niet meer doorzoekbaar of selecteerbaar. | changed |
+| `tools.pdf-redaction.faq1a` | nl | Ja. De overeenkomende tekst wordt in het geëxporteerde bestand bedekt met een permanent zwarte rechthoek, niet slechts verborgen. | Ja. De pagina's worden als afbeeldingen opgeslagen, dus de verborgen woorden staan niet meer in het bestand. De resterende tekst is niet selecteerbaar of doorzoekbaar. | changed |
+| `tool.redactionSearchLabel` | pt | — | Palavras a ocultar | changed |
+| `tool.redactionPlaceholder` | pt | — | nome, número do cartão, telefone ⏎ separe por vírgulas ou linhas | changed |
+| `tool.redactionCount` | pt | — | {count} termos ocultados · {size} | changed |
+| `tool.redactionRasterNote` | pt | — | As páginas ocultadas são exportadas como imagens: o texto ocultado é removido, mas o restante da página não pode ser pesquisado nem selecionado. | changed |
+| `tools.pdf-redaction.name` | pt | Redação de PDF | Ocultação de dados em PDF | changed |
+| `tools.pdf-redaction.desc` | pt | Apague permanentemente texto sensível no seu PDF. | Oculte palavras sensíveis num PDF. As páginas são exportadas como imagens para que o texto ocultado seja realmente removido. | changed |
+| `tools.pdf-redaction.long` | pt | Escreva as palavras que quer ocultar e esta ferramenta encontra cada ocorrência em todas as páginas, pintando caixas pretas sólidas por cima antes de exportar. O texto removido deixa de aparecer na saída. | Escreva as palavras que pretende ocultar; a ferramenta tapa-as em todas as páginas. Em seguida as páginas são exportadas como imagens: as palavras ocultadas são removidas do ficheiro, mas o restante texto deixa de ser pesquisável ou selecionável. | changed |
+| `tools.pdf-redaction.faq1a` | pt | Sim. O texto correspondente é coberto com um retângulo preto permanente no ficheiro exportado, não apenas oculto. | Sim. As páginas são guardadas como imagens, pelo que as palavras ocultadas já não estão no ficheiro. O texto restante não é selecionável nem pesquisável. | changed |
+| `tool.redactionSearchLabel` | ru | — | Слова, которые нужно скрыть | changed |
+| `tool.redactionPlaceholder` | ru | — | имя, номер карты, телефон ⏎ разделяйте запятыми или переводами строк | changed |
+| `tool.redactionCount` | ru | — | Скрыто терминов: {count} · {size} | changed |
+| `tool.redactionRasterNote` | ru | — | Отредактированные страницы экспортируются как изображения: скрытый текст удалён, но остальной текст нельзя искать или выделять. | changed |
+| `tools.pdf-redaction.name` | ru | Редактирование PDF (зачернение) | Зачернение данных в PDF | changed |
+| `tools.pdf-redaction.desc` | ru | Окончательно зачёркивайте чувствительный текст в вашем PDF. | Скройте конфиденциальные слова в PDF. Страницы экспортируются как изображения, поэтому скрытый текст действительно удаляется. | changed |
+| `tools.pdf-redaction.long` | ru | Введите слова, которые нужно скрыть, и этот инструмент найдёт все их вхождения на всех страницах, рисуя поверх них сплошные чёрные прямоугольники до экспорта. Удалённый текст больше не появляется в выходном файле. | Введите слова, которые нужно скрыть: инструмент закроет их на всех страницах. Затем страницы экспортируются как изображения: скрытые слова удаляются из файла, но остальной текст больше нельзя искать или выделять. | changed |
+| `tools.pdf-redaction.faq1a` | ru | Да. Соответствующий текст закрывается постоянным чёрным прямоугольником в экспортированном файле, а не просто скрывается. | Да. Страницы сохраняются как изображения, поэтому скрытых слов в файле нет. Остальной текст нельзя выделить или найти. | changed |
+| `tool.redactionSearchLabel` | tr | — | Gizlenecek kelimeler | changed |
+| `tool.redactionPlaceholder` | tr | — | isim, kart numarası, telefon ⏎ virgül veya satır ile ayırın | changed |
+| `tool.redactionCount` | tr | — | {count} terim gizlendi · {size} | changed |
+| `tool.redactionRasterNote` | tr | — | Gizlenen sayfalar görüntü olarak dışa aktarılır: gizli metin kaldırılır, ancak sayfanın geri kalanı aranabilir veya seçilebilir değildir. | changed |
+| `tools.pdf-redaction.name` | tr | PDF Kırmızılama | PDF veri gizleme | changed |
+| `tools.pdf-redaction.desc` | tr | PDF'inizdeki hassas metni kalıcı olarak silin. | PDF'deki hassas kelimeleri gizleyin. Gizli metnin gerçekten kaldırılması için sayfalar görüntü olarak dışa aktarılır. | changed |
+| `tools.pdf-redaction.long` | tr | Gizlenmesini istediğiniz kelimeleri yazın ve bu araç tüm sayfalarda her görünümü bulur, dışa aktarmadan önce üzerlerine katı siyah kutular çizer. Kaldırılan metin artık çıktıda görünmez. | Gizlemek istediğiniz kelimeleri yazın; araç bunları tüm sayfalarda karartır. Sayfalar daha sonra görüntü olarak dışa aktarılır: gizli kelimeler dosyadan kaldırılır, ancak kalan metin aranabilir veya seçilebilir değildir. | changed |
+| `tools.pdf-redaction.faq1a` | tr | Evet. Eşleşen metin dışa aktarılan dosyada kalıcı bir siyah dikdörtgenle kaplanır, yalnızca gizlenmez. | Evet. Sayfalar görüntü olarak kaydedilir, bu nedenle gizli kelimeler dosyada bulunmaz. Kalan metin seçilebilir veya aranabilir değildir. | changed |
+
+## Audit follow-up — tool content labels
+
+| Key | Language | New | Status |
+| --- | --- | --- | --- |
+| `tool.howToTitle` | ar | طريقة الاستخدام | new, machine-drafted |
+| `tool.limitsLabel` | ar | القيود | new, machine-drafted |
+| `tool.privacyLabel` | ar | الخصوصية | new, machine-drafted |
+| `tool.howToTitle` | de | So geht es | new, machine-drafted |
+| `tool.limitsLabel` | de | Grenzen | new, machine-drafted |
+| `tool.privacyLabel` | de | Datenschutz | new, machine-drafted |
+| `tool.howToTitle` | en | How to use | new, machine-drafted |
+| `tool.limitsLabel` | en | Limits | new, machine-drafted |
+| `tool.privacyLabel` | en | Privacy | new, machine-drafted |
+| `tool.howToTitle` | es | Cómo usarlo | new, machine-drafted |
+| `tool.limitsLabel` | es | Límites | new, machine-drafted |
+| `tool.privacyLabel` | es | Privacidad | new, machine-drafted |
+| `tool.howToTitle` | fr | Comment l'utiliser | new, machine-drafted |
+| `tool.limitsLabel` | fr | Limites | new, machine-drafted |
+| `tool.privacyLabel` | fr | Confidentialité | new, machine-drafted |
+| `tool.howToTitle` | hi | उपयोग करने का तरीका | new, machine-drafted |
+| `tool.limitsLabel` | hi | सीमाएँ | new, machine-drafted |
+| `tool.privacyLabel` | hi | गोपनीयता | new, machine-drafted |
+| `tool.howToTitle` | id | Cara menggunakan | new, machine-drafted |
+| `tool.limitsLabel` | id | Batasan | new, machine-drafted |
+| `tool.privacyLabel` | id | Privasi | new, machine-drafted |
+| `tool.howToTitle` | nl | Zo gebruik je het | new, machine-drafted |
+| `tool.limitsLabel` | nl | Beperkingen | new, machine-drafted |
+| `tool.privacyLabel` | nl | Privacy | new, machine-drafted |
+| `tool.howToTitle` | pt | Como usar | new, machine-drafted |
+| `tool.limitsLabel` | pt | Limites | new, machine-drafted |
+| `tool.privacyLabel` | pt | Privacidade | new, machine-drafted |
+| `tool.howToTitle` | ru | Как пользоваться | new, machine-drafted |
+| `tool.limitsLabel` | ru | Ограничения | new, machine-drafted |
+| `tool.privacyLabel` | ru | Конфиденциальность | new, machine-drafted |
+| `tool.howToTitle` | tr | Nasıl kullanılır | new, machine-drafted |
+| `tool.limitsLabel` | tr | Sınırlar | new, machine-drafted |
+| `tool.privacyLabel` | tr | Gizlilik | new, machine-drafted |
+
+## Audit follow-up — lorem ipsum + audio note
+
+| Key | Language | New | Status |
+| --- | --- | --- | --- |
+| `tool.loremModeLabel` | en | Text type | new, machine-drafted |
+| `tool.loremArabic` | en | Arabic placeholder | new, machine-drafted |
+| `tool.loremLatin` | en | Latin lorem ipsum | new, machine-drafted |
+| `tool.loremModeLabel` | ar | نوع النص | new, machine-drafted |
+| `tool.loremArabic` | ar | نص عربي تجريبي | new, machine-drafted |
+| `tool.loremLatin` | ar | نص لوريم إيبسوم لاتيني | new, machine-drafted |
+| `tool.loremModeLabel` | de | Textart | new, machine-drafted |
+| `tool.loremArabic` | de | Arabischer Platzhaltertext | new, machine-drafted |
+| `tool.loremLatin` | de | Lateinisches Lorem Ipsum | new, machine-drafted |
+| `tool.loremModeLabel` | es | Tipo de texto | new, machine-drafted |
+| `tool.loremArabic` | es | Texto de relleno árabe | new, machine-drafted |
+| `tool.loremLatin` | es | Lorem ipsum latino | new, machine-drafted |
+| `tool.loremModeLabel` | fr | Type de texte | new, machine-drafted |
+| `tool.loremArabic` | fr | Texte factice arabe | new, machine-drafted |
+| `tool.loremLatin` | fr | Lorem ipsum latin | new, machine-drafted |
+| `tool.loremModeLabel` | hi | पाठ का प्रकार | new, machine-drafted |
+| `tool.loremArabic` | hi | अरबी प्लेसहोल्डर पाठ | new, machine-drafted |
+| `tool.loremLatin` | hi | लैटिन लोरेम इप्सम | new, machine-drafted |
+| `tool.loremModeLabel` | id | Jenis teks | new, machine-drafted |
+| `tool.loremArabic` | id | Teks placeholder Arab | new, machine-drafted |
+| `tool.loremLatin` | id | Lorem ipsum Latin | new, machine-drafted |
+| `tool.loremModeLabel` | nl | Teksttype | new, machine-drafted |
+| `tool.loremArabic` | nl | Arabische vultekst | new, machine-drafted |
+| `tool.loremLatin` | nl | Latijns lorem ipsum | new, machine-drafted |
+| `tool.loremModeLabel` | pt | Tipo de texto | new, machine-drafted |
+| `tool.loremArabic` | pt | Texto de preenchimento árabe | new, machine-drafted |
+| `tool.loremLatin` | pt | Lorem ipsum latino | new, machine-drafted |
+| `tool.loremModeLabel` | ru | Тип текста | new, machine-drafted |
+| `tool.loremArabic` | ru | Арабский текст-заполнитель | new, machine-drafted |
+| `tool.loremLatin` | ru | Латинский Lorem ipsum | new, machine-drafted |
+| `tool.loremModeLabel` | tr | Metin türü | new, machine-drafted |
+| `tool.loremArabic` | tr | Arapça yer tutucu metin | new, machine-drafted |
+| `tool.loremLatin` | tr | Latince lorem ipsum | new, machine-drafted |
+
+
+## Final phase — shared tool UI + visible article dates (C11 / C12)
+
+All non-English values are machine-drafted and need native review before publishing.
+`toolUi.*` replaces en/ar/es-only inline dictionaries in CodeSnippet and Handwriting,
+so the 8 other locales no longer see English button labels. `blog.*` powers the
+visible author/published/updated byline derived from `lastModified()`.
+
+| Key | Language | New | Status |
+| --- | --- | --- | --- |
+| `toolUi.downloadImagePng` | en (source) | Download image (PNG) | new |
+| `toolUi.downloadImagePng` | ar | تنزيل الصورة (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | de | Bild herunterladen (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | es | Descargar imagen (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | fr | Télécharger l'image (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | hi | चित्र डाउनलोड करें (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | id | Unduh gambar (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | nl | Afbeelding downloaden (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | pt | Baixar imagem (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | ru | Скачать изображение (PNG) | new, machine-drafted |
+| `toolUi.downloadImagePng` | tr | Görseli indir (PNG) | new, machine-drafted |
+| `toolUi.codePlaceholder` | en (source) | Paste your code here | new |
+| `toolUi.codePlaceholder` | ar | الصق الكود هنا | new, machine-drafted |
+| `toolUi.codePlaceholder` | de | Code hier einfügen | new, machine-drafted |
+| `toolUi.codePlaceholder` | es | Pega tu código aquí | new, machine-drafted |
+| `toolUi.codePlaceholder` | fr | Collez votre code ici | new, machine-drafted |
+| `toolUi.codePlaceholder` | hi | अपना कोड यहाँ चिपकाएँ | new, machine-drafted |
+| `toolUi.codePlaceholder` | id | Tempel kode Anda di sini | new, machine-drafted |
+| `toolUi.codePlaceholder` | nl | Plak je code hier | new, machine-drafted |
+| `toolUi.codePlaceholder` | pt | Cole seu código aqui | new, machine-drafted |
+| `toolUi.codePlaceholder` | ru | Вставьте код здесь | new, machine-drafted |
+| `toolUi.codePlaceholder` | tr | Kodunuzu buraya yapıştırın | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | en (source) | Type your text here | new |
+| `toolUi.typeTextPlaceholder` | ar | اكتب نصك هنا | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | de | Text hier eingeben | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | es | Escribe tu texto aquí | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | fr | Saisissez votre texte ici | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | hi | अपना पाठ यहाँ लिखें | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | id | Ketik teks Anda di sini | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | nl | Typ hier je tekst | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | pt | Digite seu texto aqui | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | ru | Введите текст здесь | new, machine-drafted |
+| `toolUi.typeTextPlaceholder` | tr | Metninizi buraya yazın | new, machine-drafted |
+| `toolUi.paperLined` | en (source) | Lined | new |
+| `toolUi.paperLined` | ar | مسطّر | new, machine-drafted |
+| `toolUi.paperLined` | de | Linien | new, machine-drafted |
+| `toolUi.paperLined` | es | Rayado | new, machine-drafted |
+| `toolUi.paperLined` | fr | Réglé | new, machine-drafted |
+| `toolUi.paperLined` | hi | रेखाएँ | new, machine-drafted |
+| `toolUi.paperLined` | id | Bergaris | new, machine-drafted |
+| `toolUi.paperLined` | nl | Gelijnd | new, machine-drafted |
+| `toolUi.paperLined` | pt | Pautado | new, machine-drafted |
+| `toolUi.paperLined` | ru | Линейная | new, machine-drafted |
+| `toolUi.paperLined` | tr | Çizgili | new, machine-drafted |
+| `toolUi.paperPlain` | en (source) | Plain | new |
+| `toolUi.paperPlain` | ar | سادة | new, machine-drafted |
+| `toolUi.paperPlain` | de | Leer | new, machine-drafted |
+| `toolUi.paperPlain` | es | Liso | new, machine-drafted |
+| `toolUi.paperPlain` | fr | Uni | new, machine-drafted |
+| `toolUi.paperPlain` | hi | सादा | new, machine-drafted |
+| `toolUi.paperPlain` | id | Polos | new, machine-drafted |
+| `toolUi.paperPlain` | nl | Leeg | new, machine-drafted |
+| `toolUi.paperPlain` | pt | Liso | new, machine-drafted |
+| `toolUi.paperPlain` | ru | Пустая | new, machine-drafted |
+| `toolUi.paperPlain` | tr | Düz | new, machine-drafted |
+| `toolUi.paperGrid` | en (source) | Grid | new |
+| `toolUi.paperGrid` | ar | مربّعات | new, machine-drafted |
+| `toolUi.paperGrid` | de | Kästchen | new, machine-drafted |
+| `toolUi.paperGrid` | es | Cuadriculado | new, machine-drafted |
+| `toolUi.paperGrid` | fr | Quadrillé | new, machine-drafted |
+| `toolUi.paperGrid` | hi | ग्रिड | new, machine-drafted |
+| `toolUi.paperGrid` | id | Kotak-kotak | new, machine-drafted |
+| `toolUi.paperGrid` | nl | Geruit | new, machine-drafted |
+| `toolUi.paperGrid` | pt | Quadriculado | new, machine-drafted |
+| `toolUi.paperGrid` | ru | Клетчатая | new, machine-drafted |
+| `toolUi.paperGrid` | tr | Kareli | new, machine-drafted |
+| `blog.bylineBy` | en (source) | By {author} | new |
+| `blog.bylineBy` | ar | بقلم {author} | new, machine-drafted |
+| `blog.bylineBy` | de | Von {author} | new, machine-drafted |
+| `blog.bylineBy` | es | Por {author} | new, machine-drafted |
+| `blog.bylineBy` | fr | Par {author} | new, machine-drafted |
+| `blog.bylineBy` | hi | लेखक: {author} | new, machine-drafted |
+| `blog.bylineBy` | id | Oleh {author} | new, machine-drafted |
+| `blog.bylineBy` | nl | Door {author} | new, machine-drafted |
+| `blog.bylineBy` | pt | Por {author} | new, machine-drafted |
+| `blog.bylineBy` | ru | Автор: {author} | new, machine-drafted |
+| `blog.bylineBy` | tr | Yazar: {author} | new, machine-drafted |
+| `blog.publishedOn` | en (source) | Published {date} | new |
+| `blog.publishedOn` | ar | نُشر في {date} | new, machine-drafted |
+| `blog.publishedOn` | de | Veröffentlicht am {date} | new, machine-drafted |
+| `blog.publishedOn` | es | Publicado el {date} | new, machine-drafted |
+| `blog.publishedOn` | fr | Publié le {date} | new, machine-drafted |
+| `blog.publishedOn` | hi | प्रकाशित {date} | new, machine-drafted |
+| `blog.publishedOn` | id | Diterbitkan {date} | new, machine-drafted |
+| `blog.publishedOn` | nl | Gepubliceerd op {date} | new, machine-drafted |
+| `blog.publishedOn` | pt | Publicado em {date} | new, machine-drafted |
+| `blog.publishedOn` | ru | Опубликовано {date} | new, machine-drafted |
+| `blog.publishedOn` | tr | Yayınlandı: {date} | new, machine-drafted |
+| `blog.updatedOn` | en (source) | Updated {date} | new |
+| `blog.updatedOn` | ar | آخر تحديث {date} | new, machine-drafted |
+| `blog.updatedOn` | de | Aktualisiert am {date} | new, machine-drafted |
+| `blog.updatedOn` | es | Actualizado el {date} | new, machine-drafted |
+| `blog.updatedOn` | fr | Mis à jour le {date} | new, machine-drafted |
+| `blog.updatedOn` | hi | अपडेट {date} | new, machine-drafted |
+| `blog.updatedOn` | id | Diperbarui {date} | new, machine-drafted |
+| `blog.updatedOn` | nl | Bijgewerkt op {date} | new, machine-drafted |
+| `blog.updatedOn` | pt | Atualizado em {date} | new, machine-drafted |
+| `blog.updatedOn` | ru | Обновлено {date} | new, machine-drafted |
+| `blog.updatedOn` | tr | Güncellendi: {date} | new, machine-drafted |
+
+`messages/nl.json` tool name `compress-image` changed from `Afbeelding verkleinen`
+to `Afbeelding comprimeren` to remove the duplicate title with `resize-image`
+(audit item 8). Native review of that Dutch name is requested.
