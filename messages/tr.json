@@ -33,23 +33,23 @@
     "why3t": "Tasarım olarak anlık",
     "why3d": "Yükleme süresi yok, kuyruk yok, indirme beklentisi yok. 100 MB'lık bir dosya, bıraktığınız anda işlemeye başlar.",
     "impactTitle": "Karşılığını veren araçlar",
-    "impact1t": "Bir ağaç dikin",
-    "impact1n": "1$",
-    "impact1u": "dolar başına",
-    "impact1d": "Her dolar, ortaklarımız aracılığıyla gerçek bir ağaç diker.",
-    "impact2t": "Bir kuyu açın",
-    "impact2n": "1",
-    "impact2u": "kuyu = köy",
-    "impact2d": "Bir kuyu, tüm bir topluluğa temiz su getirir.",
-    "impact3t": "Bir yetimi destekleyin",
-    "impact3n": "1",
-    "impact3u": "sponsorluk = gelecek",
-    "impact3d": "Bir sponsorluk bir çocuğa yuva, eğitim ve gelecek verir.",
+    "impact1t": "Yeniden ormanlaşmayı destekle",
+    "impact1n": "—",
+    "impact1u": "doğrulanacak",
+    "impact1d": "Belirli rakamlar henüz doğrulanmadı.",
+    "impact2t": "Temiz suyu destekle",
+    "impact2n": "—",
+    "impact2u": "doğrulanacak",
+    "impact2d": "Belirli rakamlar henüz doğrulanmadı.",
+    "impact3t": "Çocukları destekle",
+    "impact3n": "—",
+    "impact3u": "doğrulanacak",
+    "impact3d": "Belirli rakamlar henüz doğrulanmadı.",
     "impactCta": "Şimdi bağış yap"
   },
   "privacy": {
     "badge": "Sunucularımıza yüklenen: 0 bayt",
-    "note": "Bu araç tamamen tarayıcınızda çalışır. Dosyanız hiçbir yere gönderilmez."
+    "note": "Bu araç tamamen tarayıcınızda çalışır. Üçüncü taraf komut dosyası yoktur; tek çerez dil tercihinizi saklar (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Yanıt süresi",
       "responseDesc": "Genellikle bir-iki iş günü.",
       "operatorTitle": "İşleten",
-      "operatorDesc": "ChooseTools'u hoursmedia (Hollanda) işletmektedir.",
+      "operatorDesc": "Bu site {name} tarafından işletilmektedir. Yasal bilgiler doğrulanıyor.",
       "filesTitle": "Dosyalarınız hakkında",
       "filesDesc": "Tüm işlem tarayıcınızda gerçekleştiği için, üzerinde çalıştığınız herhangi bir dosyayı göremiyor veya kurtaramıyoruz. Dosyaya özel sorunlar için lütfen dosya türünü ve soruna yol açan adımları açıklayın."
     },
     "privacy": {
       "title": "Gizlilik Politikası",
       "body": [
-        "Son güncelleme: Temmuz 2026. Bu politika, ChooseTools'un (hoursmedia tarafından işletilen) bu web sitesini kullandığınızda hangi verileri işlediğini ve işlemediğini açıklar.",
+        "Son güncelleme: Temmuz 2026. Bu politika, ChooseTools'un bu web sitesini kullandığınızda hangi verileri işlediğini ve işlemediğini açıklar.",
         "Dosyalarınız. Bu sitedeki tüm araçlar, dosyaları tarayıcınızda JavaScript ve WebAssembly kullanarak yerel olarak işler. Dosyalarınız sunucularımıza asla yüklenmez, saklanmaz veya görülmez. Bunu, bir araç sayfası yüklendikten sonra interneti keserek doğrulayabilirsiniz — araç çalışmaya devam eder.",
-        "Analitik. Hangi araçların kullanıldığını anlamak ve siteyi iyileştirmek için gizliliğe saygılı toplu analitik kullanıyoruz. Bu, ziyaret edilen sayfalar, tarayıcı türü, ülke düzeyinde konum ve yönlendirme kaynağını içerebilir. Dosyalarınızın veya metinlerinizin içeriğini asla içermez.",
-        "Reklamcılık. Bu site, Google AdSense tarafından sunulan reklamlar gösterebilir. Google ve ortakları, bu veya diğer web sitelerine önceki ziyaretlerinize göre reklam sunmak için çerezler kullanabilir. Kişiselleştirilmiş reklamcılıktan Google Reklam Ayarları'nı (adssettings.google.com) ziyaret ederek çıkabilirsiniz. AB/AA/BK ziyaretçilerine GDPR kapsamında onay bannerı gösterilir ve onay verilmediği sürece kişiselleştirilmemiş reklamlar sunulur.",
-        "Çerezler. Yukarıda açıklanan reklam ve onay çerezleri dışında bu site izleme çerezleri ayarlamaz. Dil tercihiniz tarayıcınızda yerel olarak saklanabilir.",
-        "Bülten. Bültenimize abone olursanız, e-posta adresinizi yalnızca size bülteni göndermek için e-posta sağlayıcımızla saklıyoruz. Her e-posta tek tıklamayla abonelikten çıkma bağlantısı içerir ve çift onay kullanıyoruz.",
-        "Haklarınız. GDPR kapsamında hakkınızda tuttuğumuz kişisel verilere erişme, düzeltme veya silme hakkına sahipsiniz (çoğu ziyaretçi için bu, hiç yoktur). İletişim sayfasındaki bilgileri kullanarak bizimle iletişime geçin.",
+        "Üçüncü taraf komut dosyaları. Bu site üçüncü taraf komut dosyası yüklemez ve analiz veya reklam çalıştırmaz.",
+        "Çerezler. Tek çerez dil tercihinizi saklar (NEXT_LOCALE). Başka çerez ayarlanmaz.",
+        "Haklarınız. Ziyaretçilerle ilgili kişisel veri toplamıyoruz.",
         "Değişiklikler. Site geliştikçe bu politikayı güncelleyebiliriz; yukarıdaki tarih her zaman en son revizyonu yansıtır."
       ]
     },

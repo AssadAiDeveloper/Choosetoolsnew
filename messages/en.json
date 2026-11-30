@@ -33,23 +33,23 @@
     "why3t": "Instant by design",
     "why3d": "No upload time, no queue, no download wait. A 100 MB file starts processing the moment you drop it.",
     "impactTitle": "Tools that give back",
-    "impact1t": "Plant a tree",
-    "impact1n": "1$",
-    "impact1u": "per dollar",
-    "impact1d": "Every dollar plants one real tree through our partners.",
-    "impact2t": "Dig a well",
-    "impact2n": "1",
-    "impact2u": "well = village",
-    "impact2d": "One well brings clean water to an entire community.",
-    "impact3t": "Sponsor an orphan",
-    "impact3n": "1",
-    "impact3u": "sponsorship = future",
-    "impact3d": "One sponsorship gives a child a home, education and a future.",
+    "impact1t": "Support reforestation",
+    "impact1n": "—",
+    "impact1u": "to be confirmed",
+    "impact1d": "Specific figures are to be confirmed.",
+    "impact2t": "Support clean water",
+    "impact2n": "—",
+    "impact2u": "to be confirmed",
+    "impact2d": "Specific figures are to be confirmed.",
+    "impact3t": "Support children",
+    "impact3n": "—",
+    "impact3u": "to be confirmed",
+    "impact3d": "Specific figures are to be confirmed.",
     "impactCta": "Donate now"
   },
   "privacy": {
     "badge": "Uploaded to our servers: 0 bytes",
-    "note": "This tool runs entirely in your browser. Your file is never sent anywhere."
+    "note": "This tool runs entirely in your browser. No third-party scripts; the only cookie is your language preference (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Response time",
       "responseDesc": "Usually one or two business days.",
       "operatorTitle": "Operated by",
-      "operatorDesc": "ChooseTools is operated by hoursmedia, Netherlands.",
+      "operatorDesc": "This site is operated by {name}. Legal details are being confirmed.",
       "filesTitle": "About your files",
       "filesDesc": "Because all processing happens in your browser, we cannot see or recover any file you worked on. For file-specific issues, please describe the file type and the steps that led to the problem."
     },
     "privacy": {
       "title": "Privacy Policy",
       "body": [
-        "Last updated: July 2026. This policy explains what data ChooseTools (operated by hoursmedia) does and does not process when you use this website.",
+        "Last updated: July 2026. This policy explains what data ChooseTools does and does not process when you use this website.",
         "Your files. All tools on this site process files locally in your browser using JavaScript and WebAssembly. Your files are never uploaded to, stored on, or seen by our servers. You can verify this by disconnecting from the internet after a tool page loads — the tool keeps working.",
-        "Analytics. We use privacy-respecting aggregate analytics to understand which tools are used and improve the site. This may include pages visited, browser type, country-level location and referral source. It never includes the content of your files or texts.",
-        "Advertising. This site may display advertisements served by Google AdSense. Google and its partners may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalized advertising by visiting Google Ads Settings (adssettings.google.com). EU/EEA/UK visitors are shown a consent banner in accordance with the GDPR and are served non-personalized ads unless consent is given.",
-        "Cookies. Apart from the advertising and consent cookies described above, this site sets no tracking cookies. Your language preference may be stored locally in your browser.",
-        "Newsletter. If you subscribe to our newsletter, we store your email address with our email provider solely to send you the newsletter. Every email contains a one-click unsubscribe link, and we use double opt-in.",
-        "Your rights. Under the GDPR you have the right to access, correct or delete personal data we hold about you (which, for most visitors, is none). Contact us using the details on the Contact page.",
+        "Third-party scripts. This site loads no third-party scripts and runs no analytics or advertising.",
+        "Cookies. The only cookie is your language preference (NEXT_LOCALE). No other cookies are set.",
+        "Your rights. We do not collect personal data about visitors.",
         "Changes. We may update this policy as the site evolves; the date above always reflects the latest revision."
       ]
     },

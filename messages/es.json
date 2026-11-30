@@ -33,23 +33,23 @@
     "why3t": "Instantáneo por diseño",
     "why3d": "Sin tiempo de subida, sin colas, sin esperas de descarga. Un archivo de 100 MB empieza a procesarse en el momento en que lo sueltas.",
     "impactTitle": "Herramientas que devuelven el bien",
-    "impact1t": "Planta un árbol",
-    "impact1n": "1$",
-    "impact1u": "por dólar",
-    "impact1d": "Cada dólar planta un árbol real a través de nuestros socios.",
-    "impact2t": "Cava un pozo",
-    "impact2n": "1",
-    "impact2u": "pozo = aldea",
-    "impact2d": "Un pozo lleva agua limpia a una comunidad entera.",
-    "impact3t": "Apoya a un huérfano",
-    "impact3n": "1",
-    "impact3u": "apadrinamiento = futuro",
-    "impact3d": "Un apadrinamiento da a un niño un hogar, educación y un futuro.",
+    "impact1t": "Apoyar la reforestación",
+    "impact1n": "—",
+    "impact1u": "por confirmar",
+    "impact1d": "Las cifras concretas están pendientes de confirmación.",
+    "impact2t": "Apoyar el acceso al agua",
+    "impact2n": "—",
+    "impact2u": "por confirmar",
+    "impact2d": "Las cifras concretas están pendientes de confirmación.",
+    "impact3t": "Apoyar a los niños",
+    "impact3n": "—",
+    "impact3u": "por confirmar",
+    "impact3d": "Las cifras concretas están pendientes de confirmación.",
     "impactCta": "Donar ahora"
   },
   "privacy": {
     "badge": "Subido a nuestros servidores: 0 bytes",
-    "note": "Esta herramienta funciona por completo en tu navegador. Tu archivo nunca se envía a ningún sitio."
+    "note": "Esta herramienta funciona completamente en tu navegador. No hay scripts de terceros; la única cookie guarda tu preferencia de idioma (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Tiempo de respuesta",
       "responseDesc": "Normalmente uno o dos días hábiles.",
       "operatorTitle": "Operado por",
-      "operatorDesc": "ChooseTools es operado por hoursmedia, Países Bajos.",
+      "operatorDesc": "Este sitio es operado por {name}. Los datos legales están siendo confirmados.",
       "filesTitle": "Acerca de tus archivos",
       "filesDesc": "Como todo el procesamiento ocurre en tu navegador, no podemos ver ni recuperar ningún archivo con el que trabajaste. Para problemas con archivos concretos, describe el tipo de archivo y los pasos que causaron el problema."
     },
     "privacy": {
       "title": "Política de privacidad",
       "body": [
-        "Última actualización: julio de 2026. Esta política explica qué datos procesa —y cuáles no— ChooseTools (operado por hoursmedia) cuando usas este sitio web.",
+        "Última actualización: julio de 2026. Esta política explica qué datos procesa —y cuáles no— ChooseTools cuando usas este sitio web.",
         "Tus archivos. Todas las herramientas procesan los archivos localmente en tu navegador mediante JavaScript y WebAssembly. Tus archivos nunca se suben a nuestros servidores, ni se almacenan en ellos, ni los vemos. Puedes comprobarlo desconectándote de internet tras cargar la página de una herramienta: seguirá funcionando.",
-        "Analítica. Usamos analítica agregada respetuosa con la privacidad para saber qué herramientas se usan y mejorar el sitio. Puede incluir páginas visitadas, tipo de navegador, país y fuente de referencia. Nunca incluye el contenido de tus archivos o textos.",
-        "Publicidad. Este sitio puede mostrar anuncios servidos por Google AdSense. Google y sus socios pueden usar cookies para mostrar anuncios basados en tus visitas previas a este u otros sitios. Puedes desactivar la publicidad personalizada en la configuración de anuncios de Google (adssettings.google.com). A los visitantes de la UE/EEE/Reino Unido se les muestra un banner de consentimiento conforme al RGPD y reciben anuncios no personalizados salvo que den su consentimiento.",
-        "Cookies. Aparte de las cookies de publicidad y consentimiento descritas arriba, este sitio no instala cookies de seguimiento. Tu preferencia de idioma puede guardarse localmente en tu navegador.",
-        "Boletín. Si te suscribes a nuestro boletín, almacenamos tu correo con nuestro proveedor de email únicamente para enviártelo. Cada correo incluye un enlace de baja con un clic y usamos doble confirmación (double opt-in).",
-        "Tus derechos. Según el RGPD tienes derecho a acceder, corregir o eliminar los datos personales que tengamos sobre ti (que, para la mayoría de visitantes, son ninguno). Contáctanos con los datos de la página de Contacto.",
+        "Scripts de terceros. Este sitio no carga scripts de terceros y no ejecuta análisis ni publicidad.",
+        "Cookies. La única cookie guarda tu preferencia de idioma (NEXT_LOCALE). No se establece ninguna otra cookie.",
+        "Tus derechos. No recopilamos datos personales de los visitantes.",
         "Cambios. Podemos actualizar esta política a medida que el sitio evolucione; la fecha de arriba refleja siempre la última revisión."
       ]
     },

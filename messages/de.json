@@ -33,23 +33,23 @@
     "why3t": "Sofort von Natur aus",
     "why3d": "Keine Upload-Zeit, keine Warteschlange, keine Download-Wartezeit. Eine 100-MB-Datei wird ab dem Moment verarbeitet, in dem Sie sie ablegen.",
     "impactTitle": "Tools, die etwas zurückgeben",
-    "impact1t": "Einen Baum pflanzen",
-    "impact1n": "1$",
-    "impact1u": "pro Dollar",
-    "impact1d": "Jeder Dollar pflanzt einen echten Baum über unsere Partner.",
-    "impact2t": "Einen Brunnen graben",
-    "impact2n": "1",
-    "impact2u": "Brunnen = Dorf",
-    "impact2d": "Ein Brunnen bringt sauberes Wasser in eine ganze Gemeinde.",
-    "impact3t": "Ein Waisenkind unterstützen",
-    "impact3n": "1",
-    "impact3u": "Sponsoring = Zukunft",
-    "impact3d": "Ein Sponsoring gibt einem Kind ein Zuhause, Bildung und eine Zukunft.",
+    "impact1t": "Aufforstung unterstützen",
+    "impact1n": "—",
+    "impact1u": "noch zu bestätigen",
+    "impact1d": "Konkrete Zahlen müssen noch bestätigt werden.",
+    "impact2t": "Sauberes Wasser unterstützen",
+    "impact2n": "—",
+    "impact2u": "noch zu bestätigen",
+    "impact2d": "Konkrete Zahlen müssen noch bestätigt werden.",
+    "impact3t": "Kinder unterstützen",
+    "impact3n": "—",
+    "impact3u": "noch zu bestätigen",
+    "impact3d": "Konkrete Zahlen müssen noch bestätigt werden.",
     "impactCta": "Jetzt spenden"
   },
   "privacy": {
     "badge": "Auf unsere Server hochgeladen: 0 Bytes",
-    "note": "Dieses Tool läuft vollständig in Ihrem Browser. Ihre Datei wird niemals irgendwohin gesendet."
+    "note": "Dieses Tool läuft vollständig in Ihrem Browser. Keine Skripte von Dritten; das einzige Cookie speichert Ihre Sprachauswahl (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Antwortzeit",
       "responseDesc": "Meist ein bis zwei Werktage.",
       "operatorTitle": "Betrieben von",
-      "operatorDesc": "ChooseTools wird von hoursmedia, Niederlande, betrieben.",
+      "operatorDesc": "Diese Website wird von {name} betrieben. Rechtliche Angaben werden derzeit geprüft.",
       "filesTitle": "Über Ihre Dateien",
       "filesDesc": "Da die gesamte Verarbeitung in Ihrem Browser stattfindet, können wir keine Datei sehen oder wiederherstellen, an der Sie gearbeitet haben. Beschreiben Sie bei dateispezifischen Problemen den Dateityp und die Schritte, die zum Problem geführt haben."
     },
     "privacy": {
       "title": "Datenschutzerklärung",
       "body": [
-        "Zuletzt aktualisiert: Juli 2026. Diese Richtlinie erläutert, welche Daten ChooseTools (betrieben von hoursmedia) bei der Nutzung dieser Website verarbeitet und welche nicht.",
+        "Zuletzt aktualisiert: Juli 2026. Diese Richtlinie erläutert, welche Daten ChooseTools bei der Nutzung dieser Website verarbeitet und welche nicht.",
         "Ihre Dateien. Alle Tools dieser Website verarbeiten Dateien lokal in Ihrem Browser mit JavaScript und WebAssembly. Ihre Dateien werden niemals auf unsere Server hochgeladen, dort gespeichert oder von ihnen eingesehen. Sie können dies überprüfen, indem Sie die Internetverbindung trennen, nachdem eine Tool-Seite geladen wurde — das Tool funktioniert weiter.",
-        "Analysen. Wir verwenden datenschutzfreundliche, aggregierte Analysen, um zu verstehen, welche Tools genutzt werden, und um die Website zu verbessern. Dazu können besuchte Seiten, Browsertyp, Standort auf Länderebene und Verweisquelle gehören. Der Inhalt Ihrer Dateien oder Texte ist niemals darin enthalten.",
-        "Werbung. Diese Website kann von Google AdSense ausgelieferte Werbung anzeigen. Google und seine Partner können Cookies verwenden, um Werbung auf der Grundlage Ihrer früheren Besuche dieser oder anderer Websites anzuzeigen. Sie können personalisierte Werbung über die Google-Anzeigeneinstellungen deaktivieren (adssettings.google.com). Besucher aus der EU/EWR und dem Vereinigten Königreich sehen gemäß der DSGVO ein Einwilligungsbanner und erhalten nicht personalisierte Werbung, sofern keine Einwilligung erteilt wird.",
-        "Cookies. Abgesehen von den oben beschriebenen Werbe- und Einwilligungs-Cookies setzt diese Website keine Tracking-Cookies. Ihre Sprachpräferenz kann lokal in Ihrem Browser gespeichert werden.",
-        "Newsletter. Wenn Sie unseren Newsletter abonnieren, speichern wir Ihre E-Mail-Adresse bei unserem E-Mail-Anbieter ausschließlich, um Ihnen den Newsletter zu senden. Jede E-Mail enthält einen Ein-Klick-Abmeldeslink, und wir verwenden Double-Opt-in.",
-        "Ihre Rechte. Gemäß der DSGVO haben Sie das Recht, personenbezogene Daten, die wir über Sie gespeichert haben (bei den meisten Besuchern sind das keine), einzusehen, zu korrigieren oder zu löschen. Kontaktieren Sie uns über die Angaben auf der Kontaktseite.",
+        "Skripte von Dritten. Diese Website lädt keine Skripte von Dritten und verwendet weder Analysen noch Werbung.",
+        "Cookies. Das einzige Cookie speichert Ihre Sprachauswahl (NEXT_LOCALE). Es werden keine weiteren Cookies gesetzt.",
+        "Ihre Rechte. Wir erheben keine personenbezogenen Daten über Besucher.",
         "Änderungen. Wir können diese Richtlinie anpassen, während sich die Website weiterentwickelt; das obige Datum gibt stets den neuesten Stand wieder."
       ]
     },

@@ -33,23 +33,23 @@
     "why3t": "Instantâneo por conceção",
     "why3d": "Sem tempo de envio, sem fila de espera, sem esperas de descarga. Um ficheiro de 100 MB começa a ser processado no momento em que o larga.",
     "impactTitle": "Ferramentas que retribuem",
-    "impact1t": "Plantar uma árvore",
-    "impact1n": "1$",
-    "impact1u": "por dólar",
-    "impact1d": "Cada dólar planta uma árvore real através dos nossos parceiros.",
-    "impact2t": "Cavar um poço",
-    "impact2n": "1",
-    "impact2u": "poço = aldeia",
-    "impact2d": "Um poço traz água limpa a uma comunidade inteira.",
-    "impact3t": "Apoiar um órfão",
-    "impact3n": "1",
-    "impact3u": "apadrinhamento = futuro",
-    "impact3d": "Um apadrinhamento dá a uma criança um lar, educação e um futuro.",
+    "impact1t": "Apoiar a reflorestação",
+    "impact1n": "—",
+    "impact1u": "por confirmar",
+    "impact1d": "Os valores específicos ainda precisam de confirmação.",
+    "impact2t": "Apoiar a água potável",
+    "impact2n": "—",
+    "impact2u": "por confirmar",
+    "impact2d": "Os valores específicos ainda precisam de confirmação.",
+    "impact3t": "Apoiar as crianças",
+    "impact3n": "—",
+    "impact3u": "por confirmar",
+    "impact3d": "Os valores específicos ainda precisam de confirmação.",
     "impactCta": "Doar agora"
   },
   "privacy": {
     "badge": "Enviado para os nossos servidores: 0 bytes",
-    "note": "Esta ferramenta corre inteiramente no seu navegador. O seu ficheiro nunca é enviado para lado nenhum."
+    "note": "Esta ferramenta funciona inteiramente no seu navegador. Sem scripts de terceiros; o único cookie guarda a sua preferência de idioma (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Tempo de resposta",
       "responseDesc": "Normalmente um ou dois dias úteis.",
       "operatorTitle": "Operado por",
-      "operatorDesc": "ChooseTools é operado pela hoursmedia, nos Países Baixos.",
+      "operatorDesc": "Este site é operado por {name}. Os dados legais estão a ser confirmados.",
       "filesTitle": "Sobre os seus ficheiros",
       "filesDesc": "Como todo o processamento acontece no seu navegador, não podemos ver nem recuperar qualquer ficheiro em que trabalhou. Para problemas específicos de ficheiros, descreva o tipo de ficheiro e os passos que levaram ao problema."
     },
     "privacy": {
       "title": "Política de Privacidade",
       "body": [
-        "Última atualização: julho de 2026. Esta política explica que dados a ChooseTools (operada pela hoursmedia) processa e não processa quando utiliza este site.",
+        "Última atualização: julho de 2026. Esta política explica que dados a ChooseTools processa e não processa quando utiliza este site.",
         "Os seus ficheiros. Todas as ferramentas neste site processam ficheiros localmente no seu navegador usando JavaScript e WebAssembly. Os seus ficheiros nunca são enviados para, armazenados em ou vistos pelos nossos servidores. Pode verificar isto desligando-se da internet depois de uma página de ferramenta carregar — a ferramenta continua a funcionar.",
-        "Analíticas. Utilizamos analíticas agregadas que respeitam a privacidade para perceber quais as ferramentas mais usadas e melhorar o site. Isto pode incluir páginas visitadas, tipo de navegador, localização ao nível do país e fonte de referência. Nunca inclui o conteúdo dos seus ficheiros ou textos.",
-        "Publicidade. Este site pode apresentar anúncios servidos pelo Google AdSense. O Google e os seus parceiros podem usar cookies para apresentar anúncios com base nas suas visitas anteriores a este ou a outros sites. Pode recusar a publicidade personalizada visitando as Definições de Anúncios do Google (adssettings.google.com). Aos visitantes da UE/EEE/Reino Unido é mostrado um banner de consentimento em conformidade com o RGPD e são apresentados anúncios não personalizados, salvo se for dado consentimento.",
-        "Cookies. Para além dos cookies de publicidade e consentimento descritos acima, este site não define cookies de rastreio. A sua preferência de idioma pode ser armazenada localmente no seu navegador.",
-        "Newsletter. Se subscrever a nossa newsletter, armazenamos o seu endereço de e-mail junto do nosso fornecedor de e-mail apenas para lhe enviar a newsletter. Cada e-mail contém uma ligação de cancelamento de subscrição a um clique e usamos dupla confirmação (double opt-in).",
-        "Os seus direitos. Ao abrigo do RGPD, tem o direito de aceder, corrigir ou eliminar os dados pessoais que detemos sobre si (que, para a maioria dos visitantes, são nenhuns). Contacte-nos através dos dados na página de Contacto.",
+        "Scripts de terceiros. Este site não carrega scripts de terceiros e não executa análises nem publicidade.",
+        "Cookies. O único cookie guarda a sua preferência de idioma (NEXT_LOCALE). Não são definidos outros cookies.",
+        "Os seus direitos. Não recolhemos dados pessoais sobre os visitantes.",
         "Alterações. Podemos atualizar esta política à medida que o site evolui; a data acima reflete sempre a revisão mais recente."
       ]
     },

@@ -33,23 +33,23 @@
     "why3t": "Instan sejak dirancang",
     "why3d": "Tanpa waktu unggah, tanpa antrean, tanpa menunggu unduhan. Berkas 100 MB mulai diproses begitu Anda menaruhnya.",
     "impactTitle": "Alat yang memberi kembali",
-    "impact1t": "Tanam pohon",
-    "impact1n": "1$",
-    "impact1u": "per dolar",
-    "impact1d": "Setiap dolar menanam satu pohon nyata melalui mitra kami.",
-    "impact2t": "Gali sumur",
-    "impact2n": "1",
-    "impact2u": "sumur = desa",
-    "impact2d": "Satu sumur membawa air bersih ke seluruh komunitas.",
-    "impact3t": "Bantu anak yatim",
-    "impact3n": "1",
-    "impact3u": "sponsor = masa depan",
-    "impact3d": "Satu sponsor memberi anak rumah, pendidikan, dan masa depan.",
+    "impact1t": "Dukung penghijauan",
+    "impact1n": "—",
+    "impact1u": "masih perlu dikonfirmasi",
+    "impact1d": "Angka spesifik masih perlu dikonfirmasi.",
+    "impact2t": "Dukung air bersih",
+    "impact2n": "—",
+    "impact2u": "masih perlu dikonfirmasi",
+    "impact2d": "Angka spesifik masih perlu dikonfirmasi.",
+    "impact3t": "Dukung anak-anak",
+    "impact3n": "—",
+    "impact3u": "masih perlu dikonfirmasi",
+    "impact3d": "Angka spesifik masih perlu dikonfirmasi.",
     "impactCta": "Donasi sekarang"
   },
   "privacy": {
     "badge": "Diunggah ke server kami: 0 byte",
-    "note": "Alat ini berjalan sepenuhnya di peramban Anda. Berkas Anda tidak pernah dikirim ke mana pun."
+    "note": "Alat ini berjalan sepenuhnya di browser Anda. Tidak ada skrip pihak ketiga; satu-satunya cookie menyimpan preferensi bahasa (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Waktu respons",
       "responseDesc": "Biasanya satu atau dua hari kerja.",
       "operatorTitle": "Dikelola oleh",
-      "operatorDesc": "ChooseTools dikelola oleh hoursmedia, Belanda.",
+      "operatorDesc": "Situs ini dikelola oleh {name}. Detail hukum sedang dikonfirmasi.",
       "filesTitle": "Tentang file Anda",
       "filesDesc": "Karena semua pemrosesan terjadi di peramban Anda, kami tidak dapat melihat atau memulihkan file apa pun yang Anda kerjakan. Untuk masalah khusus file, jelaskan jenis file dan langkah-langkah yang menyebabkan masalah tersebut."
     },
     "privacy": {
       "title": "Kebijakan Privasi",
       "body": [
-        "Terakhir diperbarui: Juli 2026. Kebijakan ini menjelaskan data apa yang diproses dan tidak diproses oleh ChooseTools (dioperasikan oleh hoursmedia) saat Anda menggunakan situs web ini.",
+        "Terakhir diperbarui: Juli 2026. Kebijakan ini menjelaskan data apa yang diproses dan tidak diproses oleh ChooseTools saat Anda menggunakan situs ini.",
         "Berkas Anda. Semua alat di situs ini memproses berkas secara lokal di peramban Anda menggunakan JavaScript dan WebAssembly. Berkas Anda tidak pernah diunggah ke, disimpan di, atau dilihat oleh server kami. Anda dapat memverifikasinya dengan memutus koneksi internet setelah halaman alat dimuat — alat tersebut tetap berfungsi.",
-        "Analitik. Kami menggunakan analitik agregat yang menghormati privasi untuk memahami alat mana yang digunakan dan meningkatkan situs ini. Ini dapat mencakup halaman yang dikunjungi, jenis peramban, lokasi tingkat negara, dan sumber rujukan. Ini tidak pernah mencakup isi berkas atau teks Anda.",
-        "Iklan. Situs ini dapat menampilkan iklan yang disajikan oleh Google AdSense. Google dan mitranya dapat menggunakan cookie untuk menayangkan iklan berdasarkan kunjungan Anda sebelumnya ke situs ini atau situs lain. Anda dapat memilih keluar dari iklan yang dipersonalisasi dengan mengunjungi Pengaturan Iklan Google (adssettings.google.com). Pengunjung UE/EEA/Inggris ditampilkan banner persetujuan sesuai dengan GDPR dan disajikan iklan non-personalisasi kecuali persetujuan diberikan.",
-        "Cookie. Selain cookie iklan dan persetujuan yang dijelaskan di atas, situs ini tidak memasang cookie pelacakan. Preferensi bahasa Anda dapat disimpan secara lokal di peramban Anda.",
-        "Newsletter. Jika Anda berlangganan newsletter kami, kami menyimpan alamat email Anda dengan penyedia email kami semata-mata untuk mengirimkan newsletter kepada Anda. Setiap email berisi tautan berhenti berlangganan sekali klik, dan kami menggunakan persetujuan ganda (double opt-in).",
-        "Hak Anda. Berdasarkan GDPR, Anda berhak mengakses, mengoreksi, atau menghapus data pribadi yang kami simpan tentang Anda (yang, bagi sebagian besar pengunjung, tidak ada). Hubungi kami menggunakan detail di halaman Kontak.",
+        "Skrip pihak ketiga. Situs ini tidak memuat skrip pihak ketiga dan tidak menjalankan analitik atau iklan.",
+        "Cookie. Satu-satunya cookie menyimpan preferensi bahasa (NEXT_LOCALE). Tidak ada cookie lain yang dipasang.",
+        "Hak Anda. Kami tidak mengumpulkan data pribadi pengunjung.",
         "Perubahan. Kami dapat memperbarui kebijakan ini seiring berkembangnya situs; tanggal di atas selalu mencerminkan revisi terbaru."
       ]
     },

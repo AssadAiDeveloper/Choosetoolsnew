@@ -33,23 +33,23 @@
     "why3t": "Instantané par conception",
     "why3d": "Pas de temps d'envoi, pas de file d'attente, pas d'attente de téléchargement. Un fichier de 100 Mo commence à être traité dès que vous le déposez.",
     "impactTitle": "Des outils qui rendent la pareille",
-    "impact1t": "Planter un arbre",
-    "impact1n": "1$",
-    "impact1u": "par dollar",
-    "impact1d": "Chaque dollar plante un arbre réel via nos partenaires.",
-    "impact2t": "Creuser un puits",
-    "impact2n": "1",
-    "impact2u": "puits = village",
-    "impact2d": "Un puits apporte de l'eau propre à toute une communauté.",
-    "impact3t": "Parrainer un orphelin",
-    "impact3n": "1",
-    "impact3u": "parrainage = avenir",
-    "impact3d": "Un parrainage donne à un enfant un foyer, une éducation et un avenir.",
+    "impact1t": "Soutenir la reforestation",
+    "impact1n": "—",
+    "impact1u": "à confirmer",
+    "impact1d": "Les chiffres précis doivent encore être confirmés.",
+    "impact2t": "Soutenir l'accès à l'eau",
+    "impact2n": "—",
+    "impact2u": "à confirmer",
+    "impact2d": "Les chiffres précis doivent encore être confirmés.",
+    "impact3t": "Soutenir les enfants",
+    "impact3n": "—",
+    "impact3u": "à confirmer",
+    "impact3d": "Les chiffres précis doivent encore être confirmés.",
     "impactCta": "Faire un don"
   },
   "privacy": {
     "badge": "Envoyé sur nos serveurs : 0 octet",
-    "note": "Cet outil fonctionne entièrement dans votre navigateur. Votre fichier n'est jamais envoyé où que ce soit."
+    "note": "Cet outil fonctionne entièrement dans votre navigateur. Aucun script tiers ; le seul cookie enregistre votre préférence de langue (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -1239,20 +1239,18 @@
       "responseTitle": "Délai de réponse",
       "responseDesc": "Généralement un ou deux jours ouvrés.",
       "operatorTitle": "Exploité par",
-      "operatorDesc": "ChooseTools est exploité par hoursmedia, aux Pays-Bas.",
+      "operatorDesc": "Ce site est exploité par {name}. Les informations légales sont en cours de confirmation.",
       "filesTitle": "À propos de vos fichiers",
       "filesDesc": "Comme tout le traitement se fait dans votre navigateur, nous ne pouvons ni voir ni récupérer un fichier sur lequel vous avez travaillé. Pour les problèmes liés à un fichier, décrivez le type de fichier et les étapes qui ont mené au problème."
     },
     "privacy": {
       "title": "Politique de confidentialité",
       "body": [
-        "Dernière mise à jour : juillet 2026. Cette politique explique quelles données ChooseTools (exploité par hoursmedia) traite et ne traite pas lorsque vous utilisez ce site.",
+        "Dernière mise à jour : juillet 2026. Cette politique explique quelles données ChooseTools traite et ne traite pas lorsque vous utilisez ce site.",
         "Vos fichiers. Tous les outils de ce site traitent les fichiers localement dans votre navigateur à l'aide de JavaScript et de WebAssembly. Vos fichiers ne sont jamais téléversés, stockés ni même vus par nos serveurs. Vous pouvez le vérifier en vous déconnectant d'Internet après le chargement d'une page d'outil — l'outil continue de fonctionner.",
-        "Analytics. Nous utilisons des statistiques agrégées respectueuses de la vie privée pour comprendre quels outils sont utilisés et améliorer le site. Cela peut inclure les pages visitées, le type de navigateur, la localisation au niveau du pays et la source de référence. Cela n'inclut jamais le contenu de vos fichiers ou de vos textes.",
-        "Publicité. Ce site peut afficher des publicités servies par Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour diffuser des annonces basées sur vos visites antérieures sur ce site ou d'autres sites. Vous pouvez désactiver la publicité personnalisée en consultant les paramètres des annonces Google (adssettings.google.com). Les visiteurs de l'UE/EEE/Royaume-Uni voient une bannière de consentement conformément au RGPD et se voient servir des publicités non personnalisées sauf si un consentement est donné.",
-        "Cookies. Hormis les cookies publicitaires et de consentement décrits ci-dessus, ce site ne dépose aucun cookie de suivi. Votre préférence de langue peut être stockée localement dans votre navigateur.",
-        "Lettre d'information. Si vous vous abonnez à notre lettre d'information, nous stockons votre adresse e-mail auprès de notre fournisseur d'e-mails uniquement pour vous l'envoyer. Chaque e-mail contient un lien de désabonnement en un clic, et nous utilisons un double opt-in.",
-        "Vos droits. En vertu du RGPD, vous avez le droit d'accéder aux données personnelles que nous détenons sur vous, de les corriger ou de les supprimer (ce qui, pour la plupart des visiteurs, ne représente rien). Contactez-nous via les coordonnées figurant sur la page Contact.",
+        "Scripts tiers. Ce site ne charge aucun script tiers et n'exécute ni analyse ni publicité.",
+        "Cookies. Le seul cookie enregistre votre préférence de langue (NEXT_LOCALE). Aucun autre cookie n'est défini.",
+        "Vos droits. Nous ne collectons aucune donnée personnelle sur les visiteurs.",
         "Modifications. Nous pouvons mettre à jour cette politique à mesure que le site évolue ; la date ci-dessus reflète toujours la dernière révision."
       ]
     },

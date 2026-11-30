@@ -33,23 +33,23 @@
     "why3t": "Onmiddellijk door ontwerp",
     "why3d": "Geen uploadtijd, geen wachtrij, geen downloadwachttijd. Een bestand van 100 MB begint met verwerken op het moment dat je het neerzet.",
     "impactTitle": "Tools die teruggeven",
-    "impact1t": "Plant een boom",
-    "impact1n": "1$",
-    "impact1u": "per dollar",
-    "impact1d": "Elke dollar plant een echte boom via onze partners.",
-    "impact2t": "Graaf een put",
-    "impact2n": "1",
-    "impact2u": "put = dorp",
-    "impact2d": "Eén put brengt schoon water naar een hele gemeenschap.",
-    "impact3t": "Steun een wees",
-    "impact3n": "1",
-    "impact3u": "sponsoring = toekomst",
-    "impact3d": "Eén sponsoring geeft een kind een thuis, onderwijs en een toekomst.",
+    "impact1t": "Herbebossing steunen",
+    "impact1n": "—",
+    "impact1u": "nog te bevestigen",
+    "impact1d": "Specifieke cijfers moeten nog worden bevestigd.",
+    "impact2t": "Schoon water steunen",
+    "impact2n": "—",
+    "impact2u": "nog te bevestigen",
+    "impact2d": "Specifieke cijfers moeten nog worden bevestigd.",
+    "impact3t": "Kinderen steunen",
+    "impact3n": "—",
+    "impact3u": "nog te bevestigen",
+    "impact3d": "Specifieke cijfers moeten nog worden bevestigd.",
     "impactCta": "Doneer nu"
   },
   "privacy": {
     "badge": "Geüpload naar onze servers: 0 bytes",
-    "note": "Deze tool draait volledig in je browser. Je bestand wordt nooit ergens heen gestuurd."
+    "note": "Deze tool werkt volledig in je browser. Geen scripts van derden; het enige cookie bewaart je taalvoorkeur (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
