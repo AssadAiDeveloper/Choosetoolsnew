@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "PDF online entsperren — Passwort entfernen",
+  "description": "Entfernen Sie ein PDF-Passwort kostenlos online: Geben Sie das bekannte Passwort ein, entsperren Sie die Datei lokal im Browser und laden Sie eine nutzbare Kopie herunter – ohne Upload.",
+  "keywords": [
+    "PDF entsperren",
+    "PDF-Passwort entfernen",
+    "Passwort von PDF entfernen",
+    "PDF online entsperren",
+    "geschütztes PDF öffnen",
+    "PDF entschlüsseln",
+    "PDF ohne Passwort öffnen"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Warum ein PDF entsperrt werden muss",
+      "paragraphs": [
+        "Kontoauszüge, unterschriebene Verträge und archivierte Berichte kommen oft passwortgeschützt an. [unlock-pdf:PDF entsperren] entfernt diese Hürde, wenn Sie das Passwort kennen, damit Sie das Dokument wieder lesen, drucken oder bearbeiten können.",
+        "Das Tool umgeht keinen Schutz: Sie müssen das vorhandene Benutzerpasswort eingeben. Es öffnet die Datei lediglich lokal und erstellt eine ungeschützte Kopie."
+      ]
+    },
+    {
+      "heading": "So entfernen Sie ein PDF-Passwort",
+      "paragraphs": [
+        "Öffnen Sie das Tool, wählen Sie Ihr PDF und geben Sie das bekannte Passwort ein.",
+        "Die Datei wird im Browser entschlüsselt und jede Seite als saubere, entsperrte PDF-Seite gerendert, die Sie sofort herunterladen können. Da die entsperrte Kopie aus Seitenbildern besteht, bleiben auswählbarer Text und Formularfelder nicht erhalten – behalten Sie das Original, wenn Sie Text bearbeiten müssen."
+      ]
+    },
+    {
+      "heading": "Was Sie vorher brauchen",
+      "paragraphs": [
+        "Sie brauchen das richtige Benutzerpasswort. Eine reine Besitzerbeschränkung erlaubt das Öffnen manchmal ohne Passwort, aber eine gesperrte Datei benötigt weiterhin das vom Absender geteilte Passwort.",
+        "Ist das Passwort verloren, kann es dieses Tool nicht erraten oder wiederherstellen. Bitten Sie den Absender um das Passwort oder die ungeschützte Originaldatei. Für eine neue Passphrase erstellt [password-generator:der Passwort-Generator] im Handumdrehen starke Zufallsschlüssel."
+      ]
+    },
+    {
+      "heading": "Datenschutz beim lokalen Entsperren",
+      "paragraphs": [
+        "Ein vertrauliches Dokument nur zum Entfernen des Passworts an einen externen Dienst zu senden, widerspricht dem Zweck von Privatsphäre.",
+        "Hier läuft die Entschlüsselung auf Ihrem Rechner: kein Konto, kein Upload, kein Wasserzeichen – unter Windows, macOS, Linux und in mobilen Browsern gleich. Schließen Sie den Tab: Auf unseren Servern wird nichts über Ihr Dokument gespeichert."
+      ]
+    },
+    {
+      "heading": "Wann Entsperren in den Workflow passt",
+      "paragraphs": [
+        "Eine passwortgeschützte Zusammenführung lässt sich mit [unlock-pdf:PDF entsperren] wieder öffnen, bevor Sie [pdf-editor:Änderungen] vornehmen oder mit [pdf-redaction:Schwärzungen] sensible Details entfernen. Danach bereinigen Sie die Datei mit [pdf-metadata:Metadaten bereinigen] oder verkleinern sie mit [compress-pdf:Komprimierung] für E-Mails.",
+        "Die entsperrte Kopie behält Seitenlayout und Darstellung und lässt sich so leicht drucken, teilen und archivieren."
+      ]
+    },
+    {
+      "heading": "Nur die Kopien behalten, die Sie brauchen",
+      "paragraphs": [
+        "Eine entsperrte PDF ist leichter zu bearbeiten, aber auch leichter weiterzuleiten. Bewahren Sie sie sorgfältig auf und löschen Sie alte Kopien, wenn Sie sie nicht mehr brauchen.",
+        "Teilen Sie sensible Dokumente über einen anderen Kanal als Passwörter oder Zugangsdaten und bewahren Sie das geschützte Original als Beleg auf."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Brauche ich das PDF-Passwort?",
+      "a": "Ja. Geben Sie das vorhandene Benutzerpasswort ein, um die Datei zu entschlüsseln; das Tool umgeht oder errät keine Passwörter."
+    },
+    {
+      "q": "Bleibt in der entsperrten PDF auswählbarer Text erhalten?",
+      "a": "Nein. Die entsperrte Kopie wird aus Seitenbildern erstellt, daher sind Text und Formularfelder nicht auswählbar. Behalten Sie das Original, wenn Sie Text bearbeiten müssen."
+    },
+    {
+      "q": "Wird meine Datei hochgeladen?",
+      "a": "Nein. Entschlüsselung und Darstellung laufen lokal in Ihrem Browser; Datei und Passwort verlassen Ihr Gerät nicht."
+    },
+    {
+      "q": "Ist das Entsperren kostenlos?",
+      "a": "Ja. Ohne Konto, Wasserzeichen oder Upload funktioniert das Tool in jedem modernen Browser auf Desktop und Mobilgerät."
+    },
+    {
+      "q": "Kann ich ein PDF mit vergessenem Passwort entsperren?",
+      "a": "Nein. Eine Passwortwiederherstellung ist hier nicht möglich; bitten Sie den Absender um das Passwort oder eine ungeschützte Kopie."
+    }
+  ]
+}

@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Générateur de certificats : Créez des certificats personnalisés en ligne gratuitement",
   "description": "Générateur de certificats gratuit pour créer de beaux certificats personnalisés de réussite, d'accomplissement ou de participation, exportés en PDF. Privé, dans votre navigateur, sans inscription.",
-  "keywords": ["générateur de certificats", "créer un certificat en ligne", "fabricant de certificats", "certificat de réussite", "créer un certificat gratuit", "certificat de mérite", "modèle de certificat"],
+  "keywords": [
+    "générateur de certificats",
+    "créer un certificat en ligne",
+    "fabricant de certificats",
+    "certificat de réussite",
+    "créer un certificat gratuit",
+    "certificat de mérite",
+    "modèle de certificat"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Les certificats au sein de la suite bureautique",
       "paragraphs": [
-        "Archivez avec des [pdf-to-text:enregistrements extraits], protégez avec un [protect-pdf:chiffrement] et compressez avec une [compress-pdf:compression] pour l'envoi par courriel.",
+        "Archivez avec des [pdf-to-text:enregistrements extraits], déverrouillez un certificat protégé par mot de passe avec [unlock-pdf:Déverrouiller un PDF] si nécessaire, puis compressez avec une [compress-pdf:compression] pour l'envoi par courriel.",
         "La suite complète est gratuite et basée sur navigateur, couvrant l'intégralité du cycle de vie du certificat, de la création à la diffusion.",
         "De l'instant de l'accomplissement à l'enregistrement partagé, proprement et en toute confidentialité."
       ]

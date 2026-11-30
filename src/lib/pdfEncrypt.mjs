@@ -1,5 +1,5 @@
 /**
- * Password-protection helpers for the "Remove PDF Password" tool.
+ * Helpers for the "Unlock PDF" tool.
  *
  * The bundled PDF library (pdf-lib) can read and write PDFs but cannot
  * decrypt encrypted documents. Rather than silently re-saving an encrypted

@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Ein PDF online kostenlos flachlegen: Annotationen, Formulare und Ebenen in eine Schicht brennen",
   "description": "Legen Sie ein PDF online kostenlos mit ChooseTools flach. Brennen Sie Annotationen, Formularfelder und Transparenzebenen in eine einzige einfache Schicht, sodass Formeln, Felder und Effekte überall identisch dargestellt werden.",
-  "keywords": ["pdf flachlegen", "pdf online kostenlos flachlegen", "pdf-formulare flachlegen", "pdf-bearbeitungen einbrennen", "transparenz-pdf flachlegen", "ebenen aus pdf entfernen", "pdf-flachlegung tool"],
+  "keywords": [
+    "pdf flachlegen",
+    "pdf online kostenlos flachlegen",
+    "pdf-formulare flachlegen",
+    "pdf-bearbeitungen einbrennen",
+    "transparenz-pdf flachlegen",
+    "ebenen aus pdf entfernen",
+    "pdf-flachlegung tool"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Wann innerhalb eines breiteren PDF-Workflows flachgelegt werden sollte",
       "paragraphs": [
-        "Typische Pipelines flachen am Ende ab: ein Formular ausfüllen, es schützen, dann die finale Version für ein gesperrtes Archiv flachlegen. Kombinieren Sie hier mit [protect-pdf:PDF-Verschlüsselung] für eine Datei, die sowohl unveränderlich als auch zugangskontrolliert ist.",
+        "Typische Pipelines flachen am Ende ab: ein Formular ausfüllen, die finale Version für ein beständiges Archiv flachlegen und eine passwortgeschützte Quelle mit [unlock-pdf:PDF entsperren] öffnen, wenn Sie darauf zurückkommen müssen.",
         "Alternativ normalisieren Sie zuerst das Dokument mit [rotate-pdf:Drehung] und [delete-pdf-pages:Seitenbereinigung], flachen zuletzt ab und komprimieren das fertige Artefakt mit [compress-pdf:PDF-Komprimierung].",
         "Die gesamte Suite teilt dasselbe uploadfreie Datenschutzmodell, sodass Sie Schritte zuverlässig von Anfang bis Ende verketten können.",
         "Jedes nachfolgende Tool arbeitet an der bereits lokalen Datei, sodass eine lange Pipeline immer noch null Bytes über das Netzwerk überträgt."

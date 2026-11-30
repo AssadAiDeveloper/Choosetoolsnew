@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "Como Dividir Páginas PDF Online Grátis: Extraia Páginas de Um PDF Sem Carregar",
   "description": "Divida páginas PDF online grátis com o ChooseTools. Separe um PDF grande em vários ficheiros mais pequenos, extraia páginas individuais ou intervalos, tudo no seu navegador com total privacidade.",
-  "keywords": ["dividir pdf online grátis", "separar pdf em páginas", "extrair páginas de pdf", "dividir ficheiro pdf", "separar páginas pdf", "ferramenta de separar pdf", "dividir pdf sem carregar"],
+  "keywords": [
+    "dividir pdf online grátis",
+    "separar pdf em páginas",
+    "extrair páginas de pdf",
+    "dividir ficheiro pdf",
+    "separar páginas pdf",
+    "ferramenta de separar pdf",
+    "dividir pdf sem carregar"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Perguntas Frequentes Sobre a Divisão de PDFs",
       "paragraphs": [
-        "Posso dividir um PDF sem instalar software? Sim — tudo funciona no navegador, pelo que nunca é necessária nenhuma instalação. A divisão degradará a qualidade de impressão? Não; as páginas extraídas mantêm os seus vetores originais, fontes incorporadas e resolução. Que formatos posso dividir? Qualquer PDF, incluindo digitalizações e ficheiros protegidos por palavra-passe, uma vez que a palavra-passe tenha sido removida com ferramentas [protect-pdf:segurança de PDF]. Existe algum limite de páginas? Não existe limite artificial; o único limite é a memória disponível no seu dispositivo.",
+        "Posso dividir um PDF sem instalar software? Sim — tudo funciona no navegador, pelo que nunca é necessária nenhuma instalação. A divisão degradará a qualidade de impressão? Não; as páginas extraídas mantêm os seus vetores originais, fontes incorporadas e resolução. Que formatos posso dividir? Qualquer PDF, incluindo digitalizações e ficheiros protegidos por palavra-passe, uma vez que a palavra-passe tenha sido removida com [unlock-pdf:Desbloquear PDF]. Existe algum limite de páginas? Não existe limite artificial; o único limite é a memória disponível no seu dispositivo.",
         "Preciso de uma conta? Não é necessário nenhum registo, e não ter conta significa não haver cookies a rastrear os seus documentos. E se o meu ficheiro for muito grande? O processamento local trata até PDFs extremamente grandes mais rapidamente do que qualquer serviço de nuvem consegue, porque evita completamente as etapas de carregamento e transferência."
       ]
     }

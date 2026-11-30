@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "ID-Kaartgenerator: Maak Gratis Werknemers- en Studenten-ID-Kaarten Online",
   "description": "Gratis ID-kaartgenerator om werknemers-, studenten- en evenement-ID-kaarten te maken met foto en gegevens, geëxporteerd als PDF. Privé, in je browser, geen aanmelding.",
-  "keywords": ["id kaart generator", "id kaart online maken", "id kaart maker", "werknemers id kaart", "studenten id kaart", "gratis id kaart maken", "badge generator"],
+  "keywords": [
+    "id kaart generator",
+    "id kaart online maken",
+    "id kaart maker",
+    "werknemers id kaart",
+    "studenten id kaart",
+    "gratis id kaart maken",
+    "badge generator"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "ID-Kaarten in de Officesuite",
       "paragraphs": [
-        "Vereenvoudig eerst foto's met [id-photo:ID-fotobewerking], bouw dan kaarten hier en beveilig archieven met [protect-pdf:versleuteling].",
+        "Vereenvoudig eerst foto's met [id-photo:ID-fotobewerking], bouw dan kaarten hier en ontgrendel een beveiligd archief met [unlock-pdf:PDF ontgrendelen] wanneer u het wilt bijwerken.",
         "De volledige suite is gratis en browsergebaseerd.",
         "Van foto tot gelamineerde badge, in-house."
       ]

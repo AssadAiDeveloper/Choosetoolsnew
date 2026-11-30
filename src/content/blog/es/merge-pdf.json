@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "Cómo Fusionar Archivos PDF Online Gratis: Combina Documentos PDF Sin Subir Archivos",
   "description": "Aprende a fusionar archivos PDF online gratis con ChooseTools. Combina dos o más documentos PDF en un solo archivo en tu navegador sin subidas, sin marcas de agua y sin necesidad de registrarte.",
-  "keywords": ["fusionar pdf online gratis", "combinar archivos pdf", "unir varios pdf", "juntar páginas de pdf", "fusor de pdf", "cómo fusionar pdf", "combinar documentos pdf"],
+  "keywords": [
+    "fusionar pdf online gratis",
+    "combinar archivos pdf",
+    "unir varios pdf",
+    "juntar páginas de pdf",
+    "fusor de pdf",
+    "cómo fusionar pdf",
+    "combinar documentos pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "Cuándo Combinar el Fusionador con Otras Herramientas de PDF",
       "paragraphs": [
         "Una fusión rara vez es el último paso en un flujo de trabajo de documentos. Se combina bien con el resto del conjunto para producir un archivo final pulido.",
-        "Comprime el resultado fusionado antes de enviarlo por correo si tu archivo combinado es grande, o si lo estás adjuntando a un portal de cliente que limita el tamaño: la herramienta de [compress-pdf:compresión de PDF] mantiene la alta calidad mientras reduce el tamaño. Protege las fusiones confidenciales con [protect-pdf:cifrado de PDF] para que solo los destinatarios pretendidos puedan abrirlas, y elimina los metadatos privados con el editor de [pdf-metadata:metadatos de PDF] antes de la distribución.",
+        "Comprime el resultado fusionado antes de enviarlo por correo si tu archivo combinado es grande, o si lo estás adjuntando a un portal de cliente que limita el tamaño: la herramienta de [compress-pdf:compresión de PDF] mantiene la alta calidad mientras reduce el tamaño. Si el archivo fusionado está protegido con contraseña, ábrelo de nuevo con [unlock-pdf:Desbloquear PDF] antes de compartirlo y elimina los metadatos privados con el editor de [pdf-metadata:metadatos de PDF] antes de la distribución.",
         "Para presentaciones, fusionar varias presentaciones de diapositivas y luego convertir el resultado con [pdf-to-jpg:PDF a JPG] te da una forma rápida de convertir las diapositivas en imágenes compartibles. El conjunto completo está diseñado alrededor de estas combinaciones, por lo que todas las herramientas comparten la misma arquitectura de privacidad primero y sin subida."
       ]
     },

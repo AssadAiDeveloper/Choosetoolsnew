@@ -2,7 +2,15 @@
   "slug": "pdf-to-text",
   "title": "Hoe Tekst Uit PDF Gratis Online Extraheer: Converteer PDF naar Bewerkbare Tekst",
   "description": "Extraheer tekst uit een PDF gratis online met ChooseTools. Zet PDF-pagina's om naar platte, bewerkbare tekst direct in je browser met OCR-ondersteuning en volledige privacy.",
-  "keywords": ["pdf naar tekst", "tekst uit pdf gratis online extraheren", "pdf naar tekst converteren", "pdf tekst extraheren", "tekst kopiëren uit pdf", "pdf naar txt converter", "tekst extraheren uit gescande pdf"],
+  "keywords": [
+    "pdf naar tekst",
+    "tekst uit pdf gratis online extraheren",
+    "pdf naar tekst converteren",
+    "pdf tekst extraheren",
+    "tekst kopiëren uit pdf",
+    "pdf naar txt converter",
+    "tekst extraheren uit gescande pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Van Tekstextractie Terug naar PDF: Een Gesloten Kringloop",
       "paragraphs": [
-        "Na het extraheren en bewerken, bouw je een bijgewerkt PDF op met tools uit de suite, en [merge-pdf:voeg] vervolgens samen, [protect-pdf:bewerk] en [compress-pdf:comprimeer] het finale product.",
+        "Na het extraheren en bewerken, bouw je een bijgewerkt PDF op met tools uit de suite, en [merge-pdf:voeg] en [compress-pdf:comprimeer] vervolgens het finale product; gebruik [unlock-pdf:PDF ontgrendelen] als je een beveiligde bron opnieuw wilt openen.",
         "Gratis tekstextractie plus gratis documentbouw geeft je een volledig lokale kantoorpijplijn.",
         "De kern: PDF's hoeven geen kooien meer voor je tekst te zijn — met een gratis in-browser extractor zijn je woorden altijd herbruikbaar.",
         "Elke stap blijft op je apparaat, dus de volledige cyclus van vergrendelde PDF naar bijgewerkt document blijft privé, snel en volledig gratis."

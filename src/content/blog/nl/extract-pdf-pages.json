@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Hoe u gratis online pagina's uit een PDF extraheert: een paginabereik als nieuw PDF opslaan",
   "description": "Extraheer gratis online pagina's uit een PDF met ChooseTools. Trek losse pagina's of bereiken uit elk document en sla ze als nieuw PDF op, zonder één byte te uploaden.",
-  "keywords": ["pagina's uit pdf extraheren", "pagina uit pdf gratis online extraheren", "pdf-pagina's opslaan", "pagina's uit pdf halen", "pdf-pagina's naar nieuw bestand extraheren", "pdf-paginanextractor", "een bereik van pagina's uit pdf extraheren"],
+  "keywords": [
+    "pagina's uit pdf extraheren",
+    "pagina uit pdf gratis online extraheren",
+    "pdf-pagina's opslaan",
+    "pagina's uit pdf halen",
+    "pdf-pagina's naar nieuw bestand extraheren",
+    "pdf-paginanextractor",
+    "een bereik van pagina's uit pdf extraheren"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Enkele-pagina-extractie voor handtekeningen, omslagen en bewijzen",
       "paragraphs": [
         "Enkele-pagina-extractie is het dagelijks werk van juridische en administratieve praktijken: het isoleren van een handtekeningpagina, een attestatie, een certificaatpagina of een streepjescodedeel uit een langer document.",
-        "Deze eenpagina-PDF's zijn ideale kandidaten voor beveiligde levering. Na extractie kunt u de pagina met [protect-pdf:PDF-codering] vergrendelen, zodat alleen beoogde ontvangers het geïsoleerde certificaat of formulier kunnen lezen.",
+        "Deze eenpagina-PDF's zijn na extractie eenvoudig te delen; als het bronbestand met een wachtwoord beveiligd is, open het dan eerst met [unlock-pdf:PDF ontgrendelen] zodat het geïsoleerde certificaat of formulier leesbaar is.",
         "De geëxtraheerde pagina ziet er exact uit als in de bron — dezelfde lay-out, dezelfde lettertypen — omdat het het originele paginaobject is dat apart wordt opgeslagen, geen screenshot.",
         "De geïsoleerde pagina's drukken ook netjes op één vel af, daarom vragen verificatie- en complianceteams er zo vaak om."
       ]

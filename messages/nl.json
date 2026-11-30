@@ -1053,21 +1053,12 @@
       "faq2q": "Kan ik de pagina-oriëntatie wijzigen?",
       "faq2a": "Ja. Bij A4-pagina's kun je staand of liggend kiezen; anders past de pagina elke afbeelding automatisch aan."
     },
-    "protect-pdf": {
-      "name": "PDF-wachtwoord verwijderen",
-      "desc": "Verwijder het wachtwoord en ontgrendel beveiligde PDF-bestanden.",
-      "long": "Upload een wachtwoordbeveiligde PDF waarvoor je toestemming hebt en deze tool slaat hem opnieuw op zonder het wachtwoord, volledig in je browser. Het bestand verlaat nooit je apparaat.",
-      "faq1q": "Welke versleutelde PDF's worden ondersteund?",
-      "faq1a": "PDF's die gebruikmaken van gangbare wachtwoordversleuteling kunnen meestal worden geopend en opnieuw worden opgeslagen zonder het wachtwoord. Sommige zeldzame of sterk beveiligde documenten worden mogelijk niet ondersteund.",
-      "faq2q": "Wordt het echt lokaal verwerkt?",
-      "faq2a": "Ja. Het volledige proces draait op je apparaat en er wordt niets naar een server geüpload."
-    },
     "pdf-redaction": {
-      "name": "PDF-redactie",
-      "desc": "Maak gevoelige tekst in je PDF permanent zwart.",
-      "long": "Typ de woorden die je wilt verbergen en deze tool vindt elk voorkomen op alle pagina's, waarmee er vóór het exporteren effen zwarte vakken overheen worden geverfd. De verwijderde tekst verschijnt niet meer in de uitvoer.",
+      "name": "PDF-gegevens zwart maken",
+      "desc": "Verberg gevoelige woorden in een PDF. Pagina's worden als afbeeldingen geëxporteerd, zodat de verborgen tekst echt verdwijnt.",
+      "long": "Typ de woorden die je wilt verbergen; de tool zwart ze op alle pagina's. Daarna worden de pagina's als afbeeldingen geëxporteerd: de verborgen woorden zijn uit het bestand verwijderd, maar de rest van de tekst is niet meer doorzoekbaar of selecteerbaar.",
       "faq1q": "Wordt de verborgen tekst echt verwijderd?",
-      "faq1a": "Ja. De overeenkomende tekst wordt in het geëxporteerde bestand bedekt met een permanent zwarte rechthoek, niet slechts verborgen.",
+      "faq1a": "Ja. De pagina's worden als afbeeldingen opgeslagen, dus de verborgen woorden staan niet meer in het bestand. De resterende tekst is niet selecteerbaar of doorzoekbaar.",
       "faq2q": "Werkt het op gescande PDF's?",
       "faq2a": "Het werkt op PDF's die tekst bevatten. In gescande pagina's zonder tekstlaag kunnen geen woorden worden gezocht."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "De kaart voldoet aan de ISO ID-1-standaard (85,6 × 54 mm, het formaat van een creditcard of identiteitsbewijs), geëxporteerd op 300 DPI.",
       "faq2q": "Codeert de barcode mijn werknemersnummer?",
       "faq2a": "Ja — zowel de CODE128-barcode als de QR-code slaan het werknemersnummer op dat u invoert, zodat de badge door standaardlezers kan worden gescand."
+    },
+    "unlock-pdf": {
+      "name": "PDF ontgrendelen",
+      "desc": "Ontgrendel een met een wachtwoord beveiligde PDF die je mag gebruiken. De ontgrendelde kopie bestaat uit pagina-afbeeldingen.",
+      "long": "Ontgrendel een met een wachtwoord beveiligde PDF die je mag gebruiken, volledig in je browser. Het bestand verlaat je apparaat nooit. De ontgrendelde kopie bestaat uit pagina-afbeeldingen, dus tekst kan niet worden geselecteerd of doorzocht.",
+      "faq1q": "Welke versleutelde PDF's worden ondersteund?",
+      "faq1a": "PDF's met gangbare wachtwoordversleuteling kunnen meestal worden geopend en zonder wachtwoord worden opgeslagen. Zeldzame of sterk beveiligde documenten worden mogelijk niet ondersteund. Het resultaat is een op afbeeldingen gebaseerde kopie, dus tekst is niet selecteerbaar.",
+      "faq2q": "Wordt het echt lokaal verwerkt?",
+      "faq2a": "Ja. Het hele proces draait op je apparaat en er wordt niets geüpload. De ontgrendelde kopie bestaat uit pagina-afbeeldingen, dus tekst kan niet worden geselecteerd of doorzocht."
     }
   },
   "footer": {
-    "rights": "Snelle, veilige tools in je browser die je gegevens beschermen en een indruk in de wereld achterlaten.",
-    "madeBy": "Gemaakt door hoursmedia",
+    "rights": "Geen scripts van derden, alleen een cookie voor de taalvoorkeur (NEXT_LOCALE).",
+    "madeBy": "Gemaakt door ChooseTools",
     "toolsCol": "Hulpmiddelen",
     "popularCol": "Populaire tools",
     "companyCol": "Bedrijf",

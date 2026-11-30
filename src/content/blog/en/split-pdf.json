@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "How to Split PDF Pages Online Free: Extract Pages From a PDF Without Uploading",
   "description": "Split PDF pages online free with ChooseTools. Divide one large PDF into several smaller files, extract single pages or ranges, right in your browser with complete privacy.",
-  "keywords": ["split pdf online free", "divide pdf into pages", "extract pages from pdf", "split pdf file", "separate pdf pages", "pdf splitter tool", "split pdf without uploading"],
+  "keywords": [
+    "split pdf online free",
+    "divide pdf into pages",
+    "extract pages from pdf",
+    "split pdf file",
+    "separate pdf pages",
+    "pdf splitter tool",
+    "split pdf without uploading"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Common Questions About Splitting PDFs",
       "paragraphs": [
-        "Can I split a PDF without installing software? Yes — everything runs in the browser, so no installation is ever required. Will splitting degrade print quality? No; extracted pages keep their original vectors, embedded fonts and resolution. Which formats can I split? Any PDF, including scanned and password-protected_files once the password has been removed with [protect-pdf:PDF security] tools. Is there a page limit? There is no artificial cap; the only limit is the memory your device has available.",
+        "Can I split a PDF without installing software? Yes — everything runs in the browser, so no installation is ever required. Will splitting degrade print quality? No; extracted pages keep their original vectors, embedded fonts and resolution. Which formats can I split? Any PDF, including scanned and password-protected files once the password has been removed with [unlock-pdf:Unlock PDF]. Is there a page limit? There is no artificial cap; the only limit is the memory your device has available.",
         "Do I need an account? No registration is needed at all, and no account means no cookies tracking your documents. What if my file is very large? Local processing handles even extremely large PDFs faster than any cloud service can, because you skip the upload and download steps entirely."
       ]
     }

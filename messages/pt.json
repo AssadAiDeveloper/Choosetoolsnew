@@ -1053,21 +1053,12 @@
       "faq2q": "Posso mudar a orientação da página?",
       "faq2a": "Sim. Ao usar páginas A4 pode escolher retrato ou paisagem; caso contrário, a página ajusta-se automaticamente a cada imagem."
     },
-    "protect-pdf": {
-      "name": "Desbloquear PDF",
-      "desc": "Remova a palavra-passe e desbloqueie ficheiros PDF protegidos.",
-      "long": "Carregue um PDF protegido por palavra-passe para o qual tenha permissão de utilização e esta ferramenta grava-o novamente sem a palavra-passe, inteiramente no seu navegador. O ficheiro nunca sai do seu dispositivo.",
-      "faq1q": "Que PDF encriptados são suportados?",
-      "faq1a": "Os PDF que usam encriptação comum por palavra-passe podem normalmente ser abertos e gravados novamente sem a palavra-passe. Alguns documentos raros ou fortemente protegidos podem não ser suportados.",
-      "faq2q": "É mesmo processado localmente?",
-      "faq2a": "Sim. Todo o processo corre no seu dispositivo e nada é enviado para qualquer servidor."
-    },
     "pdf-redaction": {
-      "name": "Redação de PDF",
-      "desc": "Apague permanentemente texto sensível no seu PDF.",
-      "long": "Escreva as palavras que quer ocultar e esta ferramenta encontra cada ocorrência em todas as páginas, pintando caixas pretas sólidas por cima antes de exportar. O texto removido deixa de aparecer na saída.",
+      "name": "Ocultação de dados em PDF",
+      "desc": "Oculte palavras sensíveis num PDF. As páginas são exportadas como imagens para que o texto ocultado seja realmente removido.",
+      "long": "Escreva as palavras que pretende ocultar; a ferramenta tapa-as em todas as páginas. Em seguida as páginas são exportadas como imagens: as palavras ocultadas são removidas do ficheiro, mas o restante texto deixa de ser pesquisável ou selecionável.",
       "faq1q": "O texto oculto é mesmo removido?",
-      "faq1a": "Sim. O texto correspondente é coberto com um retângulo preto permanente no ficheiro exportado, não apenas oculto.",
+      "faq1a": "Sim. As páginas são guardadas como imagens, pelo que as palavras ocultadas já não estão no ficheiro. O texto restante não é selecionável nem pesquisável.",
       "faq2q": "Funciona em PDF digitalizados?",
       "faq2a": "Funciona em PDF que contenham texto. As páginas digitalizadas sem camada de texto não podem ser pesquisadas por palavras."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "O cartão segue o padrão ISO ID-1 (85,6 × 54 mm, o tamanho de um cartão de crédito ou de um documento de identidade), exportado a 300 DPI.",
       "faq2q": "O código de barras codifica o meu número de funcionário?",
       "faq2a": "Sim — o código de barras CODE128 e o QR code armazenam ambos o ID de funcionário que introduz, para que o crachá possa ser lido por leitores padrão."
+    },
+    "unlock-pdf": {
+      "name": "Desbloquear PDF",
+      "desc": "Desbloqueie um PDF protegido por palavra-passe que tenha permissão para usar. A cópia desbloqueada é feita de imagens das páginas.",
+      "long": "Desbloqueie um PDF protegido por palavra-passe que tenha permissão para usar, inteiramente no seu navegador. O ficheiro nunca sai do seu dispositivo. A cópia desbloqueada é feita de imagens das páginas, pelo que o texto não pode ser selecionado nem pesquisado.",
+      "faq1q": "Quais os PDF encriptados suportados?",
+      "faq1a": "Os PDF que usam encriptação de palavra-passe comum podem geralmente ser abertos e guardados sem a palavra-passe. Documentos raros ou muito protegidos podem não ser suportados. O resultado é uma cópia baseada em imagens, pelo que o texto não é selecionável.",
+      "faq2q": "O processo é mesmo local?",
+      "faq2a": "Sim. Todo o processo decorre no seu dispositivo e nada é carregado. A cópia desbloqueada é feita de imagens das páginas, pelo que o texto não pode ser selecionado nem pesquisado."
     }
   },
   "footer": {
-    "rights": "Ferramentas rápidas e seguras no seu navegador, que protegem os seus dados e deixam uma marca no mundo.",
-    "madeBy": "Criado pela hoursmedia",
+    "rights": "Sem scripts de terceiros, apenas um cookie de preferência de idioma (NEXT_LOCALE).",
+    "madeBy": "Criado pela ChooseTools",
     "toolsCol": "Ferramentas",
     "popularCol": "Ferramentas populares",
     "companyCol": "Empresa",

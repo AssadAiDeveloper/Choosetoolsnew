@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Generador de Facturas: Crea Facturas Profesionales Online Gratis",
   "description": "Generador de facturas gratuito para crear facturas profesionales con artículos, impuestos y totales, descargable como PDF, directamente en tu navegador. Sin registro, sin subidas, totalmente privado.",
-  "keywords": ["generador de facturas", "crear factura online gratis", "hacedor de facturas", "plantilla de factura gratuita", "hacer una factura", "generador de facturas pdf", "factura freelance"],
+  "keywords": [
+    "generador de facturas",
+    "crear factura online gratis",
+    "hacedor de facturas",
+    "plantilla de factura gratuita",
+    "hacer una factura",
+    "generador de facturas pdf",
+    "factura freelance"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Facturación Integrada en la Suite Documental",
       "paragraphs": [
-        "Exporta y luego [compress-pdf:comprime] para correo electrónico, [protect-pdf:cifra] para confidencialidad, o [pdf-to-text:extrae texto] para contabilidad.",
+        "Exporta y luego [compress-pdf:comprime] para correo electrónico, desbloquea una factura protegida con contraseña con [unlock-pdf:Desbloquear PDF] cuando necesites editarla, o [pdf-to-text:extrae texto] para contabilidad.",
         "La suite completa es gratuita y funciona en el navegador, cubriendo todo el ciclo de facturación y archivo.",
         "Desde el trabajo realizado hasta la factura pagada, de forma fluida y privada."
       ]

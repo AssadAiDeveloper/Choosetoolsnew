@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "Generador de Tarjetas de Identificación: Crea Tarjetas de Empleado y Estudiante Online Gratis",
   "description": "Generador de tarjetas de identificación gratuito para crear tarjetas de empleado, estudiante y eventos con foto y detalles, exportadas como PDF. Privado, en tu navegador, sin registro.",
-  "keywords": ["generador de tarjetas de identificación", "hacer tarjeta de identificación online", "creador de tarjetas de identificación", "tarjeta de identificación de empleado", "tarjeta de identificación de estudiante", "crear tarjeta de identificación gratis", "generador de credenciales"],
+  "keywords": [
+    "generador de tarjetas de identificación",
+    "hacer tarjeta de identificación online",
+    "creador de tarjetas de identificación",
+    "tarjeta de identificación de empleado",
+    "tarjeta de identificación de estudiante",
+    "crear tarjeta de identificación gratis",
+    "generador de credenciales"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Tarjetas de Identificación en la Suite de Oficina",
       "paragraphs": [
-        "Simplifica las fotos primero con [id-photo:preparación de foto para ID], luego crea las tarjetas aquí y protege los archivos con [protect-pdf:cifrado].",
+        "Simplifica las fotos primero con [id-photo:preparación de foto para ID], luego crea las tarjetas aquí y desbloquea un archivo protegido con contraseña con [unlock-pdf:Desbloquear PDF] cuando necesites actualizarlo.",
         "La suite completa es gratuita y funciona en el navegador.",
         "Desde la foto hasta la acreditación laminada, internamente."
       ]

@@ -1053,21 +1053,12 @@
       "faq2q": "Puis-je changer l'orientation de la page ?",
       "faq2a": "Oui. Avec des pages A4, vous pouvez choisir portrait ou paysage ; sinon, la page s'adapte automatiquement à chaque image."
     },
-    "protect-pdf": {
-      "name": "Déverrouiller un PDF",
-      "desc": "Retirez le mot de passe et déverrouillez des fichiers PDF protégés.",
-      "long": "Téléversez un PDF protégé par mot de passe que vous avez le droit d'utiliser et cet outil le ré-enregistre sans le mot de passe, entièrement dans votre navigateur. Le fichier ne quitte jamais votre appareil.",
-      "faq1q": "Quels PDF chiffrés sont pris en charge ?",
-      "faq1a": "Les PDF utilisant un chiffrement par mot de passe courant peuvent généralement être ouverts et ré-enregistrés sans le mot de passe. Certains documents rares ou fortement protégés peuvent ne pas être pris en charge.",
-      "faq2q": "Est-ce vraiment traité localement ?",
-      "faq2a": "Oui. Tout le processus s'exécute sur votre appareil et rien n'est téléversé sur un quelconque serveur."
-    },
     "pdf-redaction": {
-      "name": "Rédaction de PDF",
-      "desc": "Noircissez définitivement le texte sensible de votre PDF.",
-      "long": "Saisissez les mots à masquer et cet outil trouve chaque occurrence sur toutes les pages, peignant des boîtes noires pleines par-dessus avant l'export. Le texte supprimé n'apparaît plus dans la sortie.",
+      "name": "Masquage de données dans un PDF",
+      "desc": "Masquez les mots sensibles dans un PDF. Les pages sont exportées en images pour que le texte masqué soit réellement supprimé.",
+      "long": "Saisissez les mots à masquer : l'outil les cache sur toutes les pages. Les pages sont ensuite exportées en images : les mots masqués sont retirés du fichier, mais le reste du texte n'est plus consultable ni sélectionnable.",
       "faq1q": "Le texte caché est-il vraiment supprimé ?",
-      "faq1a": "Oui. Le texte correspondant est couvert d'un rectangle noir permanent dans le fichier exporté, pas simplement masqué.",
+      "faq1a": "Oui. Les pages sont enregistrées comme images, donc les mots masqués ne figurent plus dans le fichier. Le reste du texte n'est ni sélectionnable ni consultable.",
       "faq2q": "Cela fonctionne-t-il sur les PDF numérisés ?",
       "faq2a": "Cela fonctionne sur les PDF qui contiennent du texte. Les pages numérisées sans couche de texte ne peuvent pas être recherchées pour des mots."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "La carte respecte la norme ISO ID-1 (85,6 × 54 mm, la taille d'une carte bancaire ou d'une pièce d'identité), exportée en 300 DPI.",
       "faq2q": "Le code-barres encode-t-il mon numéro d'employé ?",
       "faq2a": "Oui — le code-barres CODE128 et le QR code stockent tous deux l'identifiant d'employé que vous saisissez, afin que le badge puisse être lu par les lecteurs standard."
+    },
+    "unlock-pdf": {
+      "name": "Déverrouiller un PDF",
+      "desc": "Déverrouillez un PDF protégé par mot de passe que vous êtes autorisé à utiliser. La copie déverrouillée est composée d'images de pages.",
+      "long": "Déverrouillez un PDF protégé par mot de passe que vous êtes autorisé à utiliser, entièrement dans votre navigateur. Le fichier ne quitte jamais votre appareil. La copie déverrouillée est composée d'images de pages ; le texte n'est donc ni sélectionnable ni recherchable.",
+      "faq1q": "Quels PDF chiffrés sont pris en charge ?",
+      "faq1a": "Les PDF utilisant un chiffrement par mot de passe courant peuvent généralement être ouverts et enregistrés sans le mot de passe. Certains documents rares ou très protégés peuvent ne pas être pris en charge. Le résultat est une copie en images, donc le texte n'est pas sélectionnable.",
+      "faq2q": "Le traitement est-il vraiment local ?",
+      "faq2a": "Oui. Tout le traitement se déroule sur votre appareil et rien n'est téléversé. La copie déverrouillée est composée d'images de pages ; le texte n'est donc ni sélectionnable ni recherchable."
     }
   },
   "footer": {
-    "rights": "Des outils rapides et sécurisés dans votre navigateur, qui protègent vos données et laissent une trace dans le monde.",
-    "madeBy": "Créé par hoursmedia",
+    "rights": "Aucun script tiers, seulement un cookie de préférence de langue (NEXT_LOCALE).",
+    "madeBy": "Créé par ChooseTools",
     "toolsCol": "Outils",
     "popularCol": "Outils populaires",
     "companyCol": "Entreprise",

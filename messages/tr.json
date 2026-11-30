@@ -1053,21 +1053,12 @@
       "faq2q": "Sayfa orientasyonunu değiştirebilir miyim?",
       "faq2a": "Evet. A4 sayfalar kullanırken dikey veya yatay seçebilirsiniz; aksi takdirde sayfa her görseli otomatik olarak sığdırır."
     },
-    "protect-pdf": {
-      "name": "PDF Şifresini Kaldır",
-      "desc": "PDF şifresini kaldırın ve kilitli PDF dosyalarınızın kilidini açın.",
-      "long": "Şifre korumalı, kullanma izniniz olan bir PDF yükleyin ve bu araç onu şifre olmadan tarayıcınızda tamamen yeniden kaydeder. Dosya cihazınızdan asla çıkmaz.",
-      "faq1q": "Hangi şifreli PDF'ler destekleniyor?",
-      "faq1a": "Yaygın şifreleme kullanan PDF'ler genellikle şifre olmadan açılıp yeniden kaydedilebilir. Bazı nadir veya güçlü korumalı belgeler desteklenmeyebilir.",
-      "faq2q": "Gerçekten yerel olarak işleniyor mu?",
-      "faq2a": "Evet. Tüm süreç cihazınızda çalışır ve hiçbir şey herhangi bir sunucuya yüklenmez."
-    },
     "pdf-redaction": {
-      "name": "PDF Kırmızılama",
-      "desc": "PDF'inizdeki hassas metni kalıcı olarak silin.",
-      "long": "Gizlenmesini istediğiniz kelimeleri yazın ve bu araç tüm sayfalarda her görünümü bulur, dışa aktarmadan önce üzerlerine katı siyah kutular çizer. Kaldırılan metin artık çıktıda görünmez.",
+      "name": "PDF veri gizleme",
+      "desc": "PDF'deki hassas kelimeleri gizleyin. Gizli metnin gerçekten kaldırılması için sayfalar görüntü olarak dışa aktarılır.",
+      "long": "Gizlemek istediğiniz kelimeleri yazın; araç bunları tüm sayfalarda karartır. Sayfalar daha sonra görüntü olarak dışa aktarılır: gizli kelimeler dosyadan kaldırılır, ancak kalan metin aranabilir veya seçilebilir değildir.",
       "faq1q": "Gizlenen metin gerçekten kaldırılıyor mu?",
-      "faq1a": "Evet. Eşleşen metin dışa aktarılan dosyada kalıcı bir siyah dikdörtgenle kaplanır, yalnızca gizlenmez.",
+      "faq1a": "Evet. Sayfalar görüntü olarak kaydedilir, bu nedenle gizli kelimeler dosyada bulunmaz. Kalan metin seçilebilir veya aranabilir değildir.",
       "faq2q": "Taranmış PDF'lerde çalışır mı?",
       "faq2a": "Metin içeren PDF'lerde çalışır. Metin katmanı olmayan taranmış sayfalarda kelime aranamaz."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "Kart ISO ID-1 standardına (85,6 × 54 mm, kredi kartı veya kimlik kartı boyutu) uygundur ve 300 DPI ile dışa aktarılır.",
       "faq2q": "Barkod personel numaramı kodluyor mu?",
       "faq2a": "Evet — CODE128 barkodu ve QR kodu, girdiğiniz personel numarasını saklar, böylece rozet standart okuyucularla taranabilir."
+    },
+    "unlock-pdf": {
+      "name": "PDF kilidini aç",
+      "desc": "Kullanma izniniz olan şifreli bir PDF'nin kilidini açın. Açılan kopya sayfa görüntülerinden oluşur.",
+      "long": "Kullanma izniniz olan şifreli bir PDF'nin kilidini tamamen tarayıcınızda açın. Dosya cihazınızdan hiç çıkmaz. Açılan kopya sayfa görüntülerinden oluştuğu için metin seçilemez veya aranamaz.",
+      "faq1q": "Hangi şifreli PDF'ler desteklenir?",
+      "faq1a": "Yaygın parola şifrelemesi kullanan PDF'ler genellikle açılabilir ve parola olmadan kaydedilebilir. Nadir veya çok güçlü korunan belgeler desteklenmeyebilir. Sonuç görüntü tabanlı bir kopyadır, bu nedenle metin seçilemez.",
+      "faq2q": "İşlem gerçekten yerel mi?",
+      "faq2a": "Evet. Tüm işlem cihazınızda çalışır ve hiçbir şey yüklenmez. Açılan kopya sayfa görüntülerinden oluştuğu için metin seçilemez veya aranamaz."
     }
   },
   "footer": {
-    "rights": "Tarayıcınızda verilerinizi koruyan ve dünyada iz bırakan hızlı ve güvenli araçlar.",
-    "madeBy": "hoursmedia tarafından yapılmıştır",
+    "rights": "Üçüncü taraf komut dosyası yok, yalnızca dil tercihi çerezi (NEXT_LOCALE).",
+    "madeBy": "ChooseTools tarafından yapılmıştır",
     "toolsCol": "Araçlar",
     "popularCol": "Popüler araçlar",
     "companyCol": "Şirket",

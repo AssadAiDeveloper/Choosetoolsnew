@@ -46,7 +46,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     privacy: PRIVACY,
     related: ["pdf-to-excel", "pdf-to-text", "merge-pdf"],
   },
-  "protect-pdf": {
+  "unlock-pdf": {
     howTo: ["Upload a password-protected PDF.", "Enter the password when prompted.", "Download the unlocked PDF."],
     faqs: [
       { q: "Does it add a password?", a: "No, this tool removes a password." },

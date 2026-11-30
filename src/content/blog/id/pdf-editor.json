@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "Cara Mengedit PDF Online Gratis: Ubah Teks, Gambar, dan Tata Letak di Browser",
   "description": "Edit PDF online gratis dengan ChooseTools. Ubah teks, ganti gambar, dan sesuaikan tata letak di browser Anda dengan pratinjau langsung dan privasi total. Tanpa instalasi, tanpa unggahan, tanpa watermark.",
-  "keywords": ["edit pdf", "edit pdf online gratis", "edit teks di pdf", "editor pdf gratis", "ubah dokumen pdf", "edit pdf tanpa mengunggah", "ubah konten pdf"],
+  "keywords": [
+    "edit pdf",
+    "edit pdf online gratis",
+    "edit teks di pdf",
+    "editor pdf gratis",
+    "ubah dokumen pdf",
+    "edit pdf tanpa mengunggah",
+    "ubah konten pdf"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "Pengeditan sebagai Bagian dari Sentuhan Akhir",
       "paragraphs": [
-        "Pass akhir yang umum memadukan edit dengan [compress-pdf:kompresi], [watermark-pdf:watermarking], dan [protect-pdf:enkripsi] sebelum dikirim.",
+        "Pass akhir yang umum memadukan koreksi teks dengan [compress-pdf:kompresi] dan [watermark-pdf:watermarking]; jika sumbernya dilindungi kata sandi, buka dengan [unlock-pdf:Buka Kunci PDF] sebelum dikirim.",
         "Perbaikan satu halaman tidak lagi memerlukan membuka seluruh suite desktop.",
         "Pengeditan berbasis browser yang gratis menjembatani jurang antara «hampir final» dan «terkirim»."
       ]

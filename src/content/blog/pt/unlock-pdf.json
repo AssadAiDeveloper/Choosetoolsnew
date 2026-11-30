@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "Desbloquear PDF online grátis: remover palavra-passe",
+  "description": "Remova a palavra-passe de um PDF grátis online com a ChooseTools: introduza a palavra-passe que conhece, desbloqueie o ficheiro localmente no navegador e descarregue uma cópia utilizável sem carregar nada.",
+  "keywords": [
+    "desbloquear pdf",
+    "remover palavra-passe de pdf",
+    "tirar palavra-passe do pdf",
+    "desbloquear pdf online grátis",
+    "abrir pdf protegido por palavra-passe",
+    "desencriptar pdf online",
+    "pdf sem palavra-passe"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Porquê desbloquear um PDF",
+      "paragraphs": [
+        "Extratos bancários, contratos assinados e relatórios arquivados chegam frequentemente protegidos por palavra-passe. [unlock-pdf:Desbloquear PDF] remove esse obstáculo quando conhece a palavra-passe, para poder ler, imprimir ou editar o documento novamente.",
+        "A ferramenta não contorna a segurança: tem de introduzir a palavra-passe de utilizador existente. Limita-se a abrir o ficheiro localmente e a entregar-lhe uma cópia sem proteção para trabalhar."
+      ]
+    },
+    {
+      "heading": "Como remover a palavra-passe de um PDF",
+      "paragraphs": [
+        "Abra a ferramenta, escolha o seu PDF e introduza a palavra-passe que já conhece.",
+        "O ficheiro é desencriptado no navegador e cada página é apresentada como um PDF limpo e desbloqueado, pronto a descarregar. Como a cópia desbloqueada é feita a partir de imagens das páginas, o texto selecionável e os campos de formulário não são preservados — mantenha o original se precisar de editar texto."
+      ]
+    },
+    {
+      "heading": "O que precisa antes de começar",
+      "paragraphs": [
+        "Precisa da palavra-passe de utilizador correta. Restrições de proprietário podem às vezes permitir a abertura sem palavra-passe, mas um ficheiro bloqueado continua a exigir a credencial partilhada pelo remetente.",
+        "Se a palavra-passe se perder, esta ferramenta não a consegue adivinhar nem recuperar; peça a palavra-passe ou o ficheiro original sem proteção ao remetente. Para criar uma nova frase, o [password-generator:gerador de palavras-passe] cria chaves aleatórias fortes em segundos."
+      ]
+    },
+    {
+      "heading": "Privacidade do desbloqueio local",
+      "paragraphs": [
+        "Enviar um documento confidencial para um serviço remoto apenas para remover uma palavra-passe contraria o objetivo de manter a privacidade.",
+        "Aqui a desencriptação corre no seu dispositivo: sem conta, sem carregamento, sem marca de água e com o mesmo comportamento no Windows, macOS, Linux e em navegadores móveis. Feche o separador e nada sobre o seu documento fica nos nossos servidores."
+      ]
+    },
+    {
+      "heading": "Quando o desbloqueio se encaixa no fluxo de trabalho",
+      "paragraphs": [
+        "Uma junção protegida por palavra-passe pode ser reaberta com [unlock-pdf:Desbloquear PDF] antes de [pdf-editor:editar o texto] ou de remover dados sensíveis com [pdf-redaction:ocultação]. Depois limpe o ficheiro com [pdf-metadata:limpar metadados] ou reduza-o com [compress-pdf:compressão] para e-mail.",
+        "A cópia desbloqueada mantém a disposição e a aparência das páginas, pelo que imprimir, partilhar ou arquivar continua simples."
+      ]
+    },
+    {
+      "heading": "Guarde apenas as cópias de que precisa",
+      "paragraphs": [
+        "Um PDF desbloqueado é mais fácil de usar, mas também de reenviar. Guarde-o com cuidado e elimine cópias antigas quando já não forem necessárias.",
+        "Partilhe documentos sensíveis num canal diferente do das palavras-passe ou credenciais e mantenha o ficheiro protegido original como registo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Preciso da palavra-passe do PDF?",
+      "a": "Sim. Introduza a palavra-passe de utilizador existente para desencriptar o ficheiro; esta ferramenta não contorna nem adivinha palavras-passe."
+    },
+    {
+      "q": "A cópia desbloqueada mantém texto selecionável?",
+      "a": "Não. A cópia é gerada a partir de imagens das páginas, pelo que o texto e os campos de formulário não são selecionáveis. Mantenha o original se precisar de editar texto."
+    },
+    {
+      "q": "O meu ficheiro é carregado?",
+      "a": "Não. A desencriptação e a apresentação ocorrem localmente no navegador; o ficheiro e a palavra-passe nunca saem do seu dispositivo."
+    },
+    {
+      "q": "O desbloqueio é grátis?",
+      "a": "Sim. Sem conta, marca de água ou carregamento — a ferramenta funciona em qualquer navegador moderno, em computador ou telemóvel."
+    },
+    {
+      "q": "Posso desbloquear um PDF cuja palavra-passe esqueci?",
+      "a": "Não. A recuperação de palavras-passe não é possível aqui; peça a palavra-passe ou uma cópia sem proteção a quem enviou o documento."
+    }
+  ]
+}

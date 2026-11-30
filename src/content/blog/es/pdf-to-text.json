@@ -2,7 +2,15 @@
   "slug": "pdf-to-text",
   "title": "Cómo Extraer Texto de un PDF Gratis en Línea: Convierte PDF en Texto Editable",
   "description": "Extrae texto de un PDF gratis en línea con ChooseTools. Transforma páginas de PDF en texto plano y editable directamente en tu navegador con soporte listo para OCR y total privacidad.",
-  "keywords": ["pdf a texto", "extraer texto de pdf gratis en línea", "convertir pdf a texto", "extractor de texto pdf", "copiar texto de pdf", "convertidor pdf a txt", "extraer texto de pdf escaneado"],
+  "keywords": [
+    "pdf a texto",
+    "extraer texto de pdf gratis en línea",
+    "convertir pdf a texto",
+    "extractor de texto pdf",
+    "copiar texto de pdf",
+    "convertidor pdf a txt",
+    "extraer texto de pdf escaneado"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "De la Extracción de Texto Vuelta al PDF: Un Bucle Cerrado",
       "paragraphs": [
-        "Después de extraer y editar, reconstruye un PDF actualizado con herramientas de toda la suite, luego [merge-pdf:fúnelo], [protect-pdf:protégelo] y [compress-pdf:comprímelo].",
+        "Después de extraer y editar, reconstruye un PDF actualizado con herramientas de toda la suite, luego [merge-pdf:fúnelo] y [compress-pdf:comprímelo] y usa [unlock-pdf:Desbloquear PDF] si necesitas volver a abrir una fuente protegida.",
         "Extracción gratuita de texto más construcción gratuita de documentos te entrega una tubería de oficina completamente local.",
         "La conclusión: los PDFs dejan de ser jaulas para tu texto: con un extractor gratuito en el navegador, tus palabras siempre son reutilizables.",
         "Cada etapa permanece en tu máquina, por lo que el bucle completo desde un PDF bloqueado hasta un documento renovado permanece privado, rápido y completamente gratuito."

@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "PDF Sayfalarını Çevrimiçi Olarak Ücretsiz Nasıl Bölünür: PDF'ten Sayfaları Yüklemeden Ayıklayın",
   "description": "ChooseTools ile PDF sayfalarını çevrimiçi olarak ücretsiz bölün. Tek bir büyük PDF'i birkaç küçük dosyaya bölün, tek sayfaları veya aralıkları ayıklayın; hepsi tarayıcınızda ve tamamen gizli biçimde.",
-  "keywords": ["pdf çevrimiçi ücretsiz bölme", "pdf'i sayfalara bölme", "pdf'ten sayfa ayıklama", "pdf dosyasını bölme", "pdf sayfalarını ayırma", "pdf bölme aracı", "yüklemeden pdf bölme"],
+  "keywords": [
+    "pdf çevrimiçi ücretsiz bölme",
+    "pdf'i sayfalara bölme",
+    "pdf'ten sayfa ayıklama",
+    "pdf dosyasını bölme",
+    "pdf sayfalarını ayırma",
+    "pdf bölme aracı",
+    "yüklemeden pdf bölme"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "PDF Bölme Hakkında Sık Sorulan Sorular",
       "paragraphs": [
-        "Yazılım kurmadan bir PDF'i bölebilir miyim? Evet — her şey tarayıcıda çalışır, bu yüzden kurulum asla gerekmez. Bölme baskı kalitesini düşürür mü? Hayır; ayıklanan sayfalar orijinal vektörlerini, gömülü yazı tiplerini ve çözünürlüklerini korur. Hangi formatları bölebilirim? [protect-pdf:PDF güvenlik] araçlarıyla parola kaldırıldıktan sonra taranmış ve parola korumalı dosyalar dahil her türlü PDF'i bölebilirsiniz. Sayfa sınırı var mı? Yapay bir sınır yoktur; tek sınır cihazınızın kullanılabilir belleğidir.",
+        "Yazılım kurmadan bir PDF'i bölebilir miyim? Evet — her şey tarayıcıda çalışır, bu yüzden kurulum asla gerekmez. Bölme baskı kalitesini düşürür mü? Hayır; ayıklanan sayfalar orijinal vektörlerini, gömülü yazı tiplerini ve çözünürlüklerini korur. Hangi formatları bölebilirim? [unlock-pdf:PDF kilidini aç] ile parola kaldırıldıktan sonra taranmış ve parola korumalı dosyalar dahil her türlü PDF'i bölebilirsiniz. Sayfa sınırı var mı? Yapay bir sınır yoktur; tek sınır cihazınızın kullanılabilir belleğidir.",
         "Hesaba ihtiyacım var mı? Hiçbir kayıt gerekmez ve hesap olmaması, belgelerinizi izleyen çerezlerin de olmaması demektir. Ya dosyam çok büyükse? Yerel işleme, son derece büyük PDF'leri bile bulut hizmetlerinden daha hızlı işler çünkü yükleme ve indirme adımlarını tamamen atlarsınız."
       ]
     }

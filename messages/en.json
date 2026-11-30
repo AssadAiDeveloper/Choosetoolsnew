@@ -1053,21 +1053,12 @@
       "faq2q": "Can I change the page orientation?",
       "faq2a": "Yes. When using A4 pages you can pick portrait or landscape; otherwise the page fits each image automatically."
     },
-    "protect-pdf": {
-      "name": "Remove PDF Password",
-      "desc": "Upload a password-protected PDF you have permission to use and this tool re-saves it without the password, entirely in your browser. The unlocked copy is made of page images.",
-      "long": "Upload a password-protected PDF you have permission to use and this tool re-saves it without the password, entirely in your browser. The file never leaves your device. The unlocked copy is made of page images, so text can't be selected or searched.",
-      "faq1q": "Which encrypted PDFs are supported?",
-      "faq1a": "PDFs that use common password encryption can usually be opened and re-saved without the password. Some rare or strongly protected documents may not be supported. The result is an image-based copy, so text is not selectable.",
-      "faq2q": "Is it really processed locally?",
-      "faq2a": "Yes. The entire process runs on your device and nothing is uploaded to any server. The unlocked copy is made of page images, so text can't be selected or searched."
-    },
     "pdf-redaction": {
       "name": "PDF Redaction",
-      "desc": "Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export.",
-      "long": "Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export. The removed text no longer appears in the output.",
+      "desc": "Hide sensitive words in a PDF. Pages are exported as images so the hidden text is really gone.",
+      "long": "Type the words you want hidden and this tool finds every occurrence across all pages and blacks them out. The pages are then exported as images: the hidden words are removed from the file, but the rest of the page is no longer searchable or selectable.",
       "faq1q": "Is the hidden text really removed?",
-      "faq1a": "Yes. The matching text is covered with a permanent black rectangle in the exported file, not merely hidden.",
+      "faq1a": "Yes. Pages are exported as images, so the hidden words are not in the file at all. Note that the remaining text is not selectable or searchable.",
       "faq2q": "Does it work on scanned PDFs?",
       "faq2a": "It works on PDFs that contain text. Scanned pages without a text layer cannot be searched for words."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "The card matches the ISO ID-1 standard (85.6 × 54 mm, the size of a credit card or national ID), exported at 300 DPI.",
       "faq2q": "Does the barcode encode my employee number?",
       "faq2a": "Yes – the CODE128 barcode and the QR code both store the employee ID you enter, so the badge can be scanned by standard readers."
+    },
+    "unlock-pdf": {
+      "name": "Unlock PDF",
+      "desc": "Unlock a password-protected PDF you have permission to use. The unlocked copy is made of page images.",
+      "long": "Unlock a password-protected PDF you have permission to use, entirely in your browser. The file never leaves your device. The unlocked copy is made of page images, so text cannot be selected or searched.",
+      "faq1q": "Which encrypted PDFs are supported?",
+      "faq1a": "PDFs using common password encryption can usually be opened and saved without the password. Rare or strongly protected documents may not be supported. The result is an image-based copy, so text is not selectable.",
+      "faq2q": "Is it really processed locally?",
+      "faq2a": "Yes. The entire process runs on your device and nothing is uploaded. The unlocked copy is made of page images, so text cannot be selected or searched."
     }
   },
   "footer": {
-    "rights": "Fast, safe tools in your browser that protect your data and make an impact in the world.",
-    "madeBy": "Built by hoursmedia",
+    "rights": "No third-party scripts, only a language-preference cookie (NEXT_LOCALE).",
+    "madeBy": "Built by ChooseTools",
     "toolsCol": "Tools",
     "popularCol": "Popular tools",
     "companyCol": "Company",

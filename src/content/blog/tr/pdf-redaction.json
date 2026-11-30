@@ -2,7 +2,15 @@
   "slug": "pdf-redaction",
   "title": "PDF'i Çevrimiçi Ücretsiz Karartma: Hassas Metni Kalıcı Olarak Kaldırın",
   "description": "ChooseTools ile PDF metnini çevrimiçi ücretsiz karartın. Gizli kelimeleri, sayıları ve bölümleri tarayıcıda tam gizlilikle kalıcı olarak karalayın ve kaldırın.",
-  "keywords": ["pdf karartma", "pdf'den hassas metin kaldırma", "pdf'te metin karalama", "pdf'i çevrimiçi ücretsiz karartma", "pdf karartma aracı", "pdf'te kelime sansürleme", "pdf'ten gizli metni silme"],
+  "keywords": [
+    "pdf karartma",
+    "pdf'den hassas metin kaldırma",
+    "pdf'te metin karalama",
+    "pdf'i çevrimiçi ücretsiz karartma",
+    "pdf karartma aracı",
+    "pdf'te kelime sansürleme",
+    "pdf'ten gizli metni silme"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -70,7 +78,7 @@
     {
       "heading": "Paylaşım Öncesi Kontrol Listesinde Karartma",
       "paragraphs": [
-        "Dışarıya dağıtımdan önce: belirli içeriği karartın, gizli veriler için [pdf-metadata:meta veriyi] temizleyin ve iletim için dosyayı [protect-pdf:şifreleyin].",
+        "Dışarıya dağıtımdan önce: belirli içeriği karartın, gizli veriler için [pdf-metadata:meta veriyi] temizleyin ve üzerinde çalışmadan önce parola korumalı kaynağı [unlock-pdf:PDF kilidini aç] ile açın.",
         "Arşivleme için, temizlenen kayıtları hafif tutmak üzere [compress-pdf:sıkıştırma] ile birlikte kullanın.",
         "Hassas içerik, artık tamamen tarayıcı içinde ücretsiz olarak sunulan kalıcı kaldırmayı hak eder.",
         "Bu kontrol listesini izlemek, riskli bir yayını paylaşmaktan emin olduğunuz kontrollü ve bilinçli bir belgeye dönüştürür."

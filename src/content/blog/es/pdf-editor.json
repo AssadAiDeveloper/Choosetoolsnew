@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "Cómo Editar un PDF Online Gratis: Cambia Texto, Imágenes y Diseño en el Navegador",
   "description": "Edita un PDF online gratis con ChooseTools. Modifica texto, sustituye imágenes y ajusta el diseño en tu navegador con vista previa en vivo y total privacidad. Sin instalación, sin subidas, sin marcas de agua.",
-  "keywords": ["editar pdf", "editar pdf online gratis", "editar texto en pdf", "editor de pdf gratis", "modificar documento pdf", "editar pdf sin subir archivos", "cambiar contenido de pdf"],
+  "keywords": [
+    "editar pdf",
+    "editar pdf online gratis",
+    "editar texto en pdf",
+    "editor de pdf gratis",
+    "modificar documento pdf",
+    "editar pdf sin subir archivos",
+    "cambiar contenido de pdf"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "La Edición como Parte del Pulido Final",
       "paragraphs": [
-        "La pasada final habitual combina las ediciones con [compress-pdf:compresión], [watermark-pdf:marcas de agua] y [protect-pdf:cifrado] antes del envío.",
+        "La pasada final habitual combina las correcciones de texto con [compress-pdf:compresión] y [watermark-pdf:marcas de agua]; si el archivo original está protegido con contraseña, ábrelo con [unlock-pdf:Desbloquear PDF] antes del envío.",
         "Corregir una página ya no supone abrir toda una suite de escritorio.",
         "La edición gratuita en el navegador cierra la brecha entre «casi final» y «enviado»."
       ]

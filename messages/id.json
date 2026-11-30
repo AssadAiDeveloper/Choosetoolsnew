@@ -1053,21 +1053,12 @@
       "faq2q": "Bisakah saya mengubah orientasi halaman?",
       "faq2a": "Ya. Saat menggunakan halaman A4 Anda dapat memilih potret atau lanskap; jika tidak, halaman menyesuaikan dengan setiap gambar secara otomatis."
     },
-    "protect-pdf": {
-      "name": "Buka Kunci PDF",
-      "desc": "Buka kunci dan hapus kata sandi dari file PDF.",
-      "long": "Unggah PDF berproteksi kata sandi yang Anda berhak gunakan dan alat ini menyimpannya ulang tanpa kata sandi, sepenuhnya di peramban Anda. Berkas tidak pernah meninggalkan perangkat Anda.",
-      "faq1q": "PDF terenkripsi apa saja yang didukung?",
-      "faq1a": "PDF yang menggunakan enkripsi kata sandi umum biasanya dapat dibuka dan disimpan ulang tanpa kata sandi. Beberapa dokumen langka atau yang diproteksi kuat mungkin tidak didukung.",
-      "faq2q": "Apakah benar-benar diproses secara lokal?",
-      "faq2a": "Ya. Seluruh proses berjalan di perangkat Anda dan tidak ada yang diunggah ke server mana pun."
-    },
     "pdf-redaction": {
-      "name": "Redaksi PDF",
-      "desc": "Hitungam teks sensitif secara permanen dalam PDF Anda.",
-      "long": "Ketik kata-kata yang ingin disembunyikan dan alat ini menemukan setiap kemunculannya di semua halaman, mengecat kotak hitam pejal di atasnya sebelum Anda mengekspor. Teks yang dihapus tidak lagi muncul di keluaran.",
+      "name": "Penyembunyian data dalam PDF",
+      "desc": "Sembunyikan kata sensitif dalam PDF. Halaman diekspor sebagai gambar agar teks yang disembunyikan benar-benar hilang.",
+      "long": "Ketik kata yang ingin disembunyikan; alat ini menutupinya di semua halaman. Halaman lalu diekspor sebagai gambar: kata yang disembunyikan dihapus dari berkas, tetapi bagian lain tidak dapat dicari atau dipilih.",
       "faq1q": "Apakah teks tersembunyi benar-benar dihapus?",
-      "faq1a": "Ya. Teks yang cocok ditutup dengan persegi panjang hitam permanen di berkas yang diekspor, bukan sekadar disembunyikan.",
+      "faq1a": "Ya. Halaman disimpan sebagai gambar, jadi kata yang disembunyikan tidak ada lagi dalam berkas. Teks lainnya tidak dapat dipilih atau dicari.",
       "faq2q": "Apakah ini berfungsi pada PDF pindaian?",
       "faq2a": "Ini berfungsi pada PDF yang mengandung teks. Halaman pindaian tanpa lapisan teks tidak dapat dicari kata-katanya."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "Kartu mengikuti standar ISO ID-1 (85,6 × 54 mm, ukuran kartu kredit atau KTP), diekspor pada 300 DPI.",
       "faq2q": "Apakah kode batang menyimpan nomor karyawan saya?",
       "faq2a": "Ya — kode batang CODE128 dan kode QR sama-sama menyimpan ID karyawan yang Anda masukkan, sehingga lencana dapat dipindai oleh pemindai standar."
+    },
+    "unlock-pdf": {
+      "name": "Buka Kunci PDF",
+      "desc": "Buka kunci PDF berkata sandi yang boleh Anda gunakan. Salinan yang terbuka terdiri dari gambar halaman.",
+      "long": "Buka kunci PDF berkata sandi yang boleh Anda gunakan, sepenuhnya di browser Anda. Berkas tidak pernah meninggalkan perangkat Anda. Salinan yang terbuka terdiri dari gambar halaman, sehingga teks tidak dapat dipilih atau dicari.",
+      "faq1q": "PDF terenkripsi mana yang didukung?",
+      "faq1a": "PDF dengan enkripsi kata sandi umum biasanya dapat dibuka dan disimpan tanpa kata sandi. Dokumen langka atau sangat terlindungi mungkin tidak didukung. Hasilnya adalah salinan berbasis gambar, sehingga teks tidak dapat dipilih.",
+      "faq2q": "Apakah benar-benar diproses secara lokal?",
+      "faq2a": "Ya. Seluruh proses berjalan di perangkat Anda dan tidak ada yang diunggah. Salinan yang terbuka terdiri dari gambar halaman, sehingga teks tidak dapat dipilih atau dicari."
     }
   },
   "footer": {
-    "rights": "Alat cepat dan aman di peramban Anda yang melindungi data Anda dan membuat jejak di dunia.",
-    "madeBy": "Dibuat oleh hoursmedia",
+    "rights": "Tanpa skrip pihak ketiga, hanya cookie preferensi bahasa (NEXT_LOCALE).",
+    "madeBy": "Dibuat oleh ChooseTools",
     "toolsCol": "Alat",
     "popularCol": "Alat populer",
     "companyCol": "Perusahaan",

@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Briefgenerator: Professionelle Briefe online kostenlos schreiben",
   "description": "Kostenloser Briefgenerator zum Erstellen formeller und professioneller Briefe mit korrekter Struktur, exportiert als PDF. Privat, in Ihrem Browser, ohne Anmeldung, ohne Uploads.",
-  "keywords": ["Briefgenerator", "formellen Brief schreiben", "professioneller Brief", "Briefschreiber online", "Brief online kostenlos erstellen", "Briefvorlage formell", "Briefersteller"],
+  "keywords": [
+    "Briefgenerator",
+    "formellen Brief schreiben",
+    "professioneller Brief",
+    "Briefschreiber online",
+    "Brief online kostenlos erstellen",
+    "Briefvorlage formell",
+    "Briefersteller"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Briefe in der Dokumentensuite",
       "paragraphs": [
-        "Für Bewerbungen einen [cv-builder:Lebenslauf] anhängen, [merge-pdf:Zusatzseiten zusammenführen] und [protect-pdf:sensible Korrespondenz verschlüsseln].",
+        "Für Bewerbungen einen [cv-builder:Lebenslauf] anhängen, [merge-pdf:Zusatzseiten zusammenführen] und passwortgeschützte Korrespondenz mit [unlock-pdf:PDF entsperren] öffnen, wenn Sie daran arbeiten.",
         "Die Suite ist kostenlos und browsernativ und bildet einen vollständigen Dokument-Workflow.",
         "Von der leeren Seite bis zum abgeschickten Brief, reibungslos und privat."
       ]

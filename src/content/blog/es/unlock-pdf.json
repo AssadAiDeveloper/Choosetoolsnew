@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "Desbloquear PDF online gratis: quitar contraseña",
+  "description": "Quita la contraseña de un PDF gratis online: introduce la contraseña que conoces, desbloquea el archivo localmente en el navegador y descarga una copia usable sin subirlo.",
+  "keywords": [
+    "desbloquear pdf",
+    "quitar contraseña pdf",
+    "eliminar contraseña de pdf",
+    "desbloquear pdf online gratis",
+    "abrir pdf protegido con contraseña",
+    "descifrar pdf online",
+    "pdf sin contraseña"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Por qué hay que desbloquear un PDF",
+      "paragraphs": [
+        "Los extractos bancarios, los contratos firmados y los informes archivados suelen llegar protegidos con contraseña. [unlock-pdf:Desbloquear PDF] elimina esa barrera cuando conoces la contraseña, para que puedas leer, imprimir o editar el documento de nuevo.",
+        "La herramienta no elude la seguridad: debes introducir la contraseña de usuario existente. Solo abre el archivo localmente y te entrega una copia sin protección para trabajar con ella."
+      ]
+    },
+    {
+      "heading": "Cómo quitar la contraseña de un PDF",
+      "paragraphs": [
+        "Abre la herramienta, elige tu PDF e introduce la contraseña que ya conoces.",
+        "El archivo se descifra en el navegador y cada página se representa como una PDF limpia y desbloqueada que puedes descargar al instante. Como la copia desbloqueada se genera a partir de imágenes de página, no se conservan el texto seleccionable ni los campos de formulario; guarda el original si necesitas editar el texto."
+      ]
+    },
+    {
+      "heading": "Qué necesitas antes de empezar",
+      "paragraphs": [
+        "Necesitas la contraseña de usuario correcta. Las restricciones de propietario a veces permiten abrir sin contraseña, pero un archivo bloqueado sigue requiriendo la credencial que compartió el remitente.",
+        "Si pierdes la contraseña, esta herramienta no puede adivinarla ni recuperarla. Pide la contraseña o el archivo original sin protección al remitente. Para crear una frase nueva que compartir, [password-generator:el generador de contraseñas] crea claves aleatorias fuertes en un segundo."
+      ]
+    },
+    {
+      "heading": "Privacidad del desbloqueo local",
+      "paragraphs": [
+        "Enviar un documento confidencial a un servicio remoto solo para quitar la contraseña contradice el propósito de mantenerlo privado.",
+        "Aquí el descifrado ocurre en tu equipo: sin cuenta, sin subida, sin marca de agua y con el mismo comportamiento en Windows, macOS, Linux y navegadores móviles. Cierra la pestaña y nada sobre tu documento se guarda en nuestros servidores."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene desbloquear",
+      "paragraphs": [
+        "Una fusión protegida con contraseña puede volver a abrirse con [unlock-pdf:Desbloquear PDF] antes de [pdf-editor:editarla] o de eliminar datos sensibles con [pdf-redaction:el censurado]. Después limpia el archivo con [pdf-metadata:limpiar metadatos] o redúcelo con [compress-pdf:compresión] para el correo.",
+        "La copia desbloqueada conserva el diseño y el aspecto de las páginas, por lo que es fácil imprimirla, compartirla o archivarla."
+      ]
+    },
+    {
+      "heading": "Conserva solo las copias que necesitas",
+      "paragraphs": [
+        "Un PDF desbloqueado es más fácil de usar, pero también de reenviar. Guárdalo con cuidado y borra las copias antiguas cuando ya no las necesites.",
+        "Comparte los documentos sensibles por un canal distinto del de las contraseñas o credenciales, y conserva el archivo protegido original como registro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Necesito la contraseña del PDF?",
+      "a": "Sí. Introduce la contraseña de usuario existente para descifrar el archivo; esta herramienta no elude ni adivina contraseñas."
+    },
+    {
+      "q": "¿La copia desbloqueada mantiene el texto seleccionable?",
+      "a": "No. La copia se genera a partir de imágenes de las páginas, así que el texto y los campos de formulario no son seleccionables. Guarda el original si necesitas editar el texto."
+    },
+    {
+      "q": "¿Se sube mi archivo?",
+      "a": "No. El descifrado y el renderizado ocurren localmente en tu navegador; el archivo y la contraseña nunca salen de tu dispositivo."
+    },
+    {
+      "q": "¿Es gratis el desbloqueo?",
+      "a": "Sí. Sin cuenta, marca de agua ni subida: la herramienta funciona en cualquier navegador moderno de escritorio o móvil."
+    },
+    {
+      "q": "¿Puedo desbloquear un PDF si olvidé la contraseña?",
+      "a": "No. Aquí no es posible recuperar contraseñas; pide la contraseña o una copia sin protección a quien envió el documento."
+    }
+  ]
+}

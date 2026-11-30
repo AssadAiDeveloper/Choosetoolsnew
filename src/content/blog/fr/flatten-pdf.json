@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Comment aplatir un PDF en ligne gratuitement : intégrer les modifications, formulaires et calques en une seule couche",
   "description": "Aplatissez un PDF en ligne gratuitement avec ChooseTools. Intégrez les annotations, champs de formulaire et couches de transparence en une seule couche plate pour que les formules, champs et effets s'affichent de manière identique partout.",
-  "keywords": ["aplatir pdf", "aplatir pdf en ligne gratuitement", "aplatir les formulaires pdf", "intégrer les modifications pdf", "aplatir la transparence pdf", "supprimer les calques pdf", "outil d'aplatissement pdf"],
+  "keywords": [
+    "aplatir pdf",
+    "aplatir pdf en ligne gratuitement",
+    "aplatir les formulaires pdf",
+    "intégrer les modifications pdf",
+    "aplatir la transparence pdf",
+    "supprimer les calques pdf",
+    "outil d'aplatissement pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Quand aplatir dans le cadre d'un flux de travail PDF plus large",
       "paragraphs": [
-        "Les pipelines typiques aplatissent à la fin : remplir un formulaire, le protéger, puis aplatir la version finale pour une archive verrouillée. Combinez ici avec [protect-pdf:l'encryption PDF] pour un fichier à la fois non modifiable et contrôlé en accès.",
+        "Les pipelines typiques aplatissent à la fin : remplir un formulaire, aplatir la version finale pour un archive stable et déverrouiller une source protégée par mot de passe avec [unlock-pdf:Déverrouiller un PDF] lorsque vous devez la reprendre.",
         "Alternativement, normalisez d'abord le document avec la [rotate-pdf:rotation] et le [delete-pdf-pages:nettoyage des pages], aplatissez en dernier, et compressez l'artefact terminé avec [compress-pdf:compression PDF].",
         "La suite complète partage le même modèle de confidentialité sans téléchargement, vous permettant d'enchaîner les étapes en toute confiance du début à la fin.",
         "Chaque outil successif travaille sur le fichier déjà local, un long pipeline ne déplace donc toujours zéro octet à travers le réseau."

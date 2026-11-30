@@ -2,13 +2,21 @@
   "slug": "pdf-redaction",
   "title": "Como Redigir um PDF Online Grátis: Remover Permanentemente Texto Sensível",
   "description": "Redija texto em PDF online grátis com a ChooseTools. Bloqueie permanentemente e remova palavras, números e secções confidenciais do seu PDF no navegador com total privacidade.",
-  "keywords": ["redigir pdf", "remover texto sensível de pdf", "bloquear texto em pdf", "redigir pdf online grátis", "ferramenta de redação pdf", "censurar palavras em pdf", "apagar texto confidencial pdf"],
+  "keywords": [
+    "redigir pdf",
+    "remover texto sensível de pdf",
+    "bloquear texto em pdf",
+    "redigir pdf online grátis",
+    "ferramenta de redação pdf",
+    "censurar palavras em pdf",
+    "apagar texto confidencial pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
       "heading": "Redação Não é Cobrir — É Remover",
       "paragraphs": [
-        "Colocar uma caixa preta sobre texto num leitor esconde-o visualmente mas deixa as palavras subjacentes no ficheiro, recuperáveis por qualquer pessoa que saiba como procurar. A verdadeira [pdf-redaction:redação de PDF] remove permanentemente o conteúdo de forma que não pode ser recuperado de todo.",
+        "Colocar uma caixa preta sobre texto num leitor esconde-o visualmente mas deixa as palavras subjacentes no ficheiro, recuperáveis por qualquer pessoa que saiba como procurar. A verdadeira [pdf-redaction:ocultação de dados em PDF] remove permanentemente o conteúdo de forma que não pode ser recuperado de todo.",
         "Governos, escritórios de advocacia, consultórios médicos e equipas financeiras todos redigem: números pessoais, cláusulas privilegiadas, dados de saúde, segredos comerciais.",
         "A ChooseTools realiza redação genuína localmente no seu navegador. Áreas selecionadas são removidas do conteúdo da página permanentemente, e o PDF limpo é descarregado sem carregamento."
       ]
@@ -70,7 +78,7 @@
     {
       "heading": "Redação Na Lista de Verificação Pré-Partilha",
       "paragraphs": [
-        "Antes de distribuição externa: redija o conteúdo específico, limpe [pdf-metadata:metadados] para dados ocultos e [protect-pdf:encripte] o ficheiro para transmissão.",
+        "Antes de distribuição externa: redija o conteúdo específico, limpe [pdf-metadata:metadados] para dados ocultos e desbloqueie uma fonte protegida por palavra-passe com [unlock-pdf:Desbloquear PDF] antes de trabalhar nela.",
         "Para arquivo, combine com [compress-pdf:compressão] para manter os registos limpos enxutos.",
         "Conteúdo sensível merece remoção permanente, agora disponível gratuitamente, puramente no navegador.",
         "Seguir esta lista de verificação transforma um lançamento arriscado num documento controlado e deliberado que partilha com confiança."

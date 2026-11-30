@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Rechnungsgenerator: Professionelle Rechnungen kostenlos online erstellen",
   "description": "Kostenloser Rechnungsgenerator zur Erstellung professioneller Rechnungen mit Positionen, Steuern und Summen, downloadbar als PDF, direkt im Browser. Keine Registrierung, keine Uploads, volle Privatsphäre.",
-  "keywords": ["Rechnung generator", "Rechnung online kostenlos erstellen", "Rechnungssoftware", "kostenloses Rechnungsformat", "Rechnung erstellen", "Rechnung generator PDF", "Freelancer-Rechnung"],
+  "keywords": [
+    "Rechnung generator",
+    "Rechnung online kostenlos erstellen",
+    "Rechnungssoftware",
+    "kostenloses Rechnungsformat",
+    "Rechnung erstellen",
+    "Rechnung generator PDF",
+    "Freelancer-Rechnung"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Rechnungen im Dokumenten-Suite",
       "paragraphs": [
-        "Exportieren Sie, dann [compress-pdf:komprimieren] für E-Mail, [protect-pdf:verschlüsseln] für Vertraulichkeit oder [pdf-to-text:Text extrahieren] für die Buchhaltung.",
+        "Exportieren Sie, dann [compress-pdf:komprimieren] für E-Mail, entsperren Sie einen passwortgeschützten Beleg mit [unlock-pdf:PDF entsperren], wenn Sie ihn bearbeiten müssen, oder [pdf-to-text:Text extrahieren] für die Buchhaltung.",
         "Die komplette Suite ist kostenlos und browserbasiert und deckt den gesamten Abrechnungs- und Archivierungszyklus ab.",
         "Von der erbrachten Leistung bis zur bezahlten Rechnung – reibungslos und privat."
       ]

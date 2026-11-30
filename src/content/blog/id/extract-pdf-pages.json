@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Cara Mengekstrak Halaman dari PDF Online Gratis: Simpan Rentang Halaman sebagai PDF Baru",
   "description": "Ekstrak halaman dari PDF online gratis dengan ChooseTools. Ambil halaman tunggal atau rentang dari dokumen mana pun dan simpan sebagai PDF baru tanpa mengunggah satu byte pun.",
-  "keywords": ["ekstrak halaman dari pdf", "ekstrak halaman dari pdf online gratis", "simpan halaman pdf", "ambil halaman dari pdf", "ekstrak halaman pdf ke file baru", "ekstraktor halaman pdf", "ekstrak rentang halaman dari pdf"],
+  "keywords": [
+    "ekstrak halaman dari pdf",
+    "ekstrak halaman dari pdf online gratis",
+    "simpan halaman pdf",
+    "ambil halaman dari pdf",
+    "ekstrak halaman pdf ke file baru",
+    "ekstraktor halaman pdf",
+    "ekstrak rentang halaman dari pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Ekstraksi Halaman Tunggal untuk Tanda Tangan, Sampul, dan Bukti",
       "paragraphs": [
         "Ekstraksi halaman tunggal adalah makanan pokok pekerjaan hukum dan administrasi: mengisolasi halaman tanda tangan, pernyataan, halaman sertifikat, atau lembar kode batang dari dokumen yang lebih panjang.",
-        "PDF satu halaman ini adalah kandidat ideal untuk pengiriman yang dilindungi. Setelah ekstraksi Anda dapat mengunci halaman dengan [protect-pdf:enkripsi PDF], memastikan hanya penerima yang dituju yang dapat membaca sertifikat atau formulir yang diisolasi.",
+        "PDF satu halaman ini mudah dibagikan setelah diekstraksi; jika file sumber dilindungi kata sandi, buka terlebih dahulu dengan [unlock-pdf:Buka Kunci PDF] agar sertifikat atau formulir yang diisolasi dapat dibaca.",
         "Halaman yang diekstrak terlihat persis seperti di sumber — tata letak sama, font sama — karena ini adalah objek halaman asli yang disimpan secara mandiri, bukan tangkapan layar.",
         "Halaman yang diisolasi juga tercetak bersih di satu lembar, itulah sebabnya tim verifikasi dan kepatuhan sering memintanya."
       ]

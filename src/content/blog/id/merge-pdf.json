@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "Cara Menggabungkan File PDF Online Gratis: Gabungkan Dokumen PDF Tanpa Mengunggah",
   "description": "Pelajari cara menggabungkan file PDF online gratis dengan ChooseTools. Gabungkan dua dokumen PDF atau lebih menjadi satu file di browser Anda tanpa unggahan, tanpa watermark, dan tanpa pendaftaran.",
-  "keywords": ["gabungkan pdf online gratis", "gabung file pdf", "gabung beberapa pdf", "satukan halaman pdf", "penggabung pdf", "cara menggabungkan pdf", "gabung dokumen pdf"],
+  "keywords": [
+    "gabungkan pdf online gratis",
+    "gabung file pdf",
+    "gabung beberapa pdf",
+    "satukan halaman pdf",
+    "penggabung pdf",
+    "cara menggabungkan pdf",
+    "gabung dokumen pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "Kapan Menggabungkan dengan Alat PDF Lainnya",
       "paragraphs": [
         "Penggabungan jarang menjadi langkah terakhir dalam alur kerja dokumen. Berkombinasi dengan bagian lain suite untuk menghasilkan file akhir yang sempurna.",
-        "Kompres output yang sudah digabungkan sebelum mengirim email jika file gabungan Anda besar, atau jika Anda melampirkannya ke portal klien yang membatasi ukuran — alat [compress-pdf:kompresi PDF] menjaga kualitas tetap tinggi sambil mengecilkan ukuran. Lindungi penggabungan rahasia dengan [protect-pdf:enkripsi PDF] sehingga hanya penerima yang dituju yang dapat membukanya, dan hapus metadata pribadi dengan editor [pdf-metadata:metadata PDF] sebelum didistribusikan.",
+        "Kompres output yang sudah digabungkan sebelum mengirim email jika file gabungan Anda besar, atau jika Anda melampirkannya ke portal klien yang membatasi ukuran — alat [compress-pdf:kompresi PDF] menjaga kualitas tetap tinggi sambil mengecilkan ukuran. Jika file gabungan dilindungi kata sandi, buka lagi dengan [unlock-pdf:Buka Kunci PDF] sebelum membagikannya, dan hapus metadata pribadi dengan editor [pdf-metadata:metadata PDF] sebelum didistribusikan.",
         "Untuk presentasi, menggabungkan beberapa dek slide lalu mengonversi hasilnya dengan [pdf-to-jpg:PDF ke JPG] memberi Anda cara cepat mengubah slide menjadi gambar yang dapat dibagikan. Suite lengkap dirancang untuk kombinasi ini, sehingga semua alat berbagi arsitektur yang sama: berbasis privasi tanpa unggahan."
       ]
     },

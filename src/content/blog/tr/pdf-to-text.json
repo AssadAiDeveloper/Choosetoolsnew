@@ -2,7 +2,15 @@
   "slug": "pdf-to-text",
   "title": "PDF'den Çevrimiçi Ücretsiz Metin Çıkarma: PDF'i Düzenlenebilir Metne Dönüştürme",
   "description": "ChooseTools ile PDF'den çevrimiçi ücretsiz metin çıkarın. OCR destekli ve tam gizlilikle, PDF sayfalarını doğrudan tarayıcınızda düz, düzenlenebilir metne dönüştürün.",
-  "keywords": ["pdf'ten metin", "pdf'den çevrimiçi ücretsiz metin çıkarma", "pdf'i metne dönüştürme", "pdf metin çıkarıcı", "pdf'ten metin kopyalama", "pdf txt dönüştürücü", "taranmış pdf'den metin çıkarma"],
+  "keywords": [
+    "pdf'ten metin",
+    "pdf'den çevrimiçi ücretsiz metin çıkarma",
+    "pdf'i metne dönüştürme",
+    "pdf metin çıkarıcı",
+    "pdf'ten metin kopyalama",
+    "pdf txt dönüştürücü",
+    "taranmış pdf'den metin çıkarma"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Metin Çıkarmadan PDF'e Geri: Kapalı Bir Döngü",
       "paragraphs": [
-        "Çıkarıp düzenledikten sonra, paketteki araçlarla güncel bir PDF oluşturun, ardından nihai ürünü [merge-pdf:birleştirin], [protect-pdf:koruyun] ve [compress-pdf:sıkıştırın].",
+        "Çıkarıp düzenledikten sonra, paketteki araçlarla güncel bir PDF oluşturun, ardından nihai ürünü [merge-pdf:birleştirin] ve [compress-pdf:sıkıştırın]; korumalı bir kaynağı yeniden açmanız gerekiyorsa [unlock-pdf:PDF kilidini aç] kullanın.",
         "Ücretsiz metin çıkarma ve ücretsiz belge oluşturma, size tamamen yerel bir ofis hattı sunar.",
         "Özet: PDF'ler metniniz için kafes olmaktan çıkar — ücretsiz bir tarayıcı içi çıkarıcıyla kelimeleriniz her zaman yeniden kullanılabilir.",
         "Her aşama makinenizde kalır; böylece kilitli PDF'den yenilenmiş belgeye uzanan tüm döngü özel, hızlı ve tamamen ücretsiz olur."

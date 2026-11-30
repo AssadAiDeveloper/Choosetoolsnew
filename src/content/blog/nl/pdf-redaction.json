@@ -2,13 +2,21 @@
   "slug": "pdf-redaction",
   "title": "Hoe een PDF Gratis Online Bewerken: Verwijder Gevoelige Tekst Permanent",
   "description": "Bewerk PDF-tekst online gratis met ChooseTools. Maak vertrouwelijke woorden, getallen en secties permanent zwart en verwijder ze uit je PDF in de browser met totale privacy.",
-  "keywords": ["pdf bewerken", "gevoelige tekst verwijderen uit pdf", "tekst zwart maken in pdf", "pdf online gratis bewerken", "pdf bewerking tool", "woorden censureren in pdf", "vertrouwelijke tekst pdf verwijderen"],
+  "keywords": [
+    "pdf bewerken",
+    "gevoelige tekst verwijderen uit pdf",
+    "tekst zwart maken in pdf",
+    "pdf online gratis bewerken",
+    "pdf bewerking tool",
+    "woorden censureren in pdf",
+    "vertrouwelijke tekst pdf verwijderen"
+  ],
   "readingTime": 8,
   "sections": [
     {
       "heading": "Bewerking Is niet Bedekken het Is Verwijderen",
       "paragraphs": [
-        "Een zwarte doos over tekst plakken in een viewer verbergt het visueel, maar laat de onderliggende woorden in het bestand achter, ophaalbaar door iedereen die weet hoe. Echte [pdf-redaction:PDF-bewerking] verwijdert de inhoud permanent zodat deze niet meer kan worden opgehaald.",
+        "Een zwarte doos over tekst plakken in een viewer verbergt het visueel, maar laat de onderliggende woorden in het bestand achter, ophaalbaar door iedereen die weet hoe. Echte [pdf-redaction:PDF-gegevens zwart maken] verwijdert de inhoud permanent zodat deze niet meer kan worden opgehaald.",
         "Overheden, advocatenkantoren, medische kantoren en financiële teams bewerken allemaal: persoonlijke nummers, bevoegde clausules, gezondheidsgegevens, handelsgeheimen.",
         "ChooseTools voert echte bewerking lokaal uit in je browser. Geselecterde gebieden worden permanent van de pagina-inhoud verwijderd, en de opgeschoonde PDF downloadt zonder upload."
       ]
@@ -70,7 +78,7 @@
     {
       "heading": "Bewerking in de Voor-Deling-Checklijst",
       "paragraphs": [
-        "Vóór externe distributie: bewerk de specifieke inhoud, reinig [pdf-metadata:metadata] voor verborgen gegevens, en [protect-pdf:versleutel] het bestand voor verzending.",
+        "Vóór externe distributie: bewerk de specifieke inhoud, reinig [pdf-metadata:metadata] voor verborgen gegevens en ontgrendel een beveiligde bron met [unlock-pdf:PDF ontgrendelen] voordat u ermee werkt.",
         "Voor archivering, combineer met [compress-pdf:compressie] om de opgeschoonde verslagen compact te houden.",
         "Gevoelige inhoud verdient permanente verwijdering, nu gratis beschikbaar, puur in-browser.",
         "Het volgen van deze checklijst verandert een riskante release in een gecontroleerd, doelbewust document dat je met vertrouwen kunt delen."

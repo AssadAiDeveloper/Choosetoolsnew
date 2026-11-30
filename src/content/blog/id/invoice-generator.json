@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Invoice Generator: Buat Invoice Profesional Online Gratis",
   "description": "Pembuat invoice gratis untuk membuat invoice profesional dengan item, pajak, dan total, dapat diunduh sebagai PDF, langsung di browser Anda. Tanpa pendaftaran, tanpa unggahan, sepenuhnya privat.",
-  "keywords": ["pembuat invoice", "buat invoice online gratis", "pembuat tagihan", "template invoice gratis", "membuat invoice", "invoice generator pdf", "invoice freelancer"],
+  "keywords": [
+    "pembuat invoice",
+    "buat invoice online gratis",
+    "pembuat tagihan",
+    "template invoice gratis",
+    "membuat invoice",
+    "invoice generator pdf",
+    "invoice freelancer"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Invoice dalam Rangkaian Dokumen",
       "paragraphs": [
-        "Ekspor, lalu [compress-pdf:ompres] untuk email, [protect-pdf:enkripsi] untuk kerahasiaan, atau [pdf-to-text:ekstrak teks] untuk pembukuan.",
+        "Ekspor, lalu [compress-pdf:ompres] untuk email, buka kunci tagihan yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] saat perlu diedit, atau [pdf-to-text:ekstrak teks] untuk pembukuan.",
         "Rangkaian lengkap gratis dan berbasis browser, mencakup seluruh siklus penagihan dan pengarsipan.",
         "Dari pekerjaan selesai hingga invoice dibayar, dengan lancar dan privat."
       ]

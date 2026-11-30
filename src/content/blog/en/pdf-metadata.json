@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "How to Edit PDF Metadata Online Free: View and Change PDF Properties",
   "description": "Edit PDF metadata online free with ChooseTools. View, edit and clean document properties like title, author and hidden data, right in your browser with total privacy.",
-  "keywords": ["pdf metadata", "edit pdf metadata online", "pdf properties view", "remove metadata from pdf", "change pdf title author", "pdf metadata editor free", "clean pdf metadata"],
+  "keywords": [
+    "pdf metadata",
+    "edit pdf metadata online",
+    "pdf properties view",
+    "remove metadata from pdf",
+    "change pdf title author",
+    "pdf metadata editor free",
+    "clean pdf metadata"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadata as Part of Your Final-Touch Checklist",
       "paragraphs": [
-        "A professional handoff is often: [compress-pdf:compress], [watermark-pdf:mark identity], fill in metadata, protect with [protect-pdf:encryption].",
+        "A professional handoff is often: [compress-pdf:compress], [watermark-pdf:mark identity], fill in metadata, and unlock a password-protected file with [unlock-pdf:Unlock PDF] if you need to revise it.",
         "Each step runs free and private in the browser, giving teams a complete finalization lane.",
         "From invisible to immaculate — metadata control is now a one-minute job."
       ]

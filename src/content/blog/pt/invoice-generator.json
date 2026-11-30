@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Gerador de Faturas: Crie Faturas Profissionais Online Grátis",
   "description": "Gerador de faturas gratuito para criar faturas profissionais com artigos, impostos e totais, descarregáveis em PDF, diretamente no seu navegador. Sem registo, sem carregamentos, totalmente privado.",
-  "keywords": ["gerador de faturas", "criar fatura online grátis", "criador de faturas", "modelo de fatura grátis", "fazer uma fatura", "fatura em pdf", "fatura para freelancers"],
+  "keywords": [
+    "gerador de faturas",
+    "criar fatura online grátis",
+    "criador de faturas",
+    "modelo de fatura grátis",
+    "fazer uma fatura",
+    "fatura em pdf",
+    "fatura para freelancers"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "O Trabalho de Faturação no Conjunto de Ferramentas de Documentos",
       "paragraphs": [
-        "Exporte e depois [compress-pdf:comprima] para e-mail, [protect-pdf:encripte] para confidencialidade ou [pdf-to-text:extraia texto] para contabilidade.",
+        "Exporte e depois [compress-pdf:comprima] para e-mail, desbloqueie um documento protegido por palavra-passe com [unlock-pdf:Desbloquear PDF] quando precisar de o editar, ou [pdf-to-text:extraia texto] para contabilidade.",
         "O conjunto completo é gratuito e baseado no navegador, cobrindo todo o ciclo de vida da faturação e do arquivo.",
         "Do trabalho concluído à fatura paga, de forma fluida e privada."
       ]

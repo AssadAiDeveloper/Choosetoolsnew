@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Certificate Generator: Create Custom Certificates Online Free",
   "description": "Free certificate generator to create beautiful personalized certificates of completion, achievement or attendance, exported as PDF. Private, in your browser, no sign-up.",
-  "keywords": ["certificate generator", "make certificate online", "certificate maker", "certificate of completion", "create certificate free", "award certificate", "certificate template"],
+  "keywords": [
+    "certificate generator",
+    "make certificate online",
+    "certificate maker",
+    "certificate of completion",
+    "create certificate free",
+    "award certificate",
+    "certificate template"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Certificates Inside the Office Suite",
       "paragraphs": [
-        "Archive with [pdf-to-text:extracted records], protect with [protect-pdf:encryption] and compress with [compress-pdf:compression] for email.",
+        "Archive with [pdf-to-text:extracted records], unlock a password-protected certificate with [unlock-pdf:Unlock PDF] if needed, and compress with [compress-pdf:compression] for email.",
         "The full suite is free and browser-based, completing the certificate lifecycle from creation to delivery.",
         "From achievement moment to shared record, cleanly and privately."
       ]

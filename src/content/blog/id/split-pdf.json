@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "Cara Memisahkan Halaman PDF Online Gratis: Ekstrak Halaman dari PDF Tanpa Mengunggah",
   "description": "Pisahkan halaman PDF online gratis dengan ChooseTools. Bagi satu PDF besar menjadi beberapa file lebih kecil, ekstrak halaman tunggal atau rentang, langsung di browser Anda dengan privasi penuh.",
-  "keywords": ["pisahkan pdf online gratis", "bagi pdf menjadi halaman", "ekstrak halaman dari pdf", "bagi file pdf", "pisahkan halaman pdf", "alat pemisah pdf", "pisahkan pdf tanpa mengunggah"],
+  "keywords": [
+    "pisahkan pdf online gratis",
+    "bagi pdf menjadi halaman",
+    "ekstrak halaman dari pdf",
+    "bagi file pdf",
+    "pisahkan halaman pdf",
+    "alat pemisah pdf",
+    "pisahkan pdf tanpa mengunggah"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Pertanyaan Umum tentang Pemisahan PDF",
       "paragraphs": [
-        "Bisakah saya memisahkan PDF tanpa menginstal perangkat lunak? Ya — semuanya berjalan di browser, sehingga tidak perlu instalasi. Apakah pemisahan akan menurunkan kualitas cetak? Tidak; halaman yang diekstrak mempertahankan vektor, font tertanam, dan resolusi aslinya. Format mana yang bisa saya pisahkan? PDF apa pun, termasuk pindahan dan file yang dilindungi kata sandi setelah kata sandi dihapus dengan alat [protect-pdf:keamanan PDF]. Apakah ada batas halaman? Tidak ada batasan buatan; satu-satunya batasan adalah memori yang tersedia di perangkat Anda.",
+        "Bisakah saya memisahkan PDF tanpa menginstal perangkat lunak? Ya — semuanya berjalan di browser, sehingga tidak perlu instalasi. Apakah pemisahan akan menurunkan kualitas cetak? Tidak; halaman yang diekstrak mempertahankan vektor, font tertanam, dan resolusi aslinya. Format mana yang bisa saya pisahkan? PDF apa pun, termasuk pindahan dan file yang dilindungi kata sandi setelah kata sandi dihapus dengan [unlock-pdf:Buka Kunci PDF]. Apakah ada batas halaman? Tidak ada batasan buatan; satu-satunya batasan adalah memori yang tersedia di perangkat Anda.",
         "Apakah saya perlu akun? Tidak perlu registrasi sama sekali, dan tanpa akun berarti tidak ada cookie yang melacak dokumen Anda. Bagaimana jika file saya sangat besar? Pemrosesan lokal menangani PDF yang sangat besar lebih cepat daripada layanan cloud mana pun, karena Anda melewati langkah unggahan dan unduhan sepenuhnya."
       ]
     }

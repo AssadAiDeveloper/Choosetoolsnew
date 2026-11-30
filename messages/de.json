@@ -1053,21 +1053,12 @@
       "faq2q": "Kann ich die Seitenausrichtung ändern?",
       "faq2a": "Ja. Bei A4-Seiten können Sie Hoch- oder Querformat wählen; andernfalls passt sich die Seite automatisch jedem Bild an."
     },
-    "protect-pdf": {
-      "name": "PDF-Entsperren",
-      "desc": "Entfernen Sie das Passwort und entsperren Sie geschützte PDF-Dateien.",
-      "long": "Laden Sie eine passwortgeschützte PDF hoch, die Sie verwenden dürfen, und dieses Tool speichert sie ohne das Passwort neu — vollständig in Ihrem Browser. Die Datei verlässt niemals Ihr Gerät.",
-      "faq1q": "Welche verschlüsselten PDFs werden unterstützt?",
-      "faq1a": "PDFs mit gängiger Passwortverschlüsselung lassen sich meist ohne das Passwort öffnen und neu speichern. Einige seltene oder stark geschützte Dokumente werden möglicherweise nicht unterstützt.",
-      "faq2q": "Wird wirklich lokal verarbeitet?",
-      "faq2a": "Ja. Der gesamte Prozess läuft auf Ihrem Gerät, und nichts wird auf einen Server hochgeladen."
-    },
     "pdf-redaction": {
       "name": "PDF-Schwärzung",
-      "desc": "Sensiblen Text in Ihrer PDF dauerhaft schwärzen.",
-      "long": "Geben Sie die Wörter ein, die Sie verbergen möchten, und dieses Tool findet jedes Vorkommen auf allen Seiten und legt vor dem Export solide schwarze Kästchen darüber. Der entfernte Text erscheint nicht mehr in der Ausgabe.",
+      "desc": "Sensible Wörter in einer PDF schwärzen. Die Seiten werden als Bilder exportiert, damit die verborgenen Wörter wirklich entfernt sind.",
+      "long": "Gib die Wörter ein, die du verbergen möchtest. Die Schwärzungen werden auf allen Seiten vorgenommen. Danach werden die Seiten als Bilder exportiert: Die verborgenen Wörter sind aus der Datei entfernt, der übrige Text ist aber nicht mehr durchsuchbar oder auswählbar.",
       "faq1q": "Wird der verborgene Text wirklich entfernt?",
-      "faq1a": "Ja. Der passende Text wird in der exportierten Datei mit einem dauerhaften schwarzen Rechteck abgedeckt, nicht nur unsichtbar gemacht.",
+      "faq1a": "Ja. Die Seiten werden als Bilder gespeichert, daher sind die verborgenen Wörter gar nicht mehr in der Datei. Der restliche Text ist allerdings nicht auswählbar oder durchsuchbar.",
       "faq2q": "Funktioniert es bei gescannten PDFs?",
       "faq2a": "Es funktioniert bei PDFs, die Text enthalten. Gescannte Seiten ohne Textebene können nicht nach Wörtern durchsucht werden."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "Die Karte entspricht dem ISO-ID-1-Standard (85,6 × 54 mm, Größe einer Kreditkarte oder eines Personalausweises) und wird mit 300 DPI exportiert.",
       "faq2q": "Enthält der Barcode meine Personalnummer?",
       "faq2a": "Ja — der CODE128-Barcode und der QR-Code speichern beide die von Ihnen eingegebene Personalnummer, sodass der Ausweis von Standard-Lesegeräten gescannt werden kann."
+    },
+    "unlock-pdf": {
+      "name": "PDF entsperren",
+      "desc": "Entsperren Sie eine passwortgeschützte PDF, die Sie nutzen dürfen. Die entsperrte Kopie besteht aus Seitenbildern.",
+      "long": "Entsperren Sie eine passwortgeschützte PDF, die Sie nutzen dürfen, vollständig in Ihrem Browser. Die Datei verlässt Ihr Gerät nicht. Die entsperrte Kopie besteht aus Seitenbildern, daher ist der Text nicht auswählbar oder durchsuchbar.",
+      "faq1q": "Welche verschlüsselten PDFs werden unterstützt?",
+      "faq1a": "PDFs mit gängiger Passwortverschlüsselung können meist geöffnet und ohne Passwort gespeichert werden. Seltene oder stark geschützte Dokumente werden möglicherweise nicht unterstützt. Das Ergebnis ist eine bildbasierte Kopie, deren Text nicht auswählbar ist.",
+      "faq2q": "Läuft die Verarbeitung wirklich lokal?",
+      "faq2a": "Ja. Der gesamte Vorgang läuft auf Ihrem Gerät und es wird nichts hochgeladen. Die entsperrte Kopie besteht aus Seitenbildern, daher ist der Text nicht auswählbar oder durchsuchbar."
     }
   },
   "footer": {
-    "rights": "Schnelle, sichere Tools in Ihrem Browser, die Ihre Daten schützen und Spuren in der Welt hinterlassen.",
-    "madeBy": "Erstellt von hoursmedia",
+    "rights": "Keine Skripte von Dritten, nur ein Cookie für die Sprachauswahl (NEXT_LOCALE).",
+    "madeBy": "Erstellt von ChooseTools",
     "toolsCol": "Werkzeuge",
     "popularCol": "Beliebte Tools",
     "companyCol": "Unternehmen",

@@ -1053,21 +1053,12 @@
       "faq2q": "¿Puedo cambiar la orientación de la página?",
       "faq2a": "Sí. Con páginas A4 puedes elegir vertical u horizontal; de lo contrario la página se ajusta a cada imagen automáticamente."
     },
-    "protect-pdf": {
-      "name": "Eliminar contraseña de PDF",
-      "desc": "Elimina la protección con contraseña de un PDF que poseas.",
-      "long": "Sube un PDF protegido con contraseña que tengas permiso de usar y esta herramienta lo vuelve a guardar sin la contraseña, íntegramente en tu navegador. El archivo nunca abandona tu dispositivo.",
-      "faq1q": "¿Qué PDF cifrados se admiten?",
-      "faq1a": "Los PDF que usan cifrado por contraseña común suelen poder abrirse y volver a guardarse sin la contraseña. Algunos documentos raros o muy protegidos pueden no ser compatibles.",
-      "faq2q": "¿Se procesa realmente en local?",
-      "faq2a": "Sí. Todo el proceso ocurre en tu dispositivo y nada se sube a ningún servidor."
-    },
     "pdf-redaction": {
-      "name": "Redacción PDF",
-      "desc": "Oscurece permanentemente el texto sensible de tu PDF.",
-      "long": "Escribe las palabras que quieres ocultar y esta herramienta encuentra todas sus apariciones en todas las páginas, pintando cajas negras sólidas sobre ellas antes de exportar. El texto eliminado ya no aparece en el resultado.",
+      "name": "Ocultación de datos en PDF",
+      "desc": "Oculta palabras sensibles en un PDF. Las páginas se exportan como imágenes para que el texto oculto desaparezca realmente.",
+      "long": "Escribe las palabras que quieres ocultar y la herramienta las tapa en todas las páginas. Después las páginas se exportan como imágenes: las palabras ocultas se eliminan del archivo, pero el resto del texto ya no se puede buscar ni seleccionar.",
       "faq1q": "¿El texto oculto se elimina de verdad?",
-      "faq1a": "Sí. El texto coincidente se cubre con un rectángulo negro permanente en el archivo exportado, no solo se oculta.",
+      "faq1a": "Sí. Las páginas se exportan como imágenes, así que las palabras ocultas no están en el archivo. El texto restante no se puede seleccionar ni buscar.",
       "faq2q": "¿Funciona con PDFs escaneados?",
       "faq2a": "Funciona en PDFs que contienen texto. Las páginas escaneadas sin capa de texto no pueden buscarse por palabras."
     },
@@ -1196,11 +1187,20 @@
       "faq1a": "La tarjeta cumple el estándar ISO ID-1 (85,6 × 54 mm, el tamaño de una tarjeta de crédito o de un documento de identidad), exportada a 300 DPI.",
       "faq2q": "¿El código de barras codifica mi número de empleado?",
       "faq2a": "Sí: tanto el código de barras CODE128 como el código QR almacenan el ID de empleado que introduces, de modo que la credencial puede leerse con lectores estándar."
+    },
+    "unlock-pdf": {
+      "name": "Desbloquear PDF",
+      "desc": "Desbloquea un PDF protegido con contraseña que tengas permiso para usar. La copia desbloqueada se compone de imágenes de las páginas.",
+      "long": "Desbloquea un PDF protegido con contraseña que tengas permiso para usar, completamente en tu navegador. El archivo nunca sale de tu dispositivo. La copia desbloqueada se compone de imágenes de las páginas, por lo que el texto no se puede seleccionar ni buscar.",
+      "faq1q": "¿Qué PDF cifrados se admiten?",
+      "faq1a": "Los PDF que usan cifrado de contraseña habitual normalmente se pueden abrir y guardar sin la contraseña. Es posible que no se admitan documentos poco habituales o muy protegidos. El resultado es una copia basada en imágenes, así que el texto no se puede seleccionar.",
+      "faq2q": "¿Se procesa realmente en local?",
+      "faq2a": "Sí. Todo el proceso se ejecuta en tu dispositivo y no se sube nada. La copia desbloqueada se compone de imágenes de las páginas, por lo que el texto no se puede seleccionar ni buscar."
     }
   },
   "footer": {
-    "rights": "Herramientas rápidas y seguras en tu navegador que protegen tus datos y dejan huella en el mundo.",
-    "madeBy": "Creado por hoursmedia",
+    "rights": "Sin scripts de terceros, solo una cookie de preferencia de idioma (NEXT_LOCALE).",
+    "madeBy": "Creado por ChooseTools",
     "toolsCol": "Herramientas",
     "popularCol": "Más usadas",
     "companyCol": "Sitio",

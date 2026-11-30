@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "Kimlik Kartı Oluşturucu: Çevrimiçi Ücretsiz Personel ve Öğrenci Kimlik Kartları Oluşturun",
   "description": "Fotoğraf ve bilgilerle personel, öğrenci ve etkinlik kimlik kartları oluşturmak için ücretsiz kimlik kartı oluşturucu; PDF olarak dışa aktarılır. Gizli, tarayıcınızda, kayıt yok.",
-  "keywords": ["kimlik kartı oluşturucu", "çevrimiçi kimlik kartı hazırlama", "kimlik kartı hazırlayıcı", "personel kimlik kartı", "öğrenci kimlik kartı", "ücretsiz kimlik kartı oluşturma", "rozet oluşturucu"],
+  "keywords": [
+    "kimlik kartı oluşturucu",
+    "çevrimiçi kimlik kartı hazırlama",
+    "kimlik kartı hazırlayıcı",
+    "personel kimlik kartı",
+    "öğrenci kimlik kartı",
+    "ücretsiz kimlik kartı oluşturma",
+    "rozet oluşturucu"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Ofis Paketi İçinde Kimlik Kartları",
       "paragraphs": [
-        "Önce [id-photo:kimlik fotoğrafı hazırlama] ile fotoğrafları sadeleştirin, ardından kartları burada oluşturun ve arşivleri [protect-pdf:şifreleme] ile koruyun.",
+        "Önce [id-photo:kimlik fotoğrafı hazırlama] ile fotoğrafları sadeleştirin, ardından kartları burada oluşturun ve güncellemeniz gerektiğinde parola korumalı arşivi [unlock-pdf:PDF kilidini aç] ile açın.",
         "Tüm araç seti ücretsizdir ve tarayıcı tabanlıdır.",
         "Fotoğraftan lamine rozete, kurum içinde."
       ]

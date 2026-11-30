@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Comment extraire des pages d'un PDF en ligne gratuitement : enregistrer une plage de pages en un nouveau PDF",
   "description": "Extrayez des pages d'un PDF en ligne gratuitement avec ChooseTools. Sortez des pages individuelles ou des plages de n'importe quel document et enregistrez-les en un nouveau PDF sans téléverser le moindre octet.",
-  "keywords": ["extraire des pages d'un pdf", "extraire une page d'un pdf en ligne gratuitement", "enregistrer des pages pdf", "sortir des pages d'un pdf", "extraire des pages pdf dans un nouveau fichier", "outil d'extraction de pages pdf", "extraire une plage de pages d'un pdf"],
+  "keywords": [
+    "extraire des pages d'un pdf",
+    "extraire une page d'un pdf en ligne gratuitement",
+    "enregistrer des pages pdf",
+    "sortir des pages d'un pdf",
+    "extraire des pages pdf dans un nouveau fichier",
+    "outil d'extraction de pages pdf",
+    "extraire une plage de pages d'un pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Extraction de pages uniques pour signatures, couvertures et preuves",
       "paragraphs": [
         "L'extraction de pages uniques est le pain quotidien du travail juridique et administratif : isoler une page de signature, une attestation, une page de certificat ou une feuille de codes-barres d'un document plus long.",
-        "Ces PDF d'une seule page sont des candidats idéaux pour une livraison protégée. Après l'extraction, vous pouvez verrouiller la page avec [protect-pdf:l'encryption PDF], garantissant que seuls les destinataires prévus puissent lire le certificat ou le formulaire isolé.",
+        "Ces PDF d'une seule page sont faciles à partager après extraction ; si le fichier source est protégé par mot de passe, ouvrez-le d'abord avec [unlock-pdf:Déverrouiller un PDF] pour que le certificat ou le formulaire isolé soit lisible.",
         "La page extraite ressemble exactement à ce qu'elle était dans la source — même mise en forme, mêmes polices — car c'est l'objet de page original enregistré seul, pas une capture d'écran.",
         "Les pages isolées s'impriment également proprement sur une seule feuille, c'est pourquoi les équipes de vérification et de conformité les demandent si souvent."
       ]

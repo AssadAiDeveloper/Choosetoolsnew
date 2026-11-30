@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Sertifika Oluşturucu: Çevrimiçi Ücretsiz Özel Sertifikalar Oluşturun",
   "description": "Tamamlama, başarı veya katılım için güzel kişiselleştirilmiş sertifikalar oluşturmak üzere ücretsiz sertifika oluşturucu; PDF olarak dışa aktarılır. Gizli, tarayıcınızda, kayıt yok.",
-  "keywords": ["sertifika oluşturucu", "çevrimiçi sertifika hazırlama", "sertifika hazırlayıcı", "tamamlama sertifikası", "ücretsiz sertifika oluşturma", "ödül sertifikası", "sertifika şablonu"],
+  "keywords": [
+    "sertifika oluşturucu",
+    "çevrimiçi sertifika hazırlama",
+    "sertifika hazırlayıcı",
+    "tamamlama sertifikası",
+    "ücretsiz sertifika oluşturma",
+    "ödül sertifikası",
+    "sertifika şablonu"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Ofis Paketi İçinde Sertifikalar",
       "paragraphs": [
-        "[pdf-to-text:kayıt çıkarma] ile arşivleyin, [protect-pdf:şifreleme] ile koruyun ve e-posta için [compress-pdf:sıkıştırma] ile küçültün.",
+        "[pdf-to-text:kayıt çıkarma] ile arşivleyin, gerekirse parola korumalı sertifikayı [unlock-pdf:PDF kilidini aç] ile açın ve e-posta için [compress-pdf:sıkıştırma] ile küçültün.",
         "Tüm araç seti ücretsizdir ve tarayıcı tabanlıdır; sertifika döngüsünü oluşturmadan teslimata kadar tamamlar.",
         "Başarı anından paylaşılan kayda, temiz ve gizli şekilde."
       ]

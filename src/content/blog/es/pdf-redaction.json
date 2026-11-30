@@ -2,7 +2,15 @@
   "slug": "pdf-redaction",
   "title": "Cómo Censurar un PDF Online Gratis: Elimina Permanente Texto Confidencial",
   "description": "Censura texto de un PDF online gratis con ChooseTools. Elimina de forma permanente palabras, números y secciones confidenciales de tu PDF en el navegador con total privacidad.",
-  "keywords": ["censurar pdf", "eliminar texto confidencial de pdf", "tachar texto en pdf", "censurar pdf online gratis", "herramienta de censura de pdf", "ocultar palabras en pdf", "borrar texto confidencial de pdf"],
+  "keywords": [
+    "censurar pdf",
+    "eliminar texto confidencial de pdf",
+    "tachar texto en pdf",
+    "censurar pdf online gratis",
+    "herramienta de censura de pdf",
+    "ocultar palabras en pdf",
+    "borrar texto confidencial de pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -70,7 +78,7 @@
     {
       "heading": "La Censura en la Lista de Comprobación Previa al Envío",
       "paragraphs": [
-        "Antes de la distribución externa: censura el contenido específico, limpia los [pdf-metadata:metadatos] para eliminar datos ocultos y [protect-pdf:cifra] el archivo para su transmisión.",
+        "Antes de la distribución externa: censura el contenido específico, limpia los [pdf-metadata:metadatos] para eliminar datos ocultos y desbloquea una fuente protegida con contraseña con [unlock-pdf:Desbloquear PDF] antes de trabajar en ella.",
         "Para archivado, combínalo con la [compress-pdf:compresión] para mantener los registros limpios y ligeros.",
         "El contenido confidencial merece una eliminación permanente, ya disponible de forma gratuita, puramente en el navegador.",
         "Seguir esta lista convierte una publicación arriesgada en un documento controlado y deliberado que puedes compartir con confianza."

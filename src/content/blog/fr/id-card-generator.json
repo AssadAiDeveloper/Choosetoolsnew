@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "Générateur de badges d'identité : Créez des badges employés et étudiants en ligne gratuitement",
   "description": "Générateur de badges d'identité gratuit pour créer des badges employés, étudiants et d'événements avec photo et informations, exportés en PDF. Privé, dans votre navigateur, sans inscription.",
-  "keywords": ["générateur de badge d'identité", "créer un badge en ligne", "fabricant de badge", "badge employé", "badge étudiant", "créer un badge gratuit", "générateur de badge"],
+  "keywords": [
+    "générateur de badge d'identité",
+    "créer un badge en ligne",
+    "fabricant de badge",
+    "badge employé",
+    "badge étudiant",
+    "créer un badge gratuit",
+    "générateur de badge"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Les badges d'identité au sein de la suite bureautique",
       "paragraphs": [
-        "Simplifiez d'abord les photos avec la [id-photo:préparation photo d'identité], puis construisez les badges ici et protégez les archives avec un [protect-pdf:chiffrement].",
+        "Simplifiez d'abord les photos avec la [id-photo:préparation photo d'identité], puis construisez les badges ici et déverrouillez un archive protégé par mot de passe avec [unlock-pdf:Déverrouiller un PDF] si vous devez le mettre à jour.",
         "La suite complète est gratuite et basée sur navigateur.",
         "De la photo au badge plastifié, en interne."
       ]

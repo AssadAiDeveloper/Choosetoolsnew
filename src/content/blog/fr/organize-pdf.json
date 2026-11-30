@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "Comment organiser des pages PDF en ligne gratuitement : trier, faire pivoter et nettoyer un PDF en un seul outil",
   "description": "Organisez les pages PDF en ligne gratuitement avec ChooseTools. Trier, faire pivoter, supprimer et réarranger les pages depuis un seul outil type tableau de bord, le tout dans votre navigateur avec une confidentialité totale.",
-  "keywords": ["organiser des pages pdf", "organiser pdf en ligne gratuitement", "gérer les pages pdf", "trier les pages pdf en ligne", "outil de gestion de pages pdf", "organiser un fichier pdf", "réarranger et supprimer des pages pdf"],
+  "keywords": [
+    "organiser des pages pdf",
+    "organiser pdf en ligne gratuitement",
+    "gérer les pages pdf",
+    "trier les pages pdf en ligne",
+    "outil de gestion de pages pdf",
+    "organiser un fichier pdf",
+    "réarranger et supprimer des pages pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Construire le produit final : des pages organisées au fichier livré",
       "paragraphs": [
-        "Une fois les pages en place, vous maîtrisez l'étape finale d'assemblage. Fusionnez du matériel supplémentaire avec [merge-pdf:fusionner PDF], sécurisez le résultat avec [protect-pdf:l'encryption PDF], et supprimez les données privées intégrées avec [pdf-metadata:nettoyer les métadonnées].",
+        "Une fois les pages en place, vous maîtrisez l'étape finale d'assemblage. Fusionnez du matériel supplémentaire avec [merge-pdf:fusionner PDF], déverrouillez une source protégée par mot de passe avec [unlock-pdf:Déverrouiller un PDF] si vous devez la reprendre, et supprimez les données privées intégrées avec [pdf-metadata:nettoyer les métadonnées].",
         "Chaque étape de ce pipeline fonctionne également localement, préservant la garantie de confidentialité du début à la fin.",
         "La leçon : avec une organisation de pages gratuite dans le navigateur, transformer une pile de pages indisciplinées en un PDF professionnel et partageable est désormais une routine de quelques minutes plutôt qu'une corvée multi-outils.",
         "Quel que soit le document — appel d'offres, thèse, dossier ou rapport annuel — le résultat organisé est prêt à représenter le travail qu'il contient."

@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "Como Editar Metadados de PDF Online Grátis: Ver e Alterar Propriedades do PDF",
   "description": "Edite metadados de PDF online grátis com a ChooseTools. Veja, edite e limpe propriedades do documento como título, autor e dados ocultos, diretamente no seu navegador com total privacidade.",
-  "keywords": ["metadados pdf", "editar metadados pdf online", "ver propriedades pdf", "remover metadados de pdf", "alterar título autor pdf", "editor de metadados pdf grátis", "limpar metadados pdf"],
+  "keywords": [
+    "metadados pdf",
+    "editar metadados pdf online",
+    "ver propriedades pdf",
+    "remover metadados de pdf",
+    "alterar título autor pdf",
+    "editor de metadados pdf grátis",
+    "limpar metadados pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -26,7 +34,7 @@
       "paragraphs": [
         "Produzidos em software corporativo, os PDFs frequentemente incorporam nomes de criadores, organizações, caminhos de servidores e histórico de edição que preferiria não partilhar.",
         "Limpar metadados é um passo de privacidade reconhecido antes de partilhar ficheiros externamente; a ferramenta permite-lhe apagar ou substituir esses campos com poucos toques.",
-        "Combinado com [pdf-redaction:redação] de texto confidencial visível, a limpeza de metadados completa uma revisão cuidadosa pré-entrega."
+        "Combinado com [pdf-redaction:ocultação] de texto confidencial visível, a limpeza de metadados completa uma revisão cuidadosa pré-entrega."
       ]
     },
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadados Como Parte da Sua Lista de Verificação Final",
       "paragraphs": [
-        "Uma entrega profissional é frequentemente: [compress-pdf:comprimir], [watermark-pdf:marcar identidade], preencher metados, proteger com [protect-pdf:encriptação].",
+        "Uma entrega profissional é frequentemente: [compress-pdf:comprimir], [watermark-pdf:marcar identidade], preencher metadados e desbloquear um ficheiro protegido por palavra-passe com [unlock-pdf:Desbloquear PDF] se precisar de o rever.",
         "Cada passo corre gratuito e privado no navegador, dando às equipas uma faixa completa de finalização.",
         "De invisível a impecável — o controlo de metados é agora um trabalho de um minuto."
       ]
