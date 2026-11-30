@@ -11,7 +11,7 @@
     "does not upload"
   ],
   "readingTime": 6,
-  "author": "ChooseTools Team",
+  "author": "ChooseTools",
   "datePublished": "2026-11-02",
   "dateModified": "2026-11-02",
   "draft": true,
@@ -147,7 +147,7 @@
       "items": [
         "[merge-pdf:Merge PDF]",
         "[compress-pdf:Compress PDF]",
-        "[protect-pdf:Remove PDF Password] (note: the unlocked copy is made of page images, so text cannot be selected)",
+        "[unlock-pdf:Unlock PDF] (note: the unlocked copy is made of page images, so text cannot be selected)",
         "[Privacy page](/privacy)"
       ]
     }

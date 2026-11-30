@@ -3,6 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { ogImage, ogLocale } from "@/i18n/og";
 import { SITE_NAME, SITE_URL } from "@/lib/tools";
+import { OPERATOR } from "@/lib/operator";
+import impact from "@/lib/impact.json";
 
 type PageSlug = "about" | "contact" | "privacy" | "terms";
 

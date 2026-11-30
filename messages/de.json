@@ -1220,12 +1220,12 @@
         "- Privatsphäre. Eine Datei, die niemals übertragen wird, kann nie durchsickern, protokolliert oder aufbewahrt werden.",
         "- Geschwindigkeit. Keine Upload- oder Downloadzeit — selbst große Dateien werden sofort verarbeitet.",
         "- Keine versteckten Grenzen. Keine Größenlimits, keine Tageskontingente, keine Wasserzeichen, die zu einem kostenpflichtigen Plan drängen.",
-        "## Sprachen",
+        "Die Plattform ist in 11 Sprachen verfügbar. Die englischen Originaltexte stammen von unserem Team; andere Sprachen werden mit automatisierten Tools übersetzt und verbessert, sobald Muttersprachler sie geprüft haben — einige Seiten wurden noch nicht von Muttersprachlern geprüft. Arabische Spezialwerkzeuge wie das Entfernen von Tashkeel, die Hijri-Datumskonvertierung und Tafqit wurden für arabische Nutzer entwickelt, nicht aus dem Englischen angepasst.",
         "Die Plattform ist in 11 Sprachen verfügbar. Alle Erklärungen sind von Menschen geschrieben, nicht maschinell übersetzt. Exklusive arabische Tools — wie das Entfernen von Tashkeel, die Hidschra-Datumsumrechnung und Tafqit — sind für arabische Nutzer entwickelt und nicht aus englischen Tools abgeleitet.",
         "## Wer dahinter steckt",
-        "ChooseTools wird von hoursmedia entwickelt und gepflegt. Regelmäßig erscheinen neue Tools; wenn Ihnen eines fehlt, hören wir es gerne.",
+        "ChooseTools wird von ChooseTools entwickelt und gepflegt. Regelmäßig erscheinen neue Tools; wenn Ihnen eines fehlt, hören wir es gerne.",
         "## Etwas zurückgeben",
-        "Dieses Projekt zu betreiben erfordert Zeit und Ressourcen. Wenn es Ihnen geholfen hat, unterstützen Sie gerne die Anliegen auf unserer Spendenseite: Bäume pflanzen, sauberes Wasser zu Gemeinschaften bringen und sich weltweit um Waisen kümmern."
+        "Dieses Projekt kostet echte Zeit und Ressourcen. Wenn es Ihnen geholfen hat, können Sie die Anliegen auf unserer Spendenseite unterstützen; konkrete Zahlen müssen noch bestätigt werden."
       ]
     },
     "contact": {
@@ -1261,56 +1261,55 @@
         "Der Dienst. ChooseTools bietet browserbasierte Datei-Werkzeuge. Die gesamte Verarbeitung erfolgt auf Ihrem Gerät; wir empfangen Ihre Dateien niemals und haben daher keine Möglichkeit, auf sie zuzugreifen, sie wiederherzustellen oder zu sichern.",
         "Zulässige Nutzung. Sie dürfen die Tools für jeden rechtmäßigen Zweck verwenden, privat oder geschäftlich. Sie dürfen den Dienst nicht zu stören versuchen, ihn in missbräuchlichem Umfang abrufen oder ihn zur Verarbeitung von Material nutzen, das Sie zu verarbeiten nicht berechtigt sind.",
         "Keine Gewährleistung. Die Tools werden „wie besehen“ und ohne jegliche Gewährleistung bereitgestellt. Obwohl wir jedes Tool sorgfältig testen, sind Sie dafür verantwortlich, Ergebnisse zu überprüfen, bevor Sie sich auf sie verlassen — bewahren Sie stets Ihre Originaldateien auf.",
-        "Haftungsbeschränkung. Im gesetzlich maximal zulässigen Umfang haftet hoursmedia nicht für Schäden, die aus der Nutzung dieser Website entstehen, einschließlich Datenverlust. Da Ihre Originaldateien Ihr Gerät niemals verlassen und von uns niemals verändert werden, bleiben Ihre Originale stets in Ihrem Besitz.",
-        "Geistiges Eigentum. Das Design, die Texte und der Code der Website sind Eigentum von hoursmedia. Die von Ihnen verarbeiteten Dateien bleiben vollständig Ihre eigenen; wir beanspruchen keine Rechte daran.",
+        "Haftungsbeschränkung. Im gesetzlich maximal zulässigen Umfang haftet ChooseTools nicht für Schäden, die aus der Nutzung dieser Website entstehen, einschließlich Datenverlust. Da Ihre Originaldateien Ihr Gerät niemals verlassen und von uns niemals verändert werden, bleiben Ihre Originale stets in Ihrem Besitz.",
+        "Geistiges Eigentum. Das Design, die Texte und der Code der Website sind Eigentum von ChooseTools. Die von Ihnen verarbeiteten Dateien bleiben vollständig Ihre eigenen; wir beanspruchen keine Rechte daran.",
         "Änderungen. Wir können diese Bedingungen jederzeit ändern oder Tools einstellen. Die weitere Nutzung nach Änderungen stellt eine Zustimmung dar."
       ]
     },
     "donate": {
       "title": "Spenden",
       "intro": [
-        "ChooseTools ist für alle da und bleibt es auch immer. Aber Sie können mit uns etwas zurückgeben: Bäume pflanzen, sauberes Wasser zu Gemeinschaften bringen und sich um Waisen auf der ganzen Welt kümmern.",
-        "Jede Sache unten ist eine vertrauenswürdige globale Organisation. Ihre Spende geht direkt dorthin: ChooseTools berührt Ihr Geld nie und behält nichts davon."
+        "ChooseTools ist für alle da, und das bleibt so. Sie können die unten genannten Anliegen unterstützen. Konkrete Zahlen müssen noch bestätigt werden."
       ],
-      "trustNote": "ChooseTools ist kein Vermittler und erhebt keine Gebühr. Spenden gehen zu 100% direkt an die hier aufgeführten Organisationen.",
+      "trustNote": "ChooseTools ist kein Vermittler und erhebt keine Gebühr. Spenden gehen an die hier genannten Organisationen.",
       "causes": {
         "trees": {
-          "title": "Bäume pflanzen",
-          "desc": "Ein Dollar pflanzt einen Baum. Wiederaufforstung stellt Lebensräume wieder her, kühlt das Klima und schützt die Artenvielfalt."
+          "title": "Aufforstung unterstützen",
+          "desc": "Aufforstung kann Lebensräume wiederherstellen und die Artenvielfalt schützen. Konkrete Zahlen müssen noch bestätigt werden."
         },
         "water": {
-          "title": "Sauberes Wasser und Brunnen",
-          "desc": "Brunnen graben und sauberes, sicheres Trinkwasser zu Gemeinschaften bringen, denen es fehlt — eine Veränderung für Gesundheit und Alltag."
+          "title": "Sauberes Wasser unterstützen",
+          "desc": "Zugang zu sauberem Trinkwasser kann Gesundheit und Alltag verbessern. Konkrete Zahlen müssen noch bestätigt werden."
         },
         "orphans": {
-          "title": "Fürsorge für Waisen",
-          "desc": "Kindern ohne elterliche Fürsorge ein liebevolles Zuhause, Bildung und eine Zukunft geben — durch weltweite Kinderhilfsorganisationen."
+          "title": "Kinder unterstützen",
+          "desc": "Die Unterstützung von Kindern ohne elterliche Fürsorge kann Stabilität, Bildung und eine Zukunft ermöglichen. Konkrete Zahlen müssen noch bestätigt werden."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Eine gemeinnützige Aufforstungsorganisation, die gemeinsam mit Partnern in über 80 Ländern Bäume pflanzt."
+          "desc": "Eine Aufforstungsorganisation, die mit lokalen Partnern arbeitet."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Beschäftigt Dorfbewohner, um geschädigte Landschaften wiederherzustellen und Millionen von Bäumen zu pflanzen."
+          "desc": "Unterstützt lokale Landschaftsanierung und Baumpflanzungen."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Bringt sauberes Trinkwasser in Gemeinden in Entwicklungsländern."
+          "desc": "Bringt sauberes, sicheres Trinkwasser zu Gemeinden, die es brauchen."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Baut Brunnen und Trinkwassersysteme für Gemeinden in Subsahara-Afrika."
+          "desc": "Baut Brunnen und Systeme für sauberes Wasser in Gemeinden, die es brauchen."
         },
         "sos": {
           "name": "SOS-Kinderdörfer",
-          "desc": "Bietet liebevolle Zuhause und Fürsorge für Kinder ohne elterliche Betreuung."
+          "desc": "Bietet Fürsorge und Unterstützung für Kinder ohne elterliche Betreuung."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Die Kinderhilfsorganisation der Vereinten Nationen bringt Gesundheit, sauberes Wasser und Bildung in die Welt."
+          "desc": "Die UN-Agentur für Gesundheit, sauberes Wasser und Bildung für Kinder."
         }
       },
       "donateBtn": "Spenden",

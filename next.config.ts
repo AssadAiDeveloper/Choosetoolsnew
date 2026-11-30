@@ -1,7 +1,16 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { missingOperatorDetails } from "./src/lib/operator";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+
+const missingOperator = missingOperatorDetails();
+if (missingOperator.length > 0) {
+  console.warn(
+    `[operator] Build warning: ${missingOperator.join(", ")} are empty in src/lib/operator.ts. ` +
+      "Fill them in before publishing legal/contact details; blank fields are never rendered."
+  );
+}
 
 const CSP = [
   "default-src 'self'",

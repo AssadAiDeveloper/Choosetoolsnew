@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Mail, Clock, Building2, ShieldAlert } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { ogImage, ogLocale } from "@/i18n/og";
+import { OPERATOR } from "@/lib/operator";
 import { SITE_NAME, SITE_URL } from "@/lib/tools";
 
 export async function contactPageMetadata(locale: string): Promise<Metadata> {
@@ -58,7 +59,7 @@ export async function ContactPage({ locale }: { locale: string }) {
     {
       icon: Building2,
       title: t("operatorTitle"),
-      desc: t("operatorDesc"),
+      desc: t("operatorDesc", { name: OPERATOR.displayName }),
     },
   ];
 

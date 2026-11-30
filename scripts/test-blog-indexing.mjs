@@ -54,6 +54,11 @@ check(/robots:\s*indexable/.test(blogPage), "blog page sets robots from indexabl
 const blogIndexPage = readFileSync(join(ROOT, "app/[locale]/blog/page.tsx"), "utf8");
 check(/isIndexableBlogIndex\(locale\)/.test(blogIndexPage), "blog index uses isIndexableBlogIndex for robots");
 
+// C12: the visible byline must use the same date the JSON-LD advertises.
+check(/bylineBy/.test(blogPage), "article page renders a visible author byline");
+check(/publishedOn/.test(blogPage) && /updatedOn/.test(blogPage), "article page renders published/updated dates");
+check(/lastModified\(\)/.test(blogPage), "visible dates derive from lastModified()");
+
 if (failures > 0) { console.error(`\nblog-indexing tests failed: ${failures}`); process.exit(1); }
 console.log("\nblog-indexing tests passed.");
 // cleanup

@@ -1220,12 +1220,12 @@
         "- Privacy. Een bestand dat nooit wordt verzonden kan nooit uitlekken, worden gelogd of worden bewaard.",
         "- Snelheid. Geen upload- of downloadtijd — zelfs grote bestanden worden direct verwerkt.",
         "- Geen verborgen limieten. Geen formaatbeperkingen, geen dagelijkse limieten, geen watermerken die je naar een betaald abonnement duwen.",
-        "## Talen",
+        "Het platform is beschikbaar in 11 talen. De Engelse bronteksten zijn door ons team geschreven; andere talen worden met automatische tools vertaald en verbeterd naarmate moedertaalsprekers ze nalopen — sommige pagina's zijn nog niet door een moedertaalspreker nagekeken. Arabische speciale tools — zoals tashkeel verwijderen, Hijri-datumconversie en tafqit — zijn voor Arabische gebruikers gebouwd, niet aangepast van het Engels.",
         "Het platform is beschikbaar in 11 talen, en alle uitleg is door mensen geschreven, niet machinaal vertaald. Exclusieve Arabische tools — zoals het verwijderen van tashkeel, de Hijri-datumconversie en tafqit — zijn gebouwd voor Arabische gebruikers, niet aangepast van het Engels.",
         "## Wie zit erachter",
-        "ChooseTools wordt gebouwd en onderhouden door hoursmedia. Er verschijnen regelmatig nieuwe tools; als er één mist, horen we dat graag.",
+        "ChooseTools wordt gebouwd en onderhouden door ChooseTools. Er verschijnen regelmatig nieuwe tools; als er één mist, horen we dat graag.",
         "## Geef terug",
-        "Dit project draaiende houden kost tijd en echte middelen. Als het jou heeft geholpen, overweeg dan de doelen op onze donatiepagina te steunen: bomen planten, schoon water brengen naar gemeenschappen en wereldwijd voor wezen zorgen."
+        "Dit project kost echte tijd en middelen. Als het je heeft geholpen, kun je de doelen op onze donatiepagina steunen; specifieke cijfers moeten nog worden bevestigd."
       ]
     },
     "contact": {
@@ -1263,56 +1263,55 @@
         "De dienst. ChooseTools biedt bestandshulpmiddelen voor in de browser. Alle verwerking gebeurt op je apparaat; we ontvangen je bestanden nooit en kunnen ze daarom niet inzien, herstellen of er back-ups van maken.",
         "Toegestaan gebruik. Je mag de tools gebruiken voor elk wettig doel, persoonlijk of commercieel. Je mag niet proberen de dienst te verstoren, deze op misbruikende schaal te scrapen of de tools te gebruiken om materiaal te verwerken waarop je geen recht hebt.",
         "Geen garantie. De tools worden “as is” geleverd, zonder enige garantie. Hoewel we elke tool zorgvuldig testen, ben je verantwoordelijk voor het controleren van resultaten voordat je erop vertrouwt — bewaar altijd je originele bestanden.",
-        "Beperking van aansprakelijkheid. Voor zover de wet dit toestaat, is hoursmedia niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site, waaronder gegevensverlies. Omdat je originele bestanden nooit je apparaat verlaten en nooit door ons worden gewijzigd, blijven je originelen altijd in jouw bezit.",
-        "Intellectueel eigendom. Het ontwerp, de teksten en de code van de site zijn eigendom van hoursmedia. De bestanden die je verwerkt blijven volledig van jou; wij maken geen aanspraak op de rechten daarop.",
+        "Beperking van aansprakelijkheid. Voor zover de wet dit toestaat, is ChooseTools niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site, waaronder gegevensverlies. Omdat je originele bestanden nooit je apparaat verlaten en nooit door ons worden gewijzigd, blijven je originelen altijd in jouw bezit.",
+        "Intellectueel eigendom. Het ontwerp, de teksten en de code van de site zijn eigendom van ChooseTools. De bestanden die je verwerkt blijven volledig van jou; wij maken geen aanspraak op de rechten daarop.",
         "Wijzigingen. We kunnen deze voorwaarden op elk moment wijzigen of tools beëindigen. Voortgezet gebruik na wijzigingen geldt als aanvaarding."
       ]
     },
     "donate": {
       "title": "Doneren",
       "intro": [
-        "ChooseTools is er voor iedereen en dat blijft het altijd. Maar je kunt met ons iets teruggeven: bomen planten, schoon water brengen naar gemeenschappen en voor wezen over de hele wereld zorgen.",
-        "Elke oorzaak hieronder is een vertrouwde wereldwijde organisatie. Je donatie gaat er rechtstreeks naartoe: ChooseTools raakt je geld nooit aan en houdt er niets aan over."
+        "ChooseTools is voor iedereen en blijft dat. Je kunt de hieronder genoemde doelen steunen. Specifieke cijfers moeten nog worden bevestigd."
       ],
-      "trustNote": "ChooseTools is geen tussenpersoon en rekent geen vergoeding. Donaties gaan 100% rechtstreeks naar de hier genoemde organisaties.",
+      "trustNote": "ChooseTools is geen tussenpersoon en vraagt geen vergoeding. Donaties gaan naar de hier genoemde organisaties.",
       "causes": {
         "trees": {
-          "title": "Bomen planten",
-          "desc": "Eén dollar plant één boom. Herbebossing herstelt leefgebieden, koelt het klimaat en beschermt biodiversiteit."
+          "title": "Herbebossing steunen",
+          "desc": "Herbebossing kan leefgebieden herstellen en biodiversiteit beschermen. Specifieke cijfers moeten nog worden bevestigd."
         },
         "water": {
-          "title": "Schoon water en putten",
-          "desc": "Putten graven en schoon, veilig drinkwater brengen naar gemeenschappen die het missen — een transformatie voor gezondheid en dagelijks leven."
+          "title": "Schoon water steunen",
+          "desc": "Toegang tot schoon drinkwater kan de gezondheid en het dagelijks leven verbeteren. Specifieke cijfers moeten nog worden bevestigd."
         },
         "orphans": {
-          "title": "Zorg voor wezen",
-          "desc": "Kinderen zonder ouderlijke zorg een liefdevol thuis, onderwijs en een toekomst geven via wereldwijde kinderzorgorganisaties."
+          "title": "Kinderen steunen",
+          "desc": "Steun voor kinderen zonder ouderlijke zorg kan stabiliteit, onderwijs en een toekomst bieden. Specifieke cijfers moeten nog worden bevestigd."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Een bosbouwstichting die bomen plant met partners in meer dan 80 landen."
+          "desc": "Een herbebossingsorganisatie die met lokale partners werkt."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Werkgelegenheid voor dorpsbewoners om aangetaste landschappen te herstellen en miljoenen bomen te planten."
+          "desc": "Ondersteunt lokaal landschatherstel en het planten van bomen."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Brengt schoon en veilig drinkwater naar gemeenschappen in ontwikkelingslanden."
+          "desc": "Brengt schoon, veilig drinkwater naar gemeenschappen die het nodig hebben."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Graaft putten en bouwt waterzuiveringssystemen voor gemeenschappen in Afrika ten zuiden van de Sahara."
+          "desc": "Bouwt putten en systemen voor schoon water in gemeenschappen die ze nodig hebben."
         },
         "sos": {
           "name": "SOS Kinderdorpen",
-          "desc": "Biedt liefdevolle huizen en zorg aan kinderen zonder ouderlijke zorg."
+          "desc": "Biedt zorg en steun aan kinderen zonder ouderlijke opvoeding."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Het VN-agentschap dat wereldwijd gezondheidszorg, schoon water en onderwijs biedt aan kinderen."
+          "desc": "Het VN-agentschap dat zorg, schoon water en onderwijs aan kinderen levert."
         }
       },
       "donateBtn": "Doneer",

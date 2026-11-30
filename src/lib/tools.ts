@@ -1,4 +1,6 @@
-export const SITE_NAME = "ChooseTools";
+import { OPERATOR } from "./operator";
+
+export const SITE_NAME = OPERATOR.displayName;
 export const SITE_URL = "https://www.choosetools.com";
 
 export type Category = "pdf" | "image" | "text";

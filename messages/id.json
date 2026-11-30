@@ -1220,12 +1220,12 @@
         "- Privasi. Berkas yang tidak pernah dikirim tidak akan pernah bisa bocor, dicatat, atau disimpan.",
         "- Kecepatan. Tidak ada waktu unggah atau unduh — bahkan berkas besar pun diproses secara instan.",
         "- Tanpa batasan tersembunyi. Tanpa batas ukuran, tanpa kuota harian, tanpa tanda air yang mendorong Anda ke paket berbayar.",
-        "## Bahasa",
+        "Platform ini tersedia dalam 11 bahasa. Teks sumber bahasa Inggris ditulis tim kami; bahasa lain diterjemahkan dengan alat otomatis dan terus diperbaiki saat peninjauan penutur asli selesai — beberapa halaman belum ditinjau penutur asli. Alat khusus bahasa Arab — seperti penghapusan tashkeel, konversi tanggal Hijriah dan tafqit — dibuat untuk pengguna Arab, bukan diadaptasi dari bahasa Inggris.",
         "Platform ini tersedia dalam 11 bahasa, dan setiap penjelasan ditulis oleh manusia, bukan terjemahan mesin. Alat khusus bahasa Arab — seperti penghapusan tashkeel, konversi tanggal Hijriah, dan tafqit — dibuat untuk pengguna Arab, bukan diadaptasi dari bahasa Inggris.",
         "## Siapa di baliknya",
-        "ChooseTools dibangun dan dikelola oleh hoursmedia. Alat baru dirilis secara rutin; jika ada yang Anda rasa kurang, kami akan senang mendengarnya.",
+        "ChooseTools dibangun dan dikelola oleh ChooseTools. Alat baru dirilis secara rutin; jika ada yang Anda rasa kurang, kami akan senang mendengarnya.",
         "## Beri kembali",
-        "Menjalankan proyek ini membutuhkan waktu dan sumber daya nyata. Jika ini membantu Anda, pertimbangkan untuk mendukung sebab-sebab di halaman donasi kami: tanam pohon, bawa air bersih ke komunitas, dan rawat anak yatim di seluruh dunia."
+        "Menjalankan proyek ini membutuhkan waktu dan sumber daya nyata. Jika membantu Anda, Anda dapat mendukung penyebab di halaman Donasi; angka spesifik masih perlu dikonfirmasi."
       ]
     },
     "contact": {
@@ -1261,56 +1261,55 @@
         "Layanan. ChooseTools menyediakan utilitas berkas berbasis peramban. Semua pemrosesan terjadi di perangkat Anda; kami tidak pernah menerima berkas Anda dan karena itu tidak memiliki kemampuan untuk mengakses, memulihkan, atau mencadangkannya.",
         "Penggunaan yang dapat diterima. Anda dapat menggunakan alat ini untuk tujuan apa pun yang sah, pribadi atau komersial. Anda tidak boleh mencoba mengganggu layanan, mengeruknya dengan volume yang berlebihan, atau menggunakannya untuk memproses materi yang tidak berhak Anda proses.",
         "Tanpa jaminan. Alat-alat ini disediakan 'sebagaimana adanya', tanpa jaminan dalam bentuk apa pun. Meskipun kami menguji setiap alat secara cermat, Anda bertanggung jawab untuk memverifikasi hasil sebelum mengandalkannya — selalu simpan berkas asli Anda.",
-        "Batasan tanggung jawab. Sejauh yang diizinkan oleh hukum, hoursmedia tidak bertanggung jawab atas kerusakan apa pun yang timbul dari penggunaan situs ini, termasuk kehilangan data. Karena berkas asli Anda tidak pernah meninggalkan perangkat Anda dan tidak pernah dimodifikasi oleh kami, berkas asli Anda selalu tetap berada dalam kepemilikan Anda.",
-        "Kekayaan intelektual. Desain situs, teks, dan kode adalah milik hoursmedia. Berkas yang Anda proses sepenuhnya tetap milik Anda; kami tidak mengklaim hak apa pun atas berkas tersebut.",
+        "Batasan tanggung jawab. Sejauh yang diizinkan oleh hukum, ChooseTools tidak bertanggung jawab atas kerusakan apa pun yang timbul dari penggunaan situs ini, termasuk kehilangan data. Karena berkas asli Anda tidak pernah meninggalkan perangkat Anda dan tidak pernah dimodifikasi oleh kami, berkas asli Anda selalu tetap berada dalam kepemilikan Anda.",
+        "Kekayaan intelektual. Desain situs, teks, dan kode adalah milik ChooseTools. Berkas yang Anda proses sepenuhnya tetap milik Anda; kami tidak mengklaim hak apa pun atas berkas tersebut.",
         "Perubahan. Kami dapat mengubah ketentuan ini atau menghentikan alat kapan saja. Penggunaan yang berlanjut setelah perubahan merupakan penerimaan."
       ]
     },
     "donate": {
       "title": "Donasi",
       "intro": [
-        "ChooseTools untuk semua orang dan akan selalu begitu. Tapi Anda bisa bergabung memberi kembali: menanam pohon, membawa air bersih ke komunitas, dan merawat anak yatim di seluruh dunia.",
-        "Setiap sebab di bawah adalah organisasi global terpercaya. Donasi Anda langsung sampai ke mereka — ChooseTools tidak pernah menyentuh uang Anda dan tidak mengambil apa pun darinya."
+        "ChooseTools untuk semua orang dan akan tetap demikian. Anda dapat mendukung penyebab yang tercantum di bawah. Angka spesifik masih perlu dikonfirmasi."
       ],
-      "trustNote": "ChooseTools bukan perantara dan tidak memungut biaya. Donasi 100% langsung ke organisasi yang tercantum di sini.",
+      "trustNote": "ChooseTools bukan perantara dan tidak mengambil biaya. Donasi langsung ke organisasi yang tercantum di sini.",
       "causes": {
         "trees": {
-          "title": "Menanam pohon",
-          "desc": "Satu dolar menanam satu pohon. Mendukung reboisasi memulihkan habitat, mendinginkan iklim, dan melindungi keanekaragaman hayati."
+          "title": "Dukung penghijauan",
+          "desc": "Mendukung penghijauan dapat memulihkan habitat dan melindungi keanekaragaman hayati. Angka spesifik masih perlu dikonfirmasi."
         },
         "water": {
-          "title": "Air bersih dan sumur",
-          "desc": "Menggali sumur dan membawa air minum bersih yang aman ke komunitas yang kekurangan — transformasi untuk kesehatan dan kehidupan sehari-hari."
+          "title": "Dukung air bersih",
+          "desc": "Mendukung akses air minum bersih dapat meningkatkan kesehatan dan kehidupan sehari-hari. Angka spesifik masih perlu dikonfirmasi."
         },
         "orphans": {
-          "title": "Merawat anak yatim",
-          "desc": "Memberi anak tanpa pengasuhan orang tua rumah yang penuh kasih, pendidikan, dan masa depan lewat organisasi perawatan anak global."
+          "title": "Dukung anak-anak",
+          "desc": "Mendukung anak-anak tanpa perawatan orang tua dapatmemberikan stabilitas, pendidikan, dan masa depan. Angka spesifik masih perlu dikonfirmasi."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Organisasi nirlaba penghijauan yang menanam pohon bersama mitra di lebih dari 80 negara."
+          "desc": "Organisasi penghijauan yang bekerja dengan mitra lokal."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Mempekerjakan warga desa untuk memulihkan lahan yang rusak dan menanam jutaan pohon."
+          "desc": "Mendukung restorasi lanskap dan penanaman pohon secara lokal."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Membawa air minum yang bersih dan aman bagi masyarakat di negara berkembang."
+          "desc": "Menyediakan air minum bersih dan aman bagi masyarakat yang membutuhkannya."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Membangun sumur dan sistem air bersih bagi masyarakat di Afrika sub-Sahara."
+          "desc": "Membangun sumur dan sistem air bersih bagi masyarakat yang membutuhkannya."
         },
         "sos": {
           "name": "SOS Children's Villages",
-          "desc": "Menyediakan rumah dan pengasuhan yang penuh kasih bagi anak tanpa pengasuhan orang tua."
+          "desc": "Memberikan perawatan dan dukungan bagi anak-anak tanpa perawatan orang tua."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Badan PBB yang menghadirkan layanan kesehatan, air bersih, dan pendidikan bagi anak-anak dunia."
+          "desc": "Badan PBB yang menyediakan layanan kesehatan, air bersih, dan pendidikan bagi anak-anak."
         }
       },
       "donateBtn": "Donasi",

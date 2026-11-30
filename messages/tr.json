@@ -1220,12 +1220,12 @@
         "- Gizlilik. Hiç iletilmemiş bir dosya asla sızdırılamaz, günlüğe kaydedilemez veya saklanamaz.",
         "- Hız. Yükleme veya indirme süresi yoktur — büyük dosyalar bile anında işlenir.",
         "- Gizli sınır yok. Boyut sınırı yok, günlük kota yok, sizi ücretli bir plana iten filigran yok.",
-        "## Diller",
+        "Platform 11 dilde kullanılabilir. İngilizce kaynak metinleri ekibimiz yazar; diğer diller otomatik araçlarla çevrilir ve ana dil konuşanlarının incelemesi tamamlandıkça iyileştirilir — bazı sayfalar henüz ana dil konuşanı tarafından incelenmedi. Arapça'ya özel araçlar —tashkeel kaldırma, Hicri tarih dönüşümü ve tafqit— Arap kullanıcılar için yapıldı, İngilizceden uyarlanmadı.",
         "Platform 11 dilde sunulur ve tüm açıklamalar makine çevirisi değil, insanlar tarafından yazılmıştır. Arapçaya özel araçlar — tashkeel kaldırma, Hicri tarih dönüşümü ve tafqit gibi — İngilizceden uyarlanmış değil, Arapça kullanıcılar için özel olarak oluşturulmuştur.",
         "## Arkasında kim var",
-        "ChooseTools, hoursmedia tarafından geliştirilir ve sürdürülür. Düzenli olarak yeni araçlar eklenir; eksik olan bir araç varsa, duymayı çok isteriz.",
+        "ChooseTools, ChooseTools tarafından geliştirilir ve sürdürülür. Düzenli olarak yeni araçlar eklenir; eksik olan bir araç varsa, duymayı çok isteriz.",
         "## Karşılık verme",
-        "Bu projeyi ayakta tutmak gerçek zaman ve kaynak gerektirir. Size yardımcı olduysa, bağış sayfamızdaki nedenleri desteklemeyi düşünün: ağaç dikin, topluluklara temiz su ulaştırın ve dünya çapında yetimlere bakın."
+        "Bu projeyi sürdürmek gerçek zaman ve kaynak gerektirir. Size yardımcı olduysa, bağış sayfamızdaki davaları destekleyebilirsiniz; belirli rakamlar henüz doğrulanmadı."
       ]
     },
     "contact": {
@@ -1261,56 +1261,55 @@
         "Hizmet. ChooseTools tarayıcı tabanlı dosya yardımcı programları sunar. Tüm işleme cihazınızda gerçekleşir; dosyalarınızı asla almıyoruz ve bu nedenle onlara erişme, geri yükleme veya yedekleme yeteneğimiz yoktur.",
         "Kabul edilebilir kullanım. Araçları herhangi bir yasal amaçla, kişisel veya ticari kullanabilirsiniz. Hizmeti bozmaya çalışamaz, suiistimal düzeyinde kazıyamaz veya işleme hakkınız olmayan materyalleri işlemek için kullanamazsınız.",
         "Garanti yok. Araçlar \"olduğu gibi\" hiçbir garanti olmaksızın sunulur. Her aracı dikkatle test etsek de, sonuçlara güvenmeden önce doğrulamak sizin sorumluluğunuzdadır — her zaman orijinal dosyalarınızı saklayın.",
-        "Sorumluluk sınırlaması. Yasaların izin verdiği en üst düzede hoursmedia, bu sitenin kullanımından kaynaklanan herhangi bir hasardan, veri kaybı dahil, sorumlu değildir. Orijinal dosyalarınız asla cihazınızdan çıkmadığı ve biz tarafından asla değiştirilmediğinden, orijinalleriniz her zaman sizin kontrolünüzde kalır.",
-        "Fikri mülkiyet. Site tasarımı, metinleri ve kodu hoursmedia'nın mülkiyetindedir. İşlediğiniz dosyalar tamamen size aittir; bunlar üzerinde hak iddia etmiyoruz.",
+        "Sorumluluk sınırlaması. Yasaların izin verdiği en üst düzede ChooseTools, bu sitenin kullanımından kaynaklanan herhangi bir hasardan, veri kaybı dahil, sorumlu değildir. Orijinal dosyalarınız asla cihazınızdan çıkmadığı ve biz tarafından asla değiştirilmediğinden, orijinalleriniz her zaman sizin kontrolünüzde kalır.",
+        "Fikri mülkiyet. Site tasarımı, metinleri ve kodu ChooseTools'nın mülkiyetindedir. İşlediğiniz dosyalar tamamen size aittir; bunlar üzerinde hak iddia etmiyoruz.",
         "Değişiklikler. Bu şartları istediğimiz zaman değiştirebilir veya araçları durdurabiliriz. Değişikliklerden sonra devam eden kullanım kabul anlamına gelir."
       ]
     },
     "donate": {
       "title": "Bağış Yap",
       "intro": [
-        "ChooseTools herkes içindir ve her zaman öyle kalacaktır. Ama bize katılıp karşılığını verebilirsiniz: ağaç dikmek, topluluklara temiz su ulaştırmak ve dünya çapında yetimlere bakmak.",
-        "Aşağıdaki her neden güvenilir bir küresel kuruluştur. Bağışınız doğrudan onlara ulaşır — ChooseTools paranıza asla dokunmaz ve ondan hiçbir şey almaz."
+        "ChooseTools herkes içindir ve her zaman öyle kalacaktır. Aşağıda listelenen davaları destekleyebilirsiniz. Belirli rakamlar henüz doğrulanmadı."
       ],
-      "trustNote": "ChooseTools bir aracı değildir ve hiçbir ücret almaz. Bağışlar %100 doğrudan burada listelenen kuruluşlara gider.",
+      "trustNote": "ChooseTools aracı değildir ve hiçbir ücret almaz. Bağışlar burada listelenen kuruluşlara gider.",
       "causes": {
         "trees": {
-          "title": "Ağaç dikmek",
-          "desc": "Bir dolar bir ağaç diker. Yeniden ağaçlandırmayı desteklemek yaşam alanlarını onarır, iklimi serinletir ve biyoçeşitliliği korur."
+          "title": "Yeniden ormanlaşmayı destekle",
+          "desc": "Yeniden ormanlaşmayı desteklemek yaşam alanlarını onarmaya ve biyolojik çeşitliliği korumaya yardımcı olabilir. Belirli rakamlar henüz doğrulanmadı."
         },
         "water": {
-          "title": "Temiz su ve kuyular",
-          "desc": "Kuyu kazmak ve yoksun topluluklara temiz, güvenli içme suyu getirmek — sağlık ve günlük yaşamda dönüşüm."
+          "title": "Temiz suyu destekle",
+          "desc": "Temiz içme suyuna erişimi desteklemek sağlığı ve günlük yaşamı iyileştirebilir. Belirli rakamlar henüz doğrulanmadı."
         },
         "orphans": {
-          "title": "Yetimlerin bakımı",
-          "desc": "Ebeveyn bakımı olmayan çocuklara küresel çocuk bakım kuruluşları aracılığıyla sevgi dolu bir yuva, eğitim ve gelecek vermek."
+          "title": "Çocukları destekle",
+          "desc": "Ebeveyn bakımından yoksun çocukları desteklemek istikrar, eğitim ve gelecek sağlayabilir. Belirli rakamlar henüz doğrulanmadı."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "80'in üzerinde ülkede ortaklarıyla ağaç diken kar amacı gütmeyen bir ağaçlandırma kuruluşu."
+          "desc": "Yerel ortaklarla çalışan bir yeniden ormanlaşma kuruluşu."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Yerel köylüleri istihdam ederek bozulmuş alanları restore eder ve milyonlarca ağaç diker."
+          "desc": "Yerel peyzaj restorasyonunu ve ağaç dikimini destekler."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Gelişmekte olan ülkelerdeki topluluklara temiz ve güvenli içme suyu ulaştırır."
+          "desc": "İhtiyacı olan topluluklara temiz ve güvenli içme suyu getirir."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Sahra Altı Afrika'daki topluluklar için kuyular ve temiz su sistemleri kurar."
+          "desc": "İhtiyacı olan topluluklar için kuyu ve temiz su sistemi kurar."
         },
         "sos": {
           "name": "SOS Çocuk Köyleri",
-          "desc": "Ebeveyn bakımı olmayan çocuklara sıcak yuvalar ve bakım sağlar."
+          "desc": "Ebeveyn bakımından yoksun çocuklara bakım ve destek sağlar."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Dünya genelinde çocuklara sağlık, temiz su ve eğitim ulaştıran Birleşmiş Milletler kuruluşu."
+          "desc": "Çocuklara sağlık, temiz su ve eğitim sunan BM ajansı."
         }
       },
       "donateBtn": "Bağış Yap",
