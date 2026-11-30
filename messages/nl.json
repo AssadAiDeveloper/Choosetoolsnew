@@ -966,9 +966,9 @@
     "cv-builder": {
       "name": "CV-maker",
       "desc": "Maak een net, éénkolomscv met duidelijke koppen, klaar om te printen of op te slaan als PDF.",
-      "long": "Vul je ervaring, opleiding en vaardigheden in. De opmaak is bewust eenvoudig — één kolom, gewone koppen, geen tabellen of afbeeldingen — zodat het prettig leesbaar blijft op scherm en papier; lange cv's lopen automatisch door naar extra pagina's. De PDF wordt gemaakt als een afbeelding met hoge resolutie, waardoor de tekst niet selecteerbaar is.",
-      "faq1q": "Kunnen applicant tracking systems (ATS) de PDF lezen?",
-      "faq1a": "Nee. De PDF wordt als een afbeelding met hoge resolutie getekend zodat Arabisch en andere schriften correct worden weergegeven. Daardoor is de tekst niet selecteerbaar en kan ATS-software hem niet verwerken. Kopieer de tekst uit de editor als je die in een sollicitatieformulier wilt plakken.",
+      "long": "Vul je ervaring, opleiding en vaardigheden in. De opmaak is bewust eenvoudig — één kolom, gewone koppen, geen tabellen of afbeeldingen — zodat het prettig leesbaar blijft op scherm en papier; lange cv's lopen automatisch door naar extra pagina's. De PDF bevat echte, selecteerbare tekst, inclusief Arabisch, die je kunt zoeken en kopiëren.",
+      "faq1q": "Is de tekst in de PDF selecteerbaar?",
+      "faq1a": "Ja. De PDF bevat echte, zichtbare tekst in een Arabisch ondersteunend lettertype, zodat je die kunt selecteren en kopiëren. Alle sjablonen gebruiken één kolom en lange cv's lopen door naar extra pagina's.",
       "faq2q": "Mag mijn cv meer dan één pagina hebben?",
       "faq2a": "Ja — inhoud die niet op de eerste pagina past, loopt automatisch door naar extra pagina's."
     },
@@ -1072,13 +1072,13 @@
       "faq2a": "De 14 lettertypen die in PDF zijn ingebouwd zijn altijd beschikbaar, en je kunt je eigen .ttf- of .otf-bestand uploaden. Een geüpload lettertype is de enige manier om Arabisch te schrijven, omdat de ingebouwde lettertypen alleen Latijnse tekens dekken."
     },
     "pdf-to-audio": {
-      "name": "PDF naar spraak",
-      "desc": "Luister naar je PDF als gesproken audio.",
-      "long": "Haal de tekst uit je PDF en speel deze hardop af met de ingebouwde spraakengine van je browser. Pas de leessnelheid aan en bewaar de geëxtraheerde tekst desgewenst als bestand.",
+      "name": "PDF voorlezen",
+      "desc": "Laat je PDF voorlezen in de browser. Geen uploads, geen watermerken, geen registratie.",
+      "long": "Haal de tekst uit je PDF en laat de browser die voorlezen. Pas de leessnelheid aan en bewaren de geëxtraheerde tekst desgewenst als bestand. Deze tool speelt spraak in realtime af en maakt geen audiobestand.",
       "faq1q": "Werkt het offline?",
-      "faq1a": "De tekstextractie draait lokaal. De spraakweergave gebruikt de stemmen van je systeem, die meestal offline werken.",
-      "faq2q": "Wordt de audio als bestand gedownload?",
-      "faq2a": "Spraak wordt in realtime via je browser afgespeeld. Je kunt het geëxtraheerde tekstbestand ook downloaden voor ander gebruik."
+      "faq1a": "Tekstextractie werkt lokaal. Spraak maakt gebruik van de stemmen van je systeem, die meestal offline werken.",
+      "faq2q": "Kan ik een audiobestand downloaden?",
+      "faq2a": "Nee. De spraak wordt in realtime in de browser afgespeeld. Je kunt in plaats daarvan het geëxtraheerde tekstbestand downloaden."
     },
     "document-scanner": {
       "name": "Documenten scannen",
@@ -1239,20 +1239,18 @@
       "responseTitle": "Reactietijd",
       "responseDesc": "Meestal één of twee werkdagen.",
       "operatorTitle": "Beheerd door",
-      "operatorDesc": "ChooseTools wordt beheerd door hoursmedia, Nederland.",
+      "operatorDesc": "Deze website wordt beheerd door {name}. Juridische gegevens worden bevestigd.",
       "filesTitle": "Over je bestanden",
       "filesDesc": "Omdat alle verwerking in je browser plaatsvindt, kunnen we geen bestand zien of herstellen waaraan je werkte. Beschrijf bij bestandsspecifieke problemen het bestandstype en de stappen die tot het probleem leidden."
     },
     "privacy": {
       "title": "Privacybeleid",
       "body": [
-        "Laatst bijgewerkt: juli 2026. Dit beleid legt uit welke gegevens ChooseTools (beheerd door hoursmedia) wel en niet verwerkt wanneer je deze website gebruikt.",
+        "Laatst bijgewerkt: juli 2026. Dit beleid legt uit welke gegevens ChooseTools wel en niet verwerkt wanneer je deze website gebruikt.",
         "Je bestanden. Alle tools op deze site verwerken bestanden lokaal in je browser met JavaScript en WebAssembly. Je bestanden worden nooit geüpload naar, opgeslagen op of gezien door onze servers. Je kunt dit controleren door na het laden van een toolpagina de internetverbinding te verbreken — de tool blijft werken.",
-        "Analytics. We gebruiken privacy-vriendelijke geaggregeerde analyses om te begrijpen welke tools worden gebruikt en om de site te verbeteren. Dit kan pagina's die zijn bezocht, browsertype, locatie op landniveau en verwijzingsbron omvatten. Het omvat nooit de inhoud van je bestanden of teksten.",
-        "Reclame. Deze site kan advertenties tonen die door Google AdSense worden geleverd. Google en zijn partners kunnen cookies gebruiken om advertenties te tonen op basis van je eerdere bezoeken aan deze of andere websites. Je kunt gepersonaliseerde advertenties uitschakelen via Google Ads-instellingen (adssettings.google.com). Bezoekers uit de EU/EER/VK krijgen een toestemmingsbanner in overeenstemming met de AVG en krijgen niet-gepersonaliseerde advertenties te zien, tenzij toestemming wordt gegeven.",
-        "Cookies. Afgezien van de hierboven beschreven advertentie- en toestemmingscookies plaatst deze site geen trackingcookies. Je taalvoorkeur kan lokaal in je browser worden opgeslagen.",
-        "Nieuwsbrief. Als je je aanmeldt voor onze nieuwsbrief, bewaren we je e-mailadres bij onze e-mailprovider uitsluitend om je de nieuwsbrief te sturen. Elke e-mail bevat een link om je met één klik af te melden, en we gebruiken dubbele opt-in.",
-        "Jouw rechten. Op grond van de AVG heb je het recht om persoonlijke gegevens die wij over jou bewaren in te zien, te corrigeren of te verwijderen (wat voor de meeste bezoekers geen gegevens zijn). Neem contact met ons op via de gegevens op de contactpagina.",
+        "Scripts van derden. Deze site laadt geen scripts van derden en gebruikt geen analyses of advertenties.",
+        "Cookies. Het enige cookie bewaart je taalvoorkeur (NEXT_LOCALE). Er worden geen andere cookies geplaatst.",
+        "Je rechten. We verzamelen geen persoonsgegevens over bezoekers.",
         "Wijzigingen. We kunnen dit beleid bijwerken naarmate de site zich ontwikkelt; de datum hierboven weerspiegelt altijd de laatste herziening."
       ]
     },

@@ -172,7 +172,17 @@
     "result": "Result",
     "savings": "smaller",
     "preview": "Preview",
-    "morePages": "more pages"
+    "morePages": "more pages",
+    "redactionSearchLabel": "Words to hide",
+    "redactionPlaceholder": "name, card number, phone\nseparate with commas or lines",
+    "redactionCount": "{count} terms redacted · {size}",
+    "redactionRasterNote": "Redacted pages are exported as images: the hidden text is removed, but the rest of the page is not searchable or selectable.",
+    "howToTitle": "How to use",
+    "limitsLabel": "Limits",
+    "privacyLabel": "Privacy",
+    "loremModeLabel": "Text type",
+    "loremArabic": "Arabic placeholder",
+    "loremLatin": "Latin lorem ipsum"
   },
   "cv": {
     "personal": "Personal details",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "CV / Resume Builder",
       "desc": "Build a clean, single-column CV with clear headings, ready to print or save as PDF. Free, offline, runs in your browser — no uploads, no accounts.",
-      "long": "Fill in your experience, education and skills. The layout is deliberately simple — one column, plain headings, no tables or graphics — so it stays easy to read on screen and on paper, and long CVs automatically flow onto extra pages. The PDF keeps your layout and includes a hidden text layer, so text is searchable and can be copied or read by résumé parsers. For the most parser-friendly result choose the single-column Classic template and avoid decorative sidebars.",
-      "faq1q": "Can applicant tracking systems (ATS) read the PDF?",
-      "faq1a": "Yes. The PDF includes a hidden text layer, so its text is searchable and can be copied or read by résumé parsers. For the most parser-friendly result choose the single-column Classic template and avoid decorative sidebars.",
+      "long": "Fill in your experience, education and skills. The layout is deliberately simple — one column, plain headings, no tables or graphics — so it stays easy to read on screen and on paper, and long CVs automatically flow onto extra pages. The PDF contains real, selectable text including Arabic, so you can search and copy it.",
+      "faq1q": "Is the text in the PDF selectable?",
+      "faq1a": "Yes. The PDF contains real, visible text drawn with an Arabic-capable font, so you can select and copy it. All templates use a single column and long CVs flow onto extra pages.",
       "faq2q": "Can my résumé have more than one page?",
       "faq2a": "Yes — content that doesn't fit the first page automatically continues onto additional pages."
     },
@@ -1260,56 +1270,55 @@
         "The service. ChooseTools provides browser-based file utilities. All processing happens on your device; we never receive your files and therefore have no ability to access, restore or back them up.",
         "Acceptable use. You may use the tools for any lawful purpose, personal or commercial. You may not attempt to disrupt the service, scrape it at abusive volume, or use it to process material you have no right to process.",
         "No warranty. The tools are provided “as is”, without warranty of any kind. While we test every tool carefully, you are responsible for verifying results before relying on them — always keep your original files.",
-        "Limitation of liability. To the maximum extent permitted by law, hoursmedia is not liable for any damages arising from the use of this site, including data loss. Since your original files never leave your device and are never modified by us, your originals always remain in your possession.",
-        "Intellectual property. The site design, texts and code are the property of hoursmedia. The files you process remain entirely yours; we claim no rights over them.",
+        "Limitation of liability. To the maximum extent permitted by law, ChooseTools is not liable for any damages arising from the use of this site, including data loss. Since your original files never leave your device and are never modified by us, your originals always remain in your possession.",
+        "Intellectual property. The site design, texts and code are the property of ChooseTools. The files you process remain entirely yours; we claim no rights over them.",
         "Changes. We may modify these terms or discontinue tools at any time. Continued use after changes constitutes acceptance."
       ]
     },
     "donate": {
       "title": "Donate",
       "intro": [
-        "ChooseTools is for everyone, and it always will be. Join us in giving back: plant trees, bring clean water to communities, and care for orphans around the world.",
-        "Every cause below is a trusted global organization. Your donation goes directly to them — ChooseTools never touches your money and takes nothing from it."
+        "ChooseTools is for everyone, and it always will be. You can support the causes listed below. Specific figures are to be confirmed."
       ],
-      "trustNote": "ChooseTools is not an intermediary and takes no fee. Donations go 100% directly to the organizations listed here.",
+      "trustNote": "ChooseTools is not an intermediary and takes no fee. Donations go to the organizations listed here.",
       "causes": {
         "trees": {
-          "title": "Plant trees",
-          "desc": "One dollar plants one tree. Supporting reforestation restores habitats, cools the climate and protects biodiversity."
+          "title": "Support reforestation",
+          "desc": "Supporting reforestation can restore habitats and protect biodiversity. Specific figures are to be confirmed."
         },
         "water": {
-          "title": "Clean water & wells",
-          "desc": "Dig wells and bring clean, safe drinking water to communities that lack it — transforming health and daily life."
+          "title": "Support clean water",
+          "desc": "Supporting access to clean drinking water can improve health and daily life. Specific figures are to be confirmed."
         },
         "orphans": {
-          "title": "Care for orphans",
-          "desc": "Give children without parental care a loving home, education and a future through global child-care organizations."
+          "title": "Support children",
+          "desc": "Supporting children without parental care can help provide stability, education and a future. Specific figures are to be confirmed."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "A reforestation nonprofit that plants trees with partners in more than 80 countries."
+          "desc": "A reforestation nonprofit working with local partners."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Employs local villagers to restore degraded landscapes and plant millions of trees."
+          "desc": "Supports local landscape restoration and tree planting."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Brings clean, safe drinking water to communities in developing countries."
+          "desc": "Brings clean, safe drinking water to communities in need."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Builds wells and clean water systems for communities in sub-Saharan Africa."
+          "desc": "Builds wells and clean water systems for communities in need."
         },
         "sos": {
           "name": "SOS Children's Villages",
-          "desc": "Provides loving homes and care for children without parental care."
+          "desc": "Provides care and support for children without parental care."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "The United Nations agency delivering healthcare, clean water and education to children worldwide."
+          "desc": "The United Nations agency delivering healthcare, clean water and education to children."
         }
       },
       "donateBtn": "Donate",

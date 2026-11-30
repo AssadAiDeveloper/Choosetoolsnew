@@ -768,7 +768,9 @@ export default function CvBuilder() {
   const generate = async () => {
     setStage("busy");
     try {
-      const pages = template === "modern" ? await renderModern() : await renderLinear();
+      // B2: every export uses one text column. The sidebar layout is retired
+      // because a second column makes PDF text extraction order ambiguous.
+      const pages = await renderLinear();
       const bytes = await toPdf(pages);
       setOut(new Blob([bytes as unknown as ArrayBuffer], { type: "application/pdf" }));
       setStage("done");

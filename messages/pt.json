@@ -966,9 +966,9 @@
     "cv-builder": {
       "name": "Construtor de CV",
       "desc": "Crie um currículo limpo de uma coluna com títulos claros, pronto para imprimir ou guardar como PDF.",
-      "long": "Preencha a sua experiência, educação e competências. O layout é deliberadamente simples — uma coluna, títulos simples, sem tabelas nem gráficos — para continuar fácil de ler no ecrã e no papel, e os currículos longos passam automaticamente para páginas adicionais. O PDF é gerado como uma imagem de alta resolução, pelo que o seu texto não é selecionável.",
-      "faq1q": "Os sistemas de gestão de candidaturas (ATS) conseguem ler o PDF?",
-      "faq1a": "Não. O PDF é desenhado como uma imagem de alta resolução para que o árabe e outros alfabetos sejam apresentados corretamente, o que significa que o seu texto não é selecionável e o software ATS não o consegue analisar. Copie o texto do editor se precisar de o colar num formulário de candidatura.",
+      "long": "Preencha a sua experiência, educação e competências. O layout é deliberadamente simples — uma coluna, títulos simples, sem tabelas nem gráficos — para continuar fácil de ler no ecrã e no papel, e os currículos longos passam automaticamente para páginas adicionais. O PDF contém texto real e selecionável, incluindo árabe, que pode pesquisar e copiar.",
+      "faq1q": "O texto do PDF é selecionável?",
+      "faq1a": "Sim. O PDF contém texto real e visível desenhado com uma fonte com suporte para árabe, pelo que pode selecioná-lo e copiá-lo. Todos os modelos usam uma coluna e os currículos longos continuam em páginas adicionais.",
       "faq2q": "O meu currículo pode ter mais do que uma página?",
       "faq2a": "Sim — o conteúdo que não cabe na primeira página continua automaticamente para páginas adicionais."
     },
@@ -1261,56 +1261,55 @@
         "O serviço. A ChooseTools fornece utilitários de ficheiros baseados no navegador. Todo o processamento acontece no seu dispositivo; nunca recebemos os seus ficheiros e, por isso, não temos capacidade de os aceder, restaurar ou criar cópias de segurança.",
         "Utilização aceite. Pode utilizar as ferramentas para qualquer finalidade lícita, pessoal ou comercial. Não pode tentar perturbar o serviço, fazer scraping em volume abusivo ou usá-lo para processar material sobre o qual não tenha direito de processar.",
         "Sem garantia. As ferramentas são fornecidas “como estão”, sem qualquer tipo de garantia. Embora testemos cuidadosamente cada ferramenta, é da sua responsabilidade verificar os resultados antes de confiar neles — guarde sempre os seus ficheiros originais.",
-        "Limitação de responsabilidade. Na máxima extensão permitida por lei, a hoursmedia não é responsável por quaisquer danos decorrentes da utilização deste site, incluindo perda de dados. Como os seus ficheiros originais nunca saem do seu dispositivo e nunca são modificados por nós, os seus originais permanecem sempre na sua posse.",
-        "Propriedade intelectual. O design, os textos e o código do site são propriedade da hoursmedia. Os ficheiros que processa permanecem inteiramente seus; não reivindicamos quaisquer direitos sobre eles.",
+        "Limitação de responsabilidade. Na máxima extensão permitida por lei, a ChooseTools não é responsável por quaisquer danos decorrentes da utilização deste site, incluindo perda de dados. Como os seus ficheiros originais nunca saem do seu dispositivo e nunca são modificados por nós, os seus originais permanecem sempre na sua posse.",
+        "Propriedade intelectual. O design, os textos e o código do site são propriedade da ChooseTools. Os ficheiros que processa permanecem inteiramente seus; não reivindicamos quaisquer direitos sobre eles.",
         "Alterações. Podemos modificar estes termos ou descontinuar ferramentas a qualquer momento. A utilização continuada após alterações constitui aceitação."
       ]
     },
     "donate": {
       "title": "Doar",
       "intro": [
-        "ChooseTools é para todos e sempre será. Mas você pode se juntar a nós para retribuir: plantar árvores, levar água limpa às comunidades e cuidar de órfãos em todo o mundo.",
-        "Cada causa abaixo é uma organização global confiável. Sua doação vai diretamente para elas — a ChooseTools nunca toca no seu dinheiro e não fica com nada."
+        "A ChooseTools é para todos e sempre será. Pode apoiar as causas listadas abaixo. Os valores específicos ainda precisam de confirmação."
       ],
-      "trustNote": "A ChooseTools não é intermediária e não cobra taxas. As doações vão 100% diretamente para as organizações listadas aqui.",
+      "trustNote": "A ChooseTools não é um intermediário e não cobra qualquer taxa. As doações vão para as organizações aqui listadas.",
       "causes": {
         "trees": {
-          "title": "Plantar árvores",
-          "desc": "Um dólar planta uma árvore. Apoiar o reflorestamento restaura habitats, esfria o clima e protege a biodiversidade."
+          "title": "Apoiar a reflorestação",
+          "desc": "Apoiar a reflorestação pode restaurar habitats e proteger a biodiversidade. Os valores específicos ainda precisam de confirmação."
         },
         "water": {
-          "title": "Água limpa e poços",
-          "desc": "Cavar poços e levar água potável limpa e segura às comunidades que dela precisam — uma transformação na saúde e na vida diária."
+          "title": "Apoiar a água potável",
+          "desc": "Apoiar o acesso à água potável pode melhorar a saúde e a vida diária. Os valores específicos ainda precisam de confirmação."
         },
         "orphans": {
-          "title": "Cuidar de órfãos",
-          "desc": "Dar a crianças sem cuidados parentais um lar amoroso, educação e futuro através de organizações globais de cuidado infantil."
+          "title": "Apoiar as crianças",
+          "desc": "Apoiar crianças sem cuidados parentais pode proporcionar estabilidade, educação e um futuro. Os valores específicos ainda precisam de confirmação."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Uma organização sem fins lucrativos de reflorestamento que planta árvores com parceiros em mais de 80 países."
+          "desc": "Uma organização de reflorestação que trabalha com parceiros locais."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Contrata moradores locais para restaurar paisagens degradadas e plantar milhões de árvores."
+          "desc": "Apoia a restauração de paisagens e a plantação de árvores localmente."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Leva água potável limpa e segura a comunidades de países em desenvolvimento."
+          "desc": "Leva água potável e segura a comunidades que dela precisam."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Constrói poços e sistemas de água limpa para comunidades na África subsaariana."
+          "desc": "Constrói poços e sistemas de água potável para comunidades que deles precisam."
         },
         "sos": {
           "name": "Aldeias de Crianças SOS",
-          "desc": "Oferece lares acolhedores e cuidados a crianças sem cuidados parentais."
+          "desc": "Oferece cuidados e apoio a crianças sem cuidados parentais."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "A agência da ONU que leva saúde, água limpa e educação às crianças de todo o mundo."
+          "desc": "A agência das Nações Unidas que leva saúde, água potável e educação às crianças."
         }
       },
       "donateBtn": "Doar",

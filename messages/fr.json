@@ -966,9 +966,9 @@
     "cv-builder": {
       "name": "Créateur de CV",
       "desc": "Créez un CV propre à une seule colonne avec des titres clairs, prêt à imprimer ou à enregistrer en PDF.",
-      "long": "Renseignez votre expérience, votre formation et vos compétences. La mise en page est volontairement simple — une colonne, des titres sobres, pas de tableaux ni de graphiques — pour rester facile à lire à l'écran comme sur papier ; les CV longs passent automatiquement sur des pages supplémentaires. Le PDF est généré sous forme d'image haute résolution, son texte n'est donc pas sélectionnable.",
-      "faq1q": "Les systèmes de suivi des candidatures (ATS) peuvent-ils lire le PDF ?",
-      "faq1a": "Non. Le PDF est dessiné sous forme d'image haute résolution pour que l'arabe et les autres écritures s'affichent correctement ; son texte n'est donc pas sélectionnable et les logiciels ATS ne peuvent pas l'analyser. Copiez le texte depuis l'éditeur si vous devez le coller dans un formulaire de candidature.",
+      "long": "Renseignez votre expérience, votre formation et vos compétences. La mise en page est volontairement simple — une colonne, des titres sobres, pas de tableaux ni de graphiques — pour rester facile à lire à l'écran comme sur papier ; les CV longs passent automatiquement sur des pages supplémentaires. Le PDF contient du texte réel et sélectionnable, y compris en arabe, que vous pouvez rechercher et copier.",
+      "faq1q": "Le texte du PDF est-il sélectionnable ?",
+      "faq1a": "Oui. Le PDF contient du texte réel et visible dessiné avec une police prenant en charge l'arabe ; vous pouvez le sélectionner et le copier. Tous les modèles utilisent une seule colonne et les CV longs continuent sur des pages supplémentaires.",
       "faq2q": "Mon CV peut-il faire plus d'une page ?",
       "faq2a": "Oui — le contenu qui ne tient pas sur la première page continue automatiquement sur des pages supplémentaires."
     },
@@ -1261,56 +1261,55 @@
         "Le service. ChooseTools fournit des utilitaires de fichiers fonctionnant dans le navigateur. Tout le traitement se déroule sur votre appareil ; nous ne recevons jamais vos fichiers et n'avons donc aucune capacité à y accéder, les restaurer ou les sauvegarder.",
         "Utilisation acceptable. Vous pouvez utiliser les outils à toute fin licite, personnelle ou commerciale. Vous ne devez pas tenter de perturber le service, de le parcourir à un volume abusif (scraping) ou de l'utiliser pour traiter des contenus que vous n'avez pas le droit de traiter.",
         "Absence de garantie. Les outils sont fournis « en l'état », sans garantie d'aucune sorte. Bien que nous testions soigneusement chaque outil, il vous incombe de vérifier les résultats avant de vous y fier — conservez toujours vos fichiers d'origine.",
-        "Limitation de responsabilité. Dans la mesure maximale permise par la loi, hoursmedia ne peut être tenu responsable de tout dommage résultant de l'utilisation de ce site, y compris la perte de données. Comme vos fichiers d'origine ne quittent jamais votre appareil et ne sont jamais modifiés par nous, vos originaux restent toujours en votre possession.",
-        "Propriété intellectuelle. Le design, les textes et le code du site sont la propriété de hoursmedia. Les fichiers que vous traitez restent entièrement les vôtres ; nous ne revendiquons aucun droit sur eux.",
+        "Limitation de responsabilité. Dans la mesure maximale permise par la loi, ChooseTools ne peut être tenu responsable de tout dommage résultant de l'utilisation de ce site, y compris la perte de données. Comme vos fichiers d'origine ne quittent jamais votre appareil et ne sont jamais modifiés par nous, vos originaux restent toujours en votre possession.",
+        "Propriété intellectuelle. Le design, les textes et le code du site sont la propriété de ChooseTools. Les fichiers que vous traitez restent entièrement les vôtres ; nous ne revendiquons aucun droit sur eux.",
         "Modifications. Nous pouvons modifier ces conditions ou abandonner des outils à tout moment. La poursuite de l'utilisation après des modifications constitue une acceptation."
       ]
     },
     "donate": {
       "title": "Faire un don",
       "intro": [
-        "ChooseTools est là pour tout le monde et le restera toujours. Mais vous pouvez vous joindre à nous pour donner en retour : planter des arbres, apporter de l'eau propre aux communautés et prendre soin des orphelins du monde entier.",
-        "Chaque cause ci-dessous est une organisation mondiale de confiance. Votre don leur parvient directement : ChooseTools ne touche jamais votre argent et n'en prélève rien."
+        "ChooseTools est pour tout le monde et le restera. Vous pouvez soutenir les causes listées ci-dessous. Les chiffres précis doivent encore être confirmés."
       ],
-      "trustNote": "ChooseTools n'est pas un intermédiaire et ne prélève aucune commission. Les dons vont à 100% directement aux organisations listées ici.",
+      "trustNote": "ChooseTools n'est pas un intermédiaire et ne prélève aucun frais. Les dons vont aux organisations listées ici.",
       "causes": {
         "trees": {
-          "title": "Planter des arbres",
-          "desc": "Un dollar plante un arbre. Soutenir le reboisement restaure les habitats, refroidit le climat et protège la biodiversité."
+          "title": "Soutenir la reforestation",
+          "desc": "Soutenir la reforestation peut restaurer les habitats et protéger la biodiversité. Les chiffres précis doivent encore être confirmés."
         },
         "water": {
-          "title": "Eau propre et puits",
-          "desc": "Creuser des puits et apporter une eau potable propre et sûre aux communautés qui en manquent — une transformation pour la santé et la vie quotidienne."
+          "title": "Soutenir l'accès à l'eau",
+          "desc": "Soutenir l'accès à l'eau potable peut améliorer la santé et la vie quotidienne. Les chiffres précis doivent encore être confirmés."
         },
         "orphans": {
-          "title": "Prendre soin des orphelins",
-          "desc": "Donner aux enfants privés de soins parentaux un foyer aimant, une éducation et un avenir grâce à des organisations mondiales de protection de l'enfance."
+          "title": "Soutenir les enfants",
+          "desc": "Soutenir les enfants privés de soins parentaux peut apporter stabilité, éducation et avenir. Les chiffres précis doivent encore être confirmés."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Une ONG de reforestation qui plante des arbres avec des partenaires dans plus de 80 pays."
+          "desc": "Une association de reforestation qui travaille avec des partenaires locaux."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Emploie des villageois pour restaurer les paysages dégradés et planter des millions d'arbres."
+          "desc": "Soutient la restauration des paysages et la plantation d'arbres localement."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Apporte une eau potable propre et sûre aux communautés des pays en développement."
+          "desc": "Apporte une eau potable sûre aux communautés qui en ont besoin."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Construit des puits et des systèmes d'eau potable pour les communautés d'Afrique subsaharienne."
+          "desc": "Construit des puits et des systèmes d'eau potable pour les communautés qui en ont besoin."
         },
         "sos": {
           "name": "Villages d'Enfants SOS",
-          "desc": "Offre des foyers aimants et une prise en charge aux enfants privés de soins parentaux."
+          "desc": "Offre soin et soutien aux enfants privés de soins parentaux."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "L'agence des Nations unies qui apporte santé, eau potable et éducation aux enfants du monde entier."
+          "desc": "L'agence des Nations unies qui apporte santé, eau potable et éducation aux enfants."
         }
       },
       "donateBtn": "Faire un don",

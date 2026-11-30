@@ -966,9 +966,9 @@
     "cv-builder": {
       "name": "Pembuat CV",
       "desc": "Buat résumé satu kolom yang bersih dengan judul jelas, siap dicetak atau disimpan sebagai PDF.",
-      "long": "Isi pengalaman, pendidikan, dan keterampilan Anda. Tata letaknya sengaja dibuat sederhana — satu kolom, judul polos, tanpa tabel atau grafis — agar tetap mudah dibaca di layar dan di kertas, dan résumé panjang otomatis mengalir ke halaman tambahan. PDF dibuat sebagai gambar beresolusi tinggi, sehingga teksnya tidak dapat dipilih.",
-      "faq1q": "Bisakah sistem pelacak pelamar (ATS) membaca PDF?",
-      "faq1a": "Tidak. PDF digambar sebagai gambar beresolusi tinggi agar bahasa Arab dan aksara lain tampil dengan benar, yang berarti teksnya tidak dapat dipilih dan perangkat lunak ATS tidak dapat mengurainya. Salin teks dari editor jika Anda perlu menempelkannya ke formulir lamaran.",
+      "long": "Isi pengalaman, pendidikan, dan keterampilan Anda. Tata letaknya sengaja dibuat sederhana — satu kolom, judul jelas, tanpa tabel atau grafis — agar tetap mudah dibaca di layar dan di kertas, dan CV panjang otomatis mengalir ke halaman tambahan. PDF berisi teks asli yang dapat dipilih, termasuk bahasa Arab, sehingga dapat dicari dan disalin.",
+      "faq1q": "Apakah teks dalam PDF dapat dipilih?",
+      "faq1a": "Ya. PDF berisi teks asli dan terlihat yang digambar dengan font pendukung bahasa Arab, sehingga dapat Anda pilih dan salin. Semua templat menggunakan satu kolom dan CV panjang mengalir ke halaman tambahan.",
       "faq2q": "Bisakah résumé saya memiliki lebih dari satu halaman?",
       "faq2a": "Ya — konten yang tidak muat di halaman pertama otomatis berlanjut ke halaman tambahan."
     },

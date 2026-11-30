@@ -2,7 +2,15 @@
   "slug": "cv-builder",
   "title": "Constructor de CV: Crea un Currículum Profesional Online Gratis en Minutos",
   "description": "Constructor de CV gratuito para crear un currículum profesional con secciones, experiencia y habilidades, exportado como PDF. Privado, en tu navegador, sin registro, sin subidas.",
-  "keywords": ["constructor de cv", "creador de currículum gratis", "crear currículum online", "hacedor de cv", "currículum profesional", "plantilla de currículum", "construir cv online"],
+  "keywords": [
+    "constructor de cv",
+    "creador de currículum gratis",
+    "crear currículum online",
+    "hacedor de cv",
+    "currículum profesional",
+    "plantilla de currículum",
+    "construir cv online"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -33,7 +41,7 @@
       "heading": "Viñetas Orientadas a Resultados y Jerarquía Clara",
       "paragraphs": [
         "Los buenos currículums lideran con resultados: «aumenté la conversión un 18%» supera a «responsable de marketing» siempre, porque los resultados son concretos y memorables.",
-        "Las plantillas guían los logros hacia las viñetas que completan una página optimizada para ATS con formato y espaciado consistentes.",
+        "Las plantillas guían los logros hacia viñetas que llenan una página de texto limpia con formato y espaciado coherentes.",
         "Los reclutadores leen el resultado como instinto profesional, no como esfuerzo de formato, porque la estructura comunica competencia antes que el contenido."
       ]
     },
@@ -42,21 +50,21 @@
       "paragraphs": [
         "El resumen se sitúa justo debajo de tus datos de contacto y es el primer texto sustancial que lee un reclutador. De tres a cuatro oraciones que mencionen tu puesto, tu resultado cuantificable más fuerte y el ámbito en el que operas proporcionan suficiente contexto para anclar el resto del documento.",
         "Evita declaraciones genéricas como «trabajador en equipo y dedicado» que podrían describir a cualquiera. En su lugar, referencia un stack tecnológico específico, un logro medible o una industria de nicho para que el responsable de selección vea la relevancia inmediata con el puesto vacante.",
-        "Adapta el resumen para cada solicitud reflejando las palabras clave de la descripción del puesto. Los sistemas de seguimiento de postulantes ponderan en gran medida el contenido inicial del documento, por lo que colocar términos específicos del puesto en el resumen aumenta las puntuaciones de coincidencia antes de que una persona abra el archivo."
+        "Adapta el resumen a cada solicitud usando palabras clave de la descripción del puesto. Los términos específicos del rol en el resumen dejan clara tu relevancia antes de que una persona abra el archivo."
       ]
     },
     {
       "heading": "Adaptando tu CV para Diferentes Sectores",
       "paragraphs": [
-        "Los campos creativos premian la personalidad visual. Un diseñador gráfico o un arquitecto se benefician de un diseño que muestre tipografía y espacio en blanco, manteniendo el texto seleccionable para el análisis ATS. Las plantillas limpias del constructor permiten que el diseño hable a través de la estructura en lugar de decoraciones superfluas.",
+        "Los campos creativos premian la personalidad visual. Un diseñador gráfico o un arquitecto se benefician de un diseño que muestra tipografía y espacio en blanco, manteniendo el texto seleccionable y copiable. Las plantillas limpias del constructor permiten que el diseño hable a través de la estructura en lugar de decoraciones superfluas.",
         "Los puestos corporativos y técnicos priorizan la sustancia sobre el estilo. Contadores, ingenieros y gestores de proyecto necesitan secciones densas y escaneables donde certificaciones, herramientas y responsabilidades aparecen en un orden predecible. El constructor sitúa estas secciones de forma prominente para que los reclutadores las encuentren en segundos.",
         "Los CVs académicos e investigadores se desvían del formato estándar ampliando la sección de formación y listando publicaciones, becas y participaciones en congresos. Aunque el constructor se centra en currículums profesionales, la función de reorganizar secciones permite adaptarse a estas estructuras extendidas sin forzar un diseño antinatural."
       ]
     },
     {
-      "heading": "Resultado Optimizado para ATS que se Imprime a la Perfección",
+      "heading": "Salida en texto que se imprime a la perfección",
       "paragraphs": [
-        "Los sistemas de seguimiento de postulantes analizan formatos simples y consistentes; la exportación en PDF mantiene el texto seleccionable y los encabezados claros para que el software lea correctamente todas las secciones.",
+        "Un formato simple y coherente mantiene el texto del PDF seleccionable y los títulos claros, para que cada sección sea fácil de buscar y copiar.",
         "El mismo documento se imprime nítidamente en papel A4 y carta estándar, y se lee en pantalla para los revisores que prefieren la evaluación digital.",
         "Tanto la revisión automatizada como la humana quedan satisfechas con un solo documento que cumple los requisitos técnicos de ambos públicos."
       ]
@@ -64,7 +72,7 @@
     {
       "heading": "Errores Comunes de Currículum que el Constructor Previene",
       "paragraphs": [
-        "Fuentes demasiado creativas y diseños de columnas complejos confunden los analizadores ATS, haciendo que la información importante desaparezca de los resultados de búsqueda. Las plantillas limpias de columna única del constructor evitan este problema sin perder apariencia pulida y profesional.",
+        "Las fuentes demasiado creativas y los diseños de columnas complejos dificultan la selección y la lectura del texto. Las plantillas limpias de una sola columna del constructor evitan este problema sin perder una apariencia pulida y profesional.",
         "Formatos de fecha inconsistentes y puestos de trabajo omitidos hacen que los reclutadores duden de la atención al detalle. El constructor impone una estructura uniforme en todas las entradas de experiencia para que el documento se lea como una narrativa profesional coherente.",
         "Exceder las dos páginas diluye el impacto a menos que el candidato tenga quince o más años de experiencia directamente relevante. La guía de secciones del constructor te ayuda a priorizar la información más relevante y mantener la longitud que los reclutadores realmente leen."
       ]
@@ -89,7 +97,7 @@
   "faqs": [
     {
       "q": "¿El currículum se exporta como PDF?",
-      "a": "Sí. El CV terminado se exporta como un PDF limpio, listo para imprimir y también seleccionable para los sistemas de seguimiento de postulantes."
+      "a": "Sí. El currículum terminado se exporta como un PDF limpio y listo para imprimir, con texto seleccionable que puedes buscar y copiar."
     },
     {
       "q": "¿Puedo reorganizar las secciones para mi campo?",
@@ -105,7 +113,7 @@
     },
     {
       "q": "¿Debo personalizar mi CV para cada solicitud de empleo?",
-      "a": "Sí. Ajustar el resumen, las habilidades clave y los logros destacados para que coincidan con cada descripción de puesto mejora las puntuaciones de coincidencia ATS y demuestra un interés dirigido a los responsables de selección."
+      "a": "Sí. Ajustar el resumen, las habilidades clave y los logros destacados a cada descripción de puesto hace que tu relevancia sea clara para quienes contratan."
     },
     {
       "q": "¿Cuántas páginas debe tener mi CV?",

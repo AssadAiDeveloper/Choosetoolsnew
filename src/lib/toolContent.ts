@@ -198,10 +198,10 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "cv-builder": {
     howTo: ["Fill in your details.", "Choose a template.", "Export the PDF."],
     faqs: [
-      { q: "Is the PDF selectable?", a: "No, the export is a single raster image." },
-      { q: "ATS compatible?", a: "No, the PDF is a raster image without a text layer." },
+      { q: "Is the PDF selectable?", a: "Yes, the PDF contains real, visible text with Arabic support." },
+      { q: "Does it support long CVs?", a: "Yes, the single-column layout flows onto additional pages." },
     ],
-    limits: "Single-page A4 raster export.",
+    limits: "Single-column A4 layout; long CVs flow onto extra pages.",
     privacy: PRIVACY,
     related: ["invoice-generator", "certificate-generator", "id-card-generator"],
   },

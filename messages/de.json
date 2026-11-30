@@ -966,9 +966,9 @@
     "cv-builder": {
       "name": "Lebenslauf-Ersteller",
       "desc": "Einen sauberen, einspaltigen Lebenslauf mit klaren Überschriften erstellen, bereit zum Drucken oder Speichern als PDF.",
-      "long": "Füllen Sie Ihre Berufserfahrung, Ausbildung und Fähigkeiten aus. Das Layout ist bewusst schlicht — eine Spalte, klare Überschriften, keine Tabellen oder Grafiken —, damit er auf dem Bildschirm und auf Papier gut lesbar bleibt; lange Lebensläufe laufen automatisch auf zusätzliche Seiten über. Das PDF wird als hochauflösendes Bild erzeugt, daher ist sein Text nicht auswählbar.",
-      "faq1q": "Können Bewerbertracking-Systeme (ATS) das PDF lesen?",
-      "faq1a": "Nein. Das PDF wird als hochauflösendes Bild gezeichnet, damit Arabisch und andere Schriften korrekt dargestellt werden. Dadurch ist sein Text nicht auswählbar und ATS-Software kann ihn nicht auswerten. Kopieren Sie den Text aus dem Editor, wenn Sie ihn in ein Bewerbungsformular einfügen möchten.",
+      "long": "Füllen Sie Ihre Berufserfahrung, Ausbildung und Fähigkeiten aus. Das Layout ist bewusst schlicht — eine Spalte, klare Überschriften, keine Tabellen oder Grafiken —, damit es auf Bildschirm und Papier gut lesbar bleibt; lange Lebensläufe laufen automatisch auf zusätzliche Seiten über. Die PDF enthält echten, auswählbaren Text einschließlich Arabisch, den Sie durchsuchen und kopieren können.",
+      "faq1q": "Ist der Text im PDF auswählbar?",
+      "faq1a": "Ja. Die PDF enthält echten, sichtbaren Text in einer arabischen Schrift, sodass Sie ihn auswählen und kopieren können. Alle Vorlagen verwenden eine Spalte; lange Lebensläufe laufen auf zusätzliche Seiten über.",
       "faq2q": "Darf mein Lebenslauf mehr als eine Seite haben?",
       "faq2a": "Ja — Inhalt, der nicht auf die erste Seite passt, wird automatisch auf zusätzlichen Seiten fortgesetzt."
     },

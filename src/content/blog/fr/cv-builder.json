@@ -2,7 +2,15 @@
   "slug": "cv-builder",
   "title": "Constructeur de CV : Créez un CV professionnel en ligne gratuitement en quelques minutes",
   "description": "Constructeur de CV gratuit pour créer un CV professionnel avec sections, expériences et compétences, exporté en PDF. Privé, dans votre navigateur, sans inscription, sans téléchargement.",
-  "keywords": ["constructeur de CV", "créateur de CV gratuit", "créer un CV en ligne", "générateur de CV", "CV professionnel", "modèle de CV", "construire un CV en ligne"],
+  "keywords": [
+    "constructeur de CV",
+    "créateur de CV gratuit",
+    "créer un CV en ligne",
+    "générateur de CV",
+    "CV professionnel",
+    "modèle de CV",
+    "construire un CV en ligne"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -33,7 +41,7 @@
       "heading": "Bulletins orientés résultats et hiérarchie claire",
       "paragraphs": [
         "Les bons CV commencent par les résultats : « augmentation de 18 % du taux de conversion » l'emporte toujours sur « responsable du marketing » car les résultats sont concrets et mémorables.",
-        "Les modèles guident les réalisations vers des bulletins qui remplissent une page compatible ATS avec un formatage et un espacement cohérents.",
+        "Les modèles guident les réalisations vers des puces qui remplissent une page de texte claire avec un formatage et un espacement cohérents.",
         "Les recruteurs perçoivent le résultat comme un instinct professionnel, et non un effort de mise en forme, car la mise en page communique la compétence avant même le contenu."
       ]
     },
@@ -42,21 +50,21 @@
       "paragraphs": [
         "Le résumé se situe juste sous vos coordonnées et constitue le premier texte substantiel qu'un recruteur lit. Trois à quatre phrases qui nomment votre poste, votre résultat quantifiable le plus fort et le domaine dans lequel vous évoluez suffisent à ancrer le reste du document.",
         "Évitez les déclarations génériques telles que « dynamique et Esprit d'équipe » qui pourraient décrire n'importe qui. Mentionnez plutôt une stack technique spécifique, une réalisation mesurable ou un secteur de niche pour que le responsable de recrutement perçoive immédiatement la pertinence par rapport au poste à pourvoir.",
-        "Adaptez le résumé pour chaque candidature en reprenant les mots-clés de l'annonce. Les systèmes de suivi des candidats pondèrent fortement le contenu initial du document, si bien que placer des termes spécifiques au poste dans le résumé augmente le score de correspondance avant même qu'un humain n'ouvre le fichier."
+        "Adaptez le résumé à chaque candidature en reprenant les mots-clés de l'annonce. Les termes liés au poste dans le résumé rendent votre pertinence évidente avant même que le fichier soit ouvert."
       ]
     },
     {
       "heading": "Adapter votre CV à différents secteurs",
       "paragraphs": [
-        "Les métiers créatifs valorisent la personnalité visuelle. Un graphiste ou un architecte bénéficie d'une mise en page qui met en valeur la typographie et les espaces, tout en gardant le texte sélectionnable pour l'analyse ATS. Les modèles épurés du constructeur laissent le design s'exprimer à travers la structure plutôt que par des éléments décoratifs superflus.",
+        "Les métiers créatifs valorisent la personnalité visuelle. Un graphiste ou un architecte bénéficie d'une mise en page qui met en valeur la typographie et les espaces, tout en gardant le texte sélectionnable et copiable. Les modèles épurés du constructeur laissent le design s'exprimer à travers la structure plutôt que par des éléments décoratifs superflus.",
         "Les postes d'entreprise et techniques privilégient la substance au style. Les comptables, ingénurs et chefs de projet ont besoin de sections denses et lisibles où certifications, outils et responsabilités apparaissent dans un ordre prévisible. Le constructeur place ces sections en évidence pour que les recruteurs les trouvent en quelques secondes.",
         "Les CV académiques et de recherche s'écartent du format standard en développant la section formation et en listant les publications, les subventions et les participations à des conférences. Bien que le constructeur se concentre sur les CV professionnels, la fonction de réordonnancement des sections s'adapte à ces structures étendues sans imposer une mise en page artificielle."
       ]
     },
     {
-      "heading": "Sortie compatible ATS qui s'imprime à merveille",
+      "heading": "Une sortie textuelle qui s'imprime à merveille",
       "paragraphs": [
-        "Les systèmes de suivi des candidats analysent un formatage simple et cohérent ; l'exportation PDF conserve le texte sélectionnable et les titres clairs pour que le logiciel lise correctement chaque section.",
+        "Une mise en page simple et cohérente garde le texte du PDF sélectionnable et les titres clairs, afin que chaque section soit facile à rechercher et à copier.",
         "Le même document s'imprime nettement sur papier A4 et format lettre, et se lit à l'écran pour les examinateurs qui préfèrent la lecture numérique.",
         "Filtrage machine et humain, tous deux satisfaits par un seul document qui répond aux exigences techniques des deux."
       ]
@@ -64,7 +72,7 @@
     {
       "heading": "Erreurs de CV courantes que le constructeur prévient",
       "paragraphs": [
-        "Des polices trop créatives et des mises en page à colonnes complexes déroutent les analyseurs ATS, provoquant la disparition d'informations importantes des résultats de recherche. Les modèles à colonne unique épurés du constructeur évitent cet écueil tout en restant soignés et professionnels.",
+        "Des polices trop créatives et des mises en page à colonnes complexes rendent le texte difficile à sélectionner et à lire. Les modèles à colonne unique épurés du constructeur évitent cet écueil tout en restant soignés et professionnels.",
         "Des formats de dates incohérents et des intitulés de postes manquants font douter les recruteurs de votre souci du détail. Le constructeur impose une structure uniforme pour toutes les entrées d'expérience afin que le document se lise comme un récit professionnel cohérent.",
         "Dépasser deux pages dilue l'impact sauf si le candidat possède quinze ans ou plus d'expérience directement pertinente. Les guides de sections du constructeur vous aident à hiérarchiser l'information la plus pertinente et à rester dans la longueur que les recruteurs lisent réellement."
       ]
@@ -89,7 +97,7 @@
   "faqs": [
     {
       "q": "Le CV est-il exporté en PDF ?",
-      "a": "Oui. Le CV finalisé est exporté sous forme de PDF propre, prêt à imprimer, également sélectionnable pour les systèmes de suivi des candidats."
+      "a": "Oui. Le CV terminé est exporté dans un PDF propre, prêt à imprimer, dont le texte est sélectionnable, recherchable et copiable."
     },
     {
       "q": "Puis-je réordonner les sections pour mon domaine ?",
@@ -105,7 +113,7 @@
     },
     {
       "q": "Dois-je personnaliser mon CV pour chaque candidature ?",
-      "a": "Oui. Adapter le résumé, les compétences clés et les réalisations mises en avant à chaque annonce améliore les scores de correspondance ATS et démontre un intérêt ciblé aux responsables de recrutement."
+      "a": "Oui. Adapter le résumé, les compétences clés et les réalisations mises en avant à chaque annonce rend votre pertinence évidente pour les responsables de recrutement."
     },
     {
       "q": "Combien de pages mon CV doit-il compter ?",

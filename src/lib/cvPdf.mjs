@@ -1,7 +1,13 @@
 /**
  * Pure PDF builder for the CV (resume) export.
+ *
+ * The export canvas supplies only the background (colours, lines, photo).
+ * Every text run is drawn here as REAL visible PDF text with the bundled
+ * Arabic-capable Amiri font. pdf-lib/fontkit applies OpenType joining and
+ * shaping; runs stay in their original logical order so pdftotext returns
+ * Arabic words whole and in the order they were typed (audit B2).
  */
-import { PDFDocument, rgb, PDFHexString } from "pdf-lib";
+import { PDFDocument, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 
 export function sortRuns(runs, isRtl) {
@@ -11,9 +17,9 @@ export function sortRuns(runs, isRtl) {
     y: Number(r.y) || 0,
     size: Math.max(6, Number(r.size) || 12),
     weight: r.weight ?? "400",
-    family: r.family ?? "Arial, sans-serif",
-    align: r.align ?? "left",
-    direction: r.direction ?? "ltr",
+    family: r.family ?? "Amiri, sans-serif",
+    align: r.align ?? (isRtl ? "right" : "left"),
+    direction: r.direction ?? (isRtl ? "rtl" : "ltr"),
     color: r.color ?? "#000000",
     _idx: idx,
   })).filter((r) => r.text.trim().length > 0);
@@ -28,11 +34,24 @@ export function sortRuns(runs, isRtl) {
   }
   lines.sort((a, b) => a.y - b.y);
   for (const line of lines) {
-    // Preserve drawing (insertion) order within a line. Do not pre-reverse
-    // Arabic; extractors read the stream order.
+    // Keep insertion order within a line. Reversing Arabic here makes
+    // extraction return visually reversed text; normal order extracts in the
+    // logical order a recruiter expects.
     line.items.sort((a, b) => a._idx - b._idx);
   }
   return lines.flatMap((l) => l.items);
+}
+
+function colorFromCss(value) {
+  const s = String(value || "#000000").trim();
+  const hex = s.startsWith("#") ? s.slice(1) : s;
+  const full = hex.length === 3 ? [...hex].map((c) => c + c).join("") : hex;
+  if (!/^[0-9a-f]{6}$/i.test(full)) return rgb(0, 0, 0);
+  return rgb(
+    parseInt(full.slice(0, 2), 16) / 255,
+    parseInt(full.slice(2, 4), 16) / 255,
+    parseInt(full.slice(4, 6), 16) / 255
+  );
 }
 
 export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
@@ -47,30 +66,15 @@ export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
   let font = null;
   if (fontBytes) {
     try {
+      // Full (not per-code-point) encoding is essential: fontkit must see the
+      // whole Arabic word to shape joined glyph forms. Normal logical order
+      // still extracts correctly via the embedded ToUnicode map.
       font = await doc.embedFont(fontBytes, { subset: true, features: [] });
-      // pdf-lib's font.layout() applies OpenType shaping which stores Arabic
-      // glyphs in visual order. Encode per code point instead so the text layer
-      // keeps logical order (extractors read stream order).
-      const origEncode = font.encodeText.bind(font);
-      font.encodeText = (text) => {
-        let hex = "";
-        for (const ch of String(text)) {
-          try {
-            const e = origEncode(ch);
-            hex += (typeof e.toString === "function" ? e.toString() : String(e)).replace(/[<>]/g, "");
-          } catch {
-            // skip unencodable char
-          }
-        }
-        return PDFHexString.of(hex);
-      };
     } catch (e) {
       console.warn("cvPdf: font embed failed", e);
       font = null;
     }
   }
-
-  const { pushGraphicsState, popGraphicsState, setTextRenderingMode, TextRenderingMode } = (await import("pdf-lib"));
 
   for (const page of pages) {
     const p = doc.addPage([ptW, ptH]);
@@ -80,24 +84,25 @@ export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
     if (!font) continue;
     const runs = sortRuns(page.runs || [], !!isRtl);
 
-    p.pushOperators(pushGraphicsState(), setTextRenderingMode(TextRenderingMode.Invisible));
-
     for (const run of runs) {
+      const text = String(run.text);
+      if (!text.trim()) continue;
+      const size = run.size * sy;
+      let width = 0;
+      try { width = font.widthOfTextAtSize(text, size); } catch { width = 0; }
+
+      let x = run.x * sx;
+      if (run.align === "right" || run.align === "end") x -= width;
+      else if (run.align === "center") x -= width / 2;
+      const y = ptH - run.y * sy;
+
       try {
-        const text = String(run.text);
-        if (!text.trim()) continue;
-
-        const x = run.x * sx;
-        const y = ptH - run.y * sy;
-        const size = run.size * sy;
-
-        p.drawText(text, { x, y, size, font, color: rgb(0, 0, 0) });
+        p.drawText(text, { x, y, size, font, color: colorFromCss(run.color) });
       } catch (e) {
-        // skip this run, never abort
+        // A missing glyph must not abort the whole export.
+        console.warn("cvPdf: skipped run", JSON.stringify(text.slice(0, 40)), e);
       }
     }
-
-    p.pushOperators(popGraphicsState());
   }
 
   return doc.save();
