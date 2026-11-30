@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Caveat, Reem_Kufi } from "next/font/google";
 import { PrimaryButton } from "../ToolShell";
 import { downloadBlob } from "@/lib/download";
+import { directionForLocale, drawTextRun, measureTextRun } from "@/lib/canvasText.mjs";
 
 // Decorative handwriting-style fonts — loaded only inside this tool, not site-wide.
 const latinHand = Caveat({ subsets: ["latin"], weight: "600" });
@@ -34,7 +35,7 @@ export default function Handwriting() {
     const canvas = document.createElement("canvas");
     canvas.width = W; canvas.height = H;
     const ctx = canvas.getContext("2d")!;
-    ctx.direction = isRtl ? "rtl" : "ltr";
+    const direction = directionForLocale(locale);
 
     ctx.fillStyle = "#fffef8";
     ctx.fillRect(0, 0, W, H);
@@ -56,29 +57,34 @@ export default function Handwriting() {
       }
     }
 
-    ctx.fillStyle = ink;
-    ctx.font = `56px "${fontFamily}"`;
-    ctx.textAlign = isRtl ? "right" : "left";
     const startX = isRtl ? W - 70 : 70;
     const maxWidth = W - 140;
     const lineHeight = 70;
     let y = 190;
+    const style = {
+      direction,
+      align: isRtl ? "right" : "left",
+      font: `56px "${fontFamily}"`,
+      color: ink,
+    } as const;
 
-    // Manual word-wrap so long lines break naturally onto the ruled paper
+    // Manual word-wrap so long lines break naturally onto the ruled paper.
+    // Both wrapping and drawing go through the shared helper so the Arabic
+    // page cannot inherit a direction the layout did not ask for.
     for (const paragraph of text.split("\n")) {
       const words = paragraph.split(" ");
       let line = "";
       for (const word of words) {
         const test = line ? line + " " + word : word;
-        if (ctx.measureText(test).width > maxWidth && line) {
-          ctx.fillText(line, startX, y);
+        if (measureTextRun(ctx, test, style) > maxWidth && line) {
+          drawTextRun(ctx, line, startX, y, style);
           line = word;
           y += lineHeight;
         } else {
           line = test;
         }
       }
-      ctx.fillText(line, startX, y);
+      drawTextRun(ctx, line, startX, y, { ...style, maxWidth });
       y += lineHeight;
     }
 

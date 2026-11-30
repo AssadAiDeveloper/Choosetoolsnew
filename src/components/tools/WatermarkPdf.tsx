@@ -243,10 +243,18 @@ export default function WatermarkPdf() {
             const finalW = textWidth * scale;
             const finalH = fontSize * scale;
             const pos = posXY(position, width, height, pad, finalW, finalH);
+            // Route the anchor through one audited helper: left/center/right
+            // only. pdf-lib does not inherit page direction, but centralising
+            // the x maths keeps every watermark inside the page margins.
+            const col = position % 3;
+            const align = col === 0 ? "left" : col === 1 ? "center" : "right";
             const rotate = degrees(rotation);
             const flat = rotation === 0;
-            page.drawText(t, {
-              x: pos.x,
+            drawPdfText(page, t, {
+              x: pad,
+              align,
+              pageWidth: width,
+              pad,
               y: flat ? pos.y + finalH * 0.8 : pos.y + finalH / 2,
               size: fontSize * scale,
               font,

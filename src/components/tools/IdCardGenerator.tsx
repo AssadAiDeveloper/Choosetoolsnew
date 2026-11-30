@@ -626,7 +626,7 @@ export default function IdCardGenerator() {
                   )}
                 </div>
 
-                <div className="relative z-[2] flex h-full items-center bg-transparent" style={{ gap: "4%" }}>
+                <div className={`relative z-[2] flex h-full items-center bg-transparent ${isRtl ? "flex-row-reverse" : ""}`} style={{ gap: "4%" }}>
                   <div className="flex-shrink-0" style={{ height: "98%", aspectRatio: "4 / 6" }}>
                     <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-lg border-2 border-slate-300 bg-white ring-1 ring-slate-100">
                       {data.photoUrl ? (
@@ -645,7 +645,8 @@ export default function IdCardGenerator() {
                       style={{ justifyContent: "space-between", minHeight: 0 }}>
                       <div className="flex flex-col">
 <div className="text-[clamp(13px,2.4vw,19px)] font-extrabold leading-tight text-slate-900"
-                        style={{ display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{data.name || L.name}</div>
+                        dir="auto"
+                        style={{ display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden", minHeight: "2.4em" }}>{data.name || L.name}</div>
                       <div className="mt-[2px] text-[clamp(9px,1.6vw,13px)] font-bold" style={{ color: primary }}>{data.title || L.title}</div>
                       </div>
                       <div className="mb-[8px] flex flex-col">
@@ -708,7 +709,7 @@ export default function IdCardGenerator() {
               {hasName ? L.hint : L.emptyName}
             </div>
           )}
-          <p className="text-xs text-ink-soft">{L.size}: <span dir="ltr">85.6 × 54 mm</span> · ISO ID-1</p>
+          <p className="text-xs text-ink-soft">{L.size}: <bdi dir="ltr">85.6 x 54 mm</bdi> · ISO ID-1</p>
           {showCard && (
             <div className="rounded-lg border border-line bg-slate-50 p-3">
               <div className="mb-1 text-xs font-semibold text-ink-soft">{L.scanDataLabel}</div>

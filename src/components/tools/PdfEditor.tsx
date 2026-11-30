@@ -16,6 +16,7 @@ import {
   type CustomFont,
 } from "@/lib/pdfFonts";
 import { applyEdits, FontCannotRenderError, type Align, type FontSpec, type TextEdit } from "@/lib/pdfEditWrite";
+import { drawTextRun } from "@/lib/canvasText.mjs";
 
 type Stage = "pick" | "scanning" | "edit" | "saving" | "error";
 
@@ -320,7 +321,16 @@ export default function PdfEditor() {
           ctx.strokeRect(bx - 1, by - 1, bw + 2, bh + 2);
           ctx.setLineDash([]);
         }
-        ctx.fillText(st.text, tx + off, ty);
+        // Raw fillText inherited the page direction for mixed Arabic/Latin
+        // edits. Route the preview through the shared helper so direction and
+        // alignment are explicit; `off` preserves the measured slot position.
+        drawTextRun(ctx, st.text, tx + off, ty, {
+          direction: run.rtl ? "rtl" : "ltr",
+          align: "left",
+          baseline: "alphabetic",
+          color: st.color,
+          font: ctx.font,
+        });
         void tw;
       }
 

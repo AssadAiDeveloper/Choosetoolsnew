@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale } from "next-intl";
+import { useTranslations } from "next-intl";
 import { PrimaryButton } from "../ToolShell";
 import { downloadBlob } from "@/lib/download";
+import { drawTextRun, measureTextRun } from "@/lib/canvasText.mjs";
 
 const THEMES = [
   { id: "dark", bg: "#1e1e2e", panel: "#181825", text: "#cdd6f4", keyword: "#cba6f7", string: "#a6e3a1", comment: "#6c7086", num: "#fab387" },
@@ -67,27 +68,30 @@ export default function CodeSnippet() {
       ctx.fill();
     });
 
-    ctx.fillStyle = theme.comment;
-    ctx.font = "13px ui-monospace, monospace";
-    ctx.textAlign = "center";
-    ctx.fillText(title, width / 2, 27);
+    // Code is always LTR, even on the Arabic site: inherit nothing from the page.
+    drawTextRun(ctx, title, width / 2, 27, {
+      direction: "ltr",
+      align: "center",
+      font: "13px ui-monospace, monospace",
+      color: theme.comment,
+    });
 
     // Code lines — simple token coloring done manually per-token (no HTML/DOM rasterization needed)
-    ctx.textAlign = "left";
-    ctx.font = `${fontSize}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+    const codeFont = `${fontSize}px ui-monospace, SFMono-Regular, Menlo, monospace`;
     lines.forEach((line, i) => {
       const y = padTop + i * lineH;
       const tokens = line.split(/(\/\/.*$|"[^"]*"|'[^']*'|`[^`]*`|\b\d+\b|\b(?:function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)\b)/);
       let x = padX;
       for (const tok of tokens) {
         if (!tok) continue;
-        if (/^\/\//.test(tok)) ctx.fillStyle = theme.comment;
-        else if (/^["'`]/.test(tok)) ctx.fillStyle = theme.string;
-        else if (/^\d+$/.test(tok)) ctx.fillStyle = theme.num;
-        else if (/^(function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)$/.test(tok)) ctx.fillStyle = theme.keyword;
-        else ctx.fillStyle = theme.text;
-        ctx.fillText(tok, x, y);
-        x += ctx.measureText(tok).width;
+        let color = theme.text;
+        if (/^\/\//.test(tok)) color = theme.comment;
+        else if (/^["'`]/.test(tok)) color = theme.string;
+        else if (/^\d+$/.test(tok)) color = theme.num;
+        else if (/^(function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)$/.test(tok)) color = theme.keyword;
+        const style = { direction: "ltr" as const, align: "left" as const, font: codeFont, color };
+        drawTextRun(ctx, tok, x, y, style);
+        x += measureTextRun(ctx, tok, style);
       }
     });
 
