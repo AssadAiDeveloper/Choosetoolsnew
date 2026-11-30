@@ -4,11 +4,33 @@
  * The export canvas supplies only the background (colours, lines, photo).
  * Every text run is drawn here as REAL visible PDF text with the bundled
  * Arabic-capable Amiri font. pdf-lib/fontkit applies OpenType joining and
- * shaping; runs stay in their original logical order so pdftotext returns
- * Arabic words whole and in the order they were typed (audit B2).
+ * shaping, so the visible glyphs stay correctly connected.
+ *
+ * Extraction uses a separate invisible text layer drawn from the original
+ * logical string. The visible run is marked as `/Artifact` so extractors
+ * ignore the shaped glyph sequence instead of returning a second (possibly
+ * visual-order) copy. This is deliberate: Poppler bidi-reverses non-empty
+ * `/ActualText` values for RTL strings, which would reproduce the bug.
  */
-import { PDFDocument, rgb } from "pdf-lib";
+import {
+  PDFDocument,
+  PDFName,
+  PDFOperator,
+  popGraphicsState,
+  pushGraphicsState,
+  rgb,
+  setTextRenderingMode,
+  TextRenderingMode,
+} from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
+
+function beginExcludedText() {
+  return PDFOperator.of("BMC", [PDFName.of("Artifact")]);
+}
+
+function endExcludedText() {
+  return PDFOperator.of("EMC", []);
+}
 
 export function sortRuns(runs, isRtl) {
   const norm = runs.map((r, idx) => ({
@@ -97,7 +119,20 @@ export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
       const y = ptH - run.y * sy;
 
       try {
-        p.drawText(text, { x, y, size, font, color: colorFromCss(run.color) });
+        const color = colorFromCss(run.color);
+
+        // Invisible logical-order layer. It is drawn with the same embedded
+        // font so its ToUnicode map yields the exact string the user typed,
+        // while `3 Tr` keeps it off the rendered page.
+        p.pushOperators(pushGraphicsState(), setTextRenderingMode(TextRenderingMode.Invisible));
+        p.drawText(text, { x, y, size, font, color });
+        p.pushOperators(setTextRenderingMode(TextRenderingMode.Fill), popGraphicsState());
+
+        // Visible shaped run. /Artifact tells extractors to skip this
+        // visual-order glyph sequence; the invisible layer is the only text.
+        p.pushOperators(beginExcludedText());
+        p.drawText(text, { x, y, size, font, color });
+        p.pushOperators(endExcludedText());
       } catch (e) {
         // A missing glyph must not abort the whole export.
         console.warn("cvPdf: skipped run", JSON.stringify(text.slice(0, 40)), e);

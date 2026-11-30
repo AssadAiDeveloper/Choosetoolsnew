@@ -1,14 +1,20 @@
 #!/usr/bin/env node
 /**
  * B2 verification: the CV export must contain REAL visible, selectable text.
- * pdftotext -layout must return English and Arabic strings whole and in the
- * order they were entered (logical order), not per-character or reversed.
+ * Every available extractor (pdftotext, pdf.js, pdfminer.six, mutool) must
+ * return English and Arabic strings whole and in the order they were entered
+ * (logical order), not per-character or reversed.
+ *
+ * pdf.js exposes marked-content boundaries via getTextContent({
+ * includeMarkedContent: true }). The shaped visible runs are marked
+ * `/Artifact`, so this harness skips them and reads only the invisible
+ * logical-order layer.
  */
 import { buildCvPdf, sortRuns } from "../src/lib/cvPdf.mjs";
 import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 import { execSync } from "node:child_process";
 import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { createCanvas } from "@napi-rs/canvas";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -21,9 +27,13 @@ ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, 100, 100);
 const png = new Uint8Array(canvas.toBuffer("image/png"));
 const fontBytes = readFileSync(join(ROOT, "public/fonts/Amiri-Regular.ttf"));
 
+const AR_NAME = "محمد عبد الله الأحمد الغامدي";
+const REVERSED_AR_NAME = [...AR_NAME].reverse().join("");
+const EN_NAME = "John Doe";
+
 // x values are canvas pixels; right-aligned runs end at the content margin.
 const runs = [
-  { text: "محمد عبد الله الأحمد الغامدي", x: 1574, y: 120, size: 40, align: "right", direction: "rtl" },
+  { text: AR_NAME, x: 1574, y: 120, size: 40, align: "right", direction: "rtl" },
   { text: "مهندس برمجيات", x: 1574, y: 170, size: 24, align: "right", direction: "rtl" },
   { text: "mohammed@example.com", x: 1574, y: 220, size: 18, align: "right", direction: "rtl" },
   { text: "+966 50 123 4567", x: 1574, y: 250, size: 18, align: "right", direction: "rtl" },
@@ -32,7 +42,7 @@ const runs = [
   { text: "2020 - 2024", x: 1574, y: 400, size: 16, align: "right", direction: "rtl" },
 ];
 const enRuns = [
-  { text: "John Doe", x: 80, y: 120, size: 40, align: "left", direction: "ltr" },
+  { text: EN_NAME, x: 80, y: 120, size: 40, align: "left", direction: "ltr" },
   { text: "Software Engineer", x: 80, y: 170, size: 24, align: "left", direction: "ltr" },
   { text: "john@example.com", x: 80, y: 220, size: 18, align: "left", direction: "ltr" },
   { text: "+1 555 123 4567", x: 80, y: 250, size: 18, align: "left", direction: "ltr" },
@@ -55,6 +65,106 @@ function extract(pdfPath, txtPath) {
   return stripBidi(readFileSync(txtPath, "utf8"));
 }
 
+// pdf.js 6.x uses Promise.withResolvers, which Node 20 does not expose yet.
+if (!Promise.withResolvers) {
+  Promise.withResolvers = function withResolvers() {
+    let resolve, reject;
+    const promise = new Promise((res, rej) => { resolve = res; reject = rej; });
+    return { promise, resolve, reject };
+  };
+}
+
+let getPdfJsDocument = null;
+async function loadPdfJs() {
+  if (!getPdfJsDocument) {
+    const pdfJsPath = join(ROOT, "node_modules", "pdfjs-dist", "legacy", "build", "pdf.mjs");
+    const mod = await import(pathToFileURL(pdfJsPath).href);
+    getPdfJsDocument = mod.getDocument;
+  }
+  return getPdfJsDocument;
+}
+
+async function extractPdfJs(pdfPath) {
+  const getDocument = await loadPdfJs();
+  const data = new Uint8Array(readFileSync(pdfPath));
+  const pdf = await getDocument({ data, useSystemFonts: true }).promise;
+  const parts = [];
+  try {
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const page = await pdf.getPage(n);
+      const content = await page.getTextContent({ includeMarkedContent: true });
+      const markedContent = [];
+      const byBaseline = new Map();
+      for (const item of content.items) {
+        if (item.type === "beginMarkedContent" || item.type === "beginMarkedContentProps") {
+          markedContent.push(item.tag);
+          continue;
+        }
+        if (item.type === "endMarkedContent") {
+          markedContent.pop();
+          continue;
+        }
+        // The visible shaped runs are artifacts; only the invisible logical
+        // order layer should reach the assertions.
+        if (typeof item.str !== "string" || markedContent.includes("Artifact")) continue;
+        const y = Math.round(item.transform[5]);
+        if (!byBaseline.has(y)) byBaseline.set(y, []);
+        byBaseline.get(y).push({ x: item.transform[4], str: item.str });
+      }
+      const ordered = [...byBaseline.entries()]
+        .sort((a, b) => b[0] - a[0])
+        .map(([, items]) => items.sort((a, b) => a.x - b.x).map((item) => item.str).join(""));
+      parts.push(ordered.join("\n"));
+      parts.push("\n");
+    }
+  } finally {
+    await pdf.cleanup();
+  }
+  return parts.join("");
+}
+
+function findCommand(name) {
+  const finder = process.platform === "win32" ? "where" : "which";
+  try {
+    const lines = execSync(`${finder} ${name}`, {
+      encoding: "utf8", stdio: ["ignore", "pipe", "ignore"],
+    }).split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    return lines[0] || null;
+  } catch {
+    return null;
+  }
+}
+
+function findPythonWithPdfMiner() {
+  const probe = join(TD, "_pdfminer-probe.py");
+  writeFileSync(probe, "import pdfminer\n");
+  for (const cmd of ["python", "py -3", "python3"]) {
+    try { execSync(`${cmd} "${probe}"`, { stdio: "ignore" }); return cmd; } catch { /* try next */ }
+  }
+  return null;
+}
+
+const pythonCmd = findPythonWithPdfMiner();
+const mutoolCmd = findCommand("mutool");
+const pdfMinerScript = join(TD, "_extract-pdfminer.py");
+if (pythonCmd) {
+  writeFileSync(pdfMinerScript,
+    "import sys\nfrom pdfminer.high_level import extract_text\nsys.stdout.write(extract_text(sys.argv[1]))\n");
+}
+
+function extractPdfMiner(pdfPath) {
+  return execSync(`${pythonCmd} "${pdfMinerScript}" "${pdfPath}"`, {
+    encoding: "utf8", maxBuffer: 16 * 1024 * 1024,
+  });
+}
+
+function extractMutool(pdfPath) {
+  return execSync(`"${mutoolCmd}" draw -F txt -o - "${pdfPath}"`, {
+    encoding: "utf8", maxBuffer: 16 * 1024 * 1024,
+  });
+}
+
+console.log(`extractors: pdftotext, pdf.js, pdfminer.six ${pythonCmd ? "(available)" : "(unavailable)"}, mutool ${mutoolCmd ? "(available)" : "(unavailable)"}`);
 console.log("logical-order text extraction");
 for (const [label, isRtl, r] of [["ar", true, runs], ["en", false, enRuns]]) {
   const bytes = await buildCvPdf({ pages: [{ png, runs: r }], pageSizePt: [595.28, 841.89], isRtl, fontBytes });
@@ -68,6 +178,11 @@ for (const [label, isRtl, r] of [["ar", true, runs], ["en", false, enRuns]]) {
   const text = extract(pdfPath, join(TD, `cv-${label}.txt`));
   console.log(text.slice(0, 300));
 
+  const expectedName = label === "ar" ? AR_NAME : EN_NAME;
+  const lines = text.split(/\r?\n|\f/).map((line) => line.trim()).filter(Boolean);
+  check(lines[0] === expectedName, `${label}: pdftotext first line equals input name`,
+    JSON.stringify(lines[0]));
+
   for (const run of r) {
     check(text.includes(run.text), `${label}: extracted whole string "${run.text.slice(0, 32)}"`);
   }
@@ -76,12 +191,51 @@ for (const [label, isRtl, r] of [["ar", true, runs], ["en", false, enRuns]]) {
     `${label}: pdftotext order matches input order`, JSON.stringify(positions));
   check(!text.includes("?"), `${label}: no "?" substitution characters`);
 
-  // Visible text: the old raster implementation wrapped the text layer in
-  // `3 Tr` (invisible). The new export must NOT do that.
+  const extractors = [
+    ["pdftotext", () => extract(pdfPath, join(TD, `cv-${label}.txt`))],
+    ["pdf.js", () => extractPdfJs(pdfPath)],
+  ];
+  if (pythonCmd) extractors.push(["pdfminer.six", () => extractPdfMiner(pdfPath)]);
+  if (mutoolCmd) extractors.push(["mutool", () => extractMutool(pdfPath)]);
+
+  const reversedReports = [];
+  for (const [name, extractor] of extractors) {
+    const extracted = stripBidi(await extractor());
+    const extractedLines = extracted.split(/\r?\n|\f/).map((line) => line.trim()).filter(Boolean);
+    check(extractedLines[0] === expectedName,
+      `${label}: ${name} extracts name in logical order`, JSON.stringify(extractedLines[0]));
+    const occurrences = extracted.split(expectedName).length - 1;
+    check(occurrences === 1, `${label}: ${name} name appears exactly once`, String(occurrences));
+
+    if (label === "ar") {
+      const reversedCount = extracted.split(REVERSED_AR_NAME).length - 1;
+      if (reversedCount > 0) {
+        const message = `${name}: ${reversedCount}`;
+        reversedReports.push(message);
+        console.log(`  REPORT ${label}: reversed Arabic name appears in ${message} time(s)`);
+      } else {
+        console.log(`  ok   ${label}: ${name} reversed Arabic name absent`);
+      }
+    }
+  }
+  if (label === "ar") {
+    console.log(`  reversed-form report: ${reversedReports.length ? reversedReports.join(", ") : "none"}`);
+  }
+
+  // The invisible layer supplies extraction; the visible, shaped run must be
+  // restored to normal rendering and marked as an artifact.
   const qdfPath = join(TD, `cv-${label}.qdf`);
   execSync(`"${qpdf}" --qdf "${pdfPath}" "${qdfPath}"`);
   const qdf = readFileSync(qdfPath, "utf8");
-  check(!/3\s*Tr/.test(qdf), `${label}: text is visible (no 3 Tr invisible mode)`);
+  const hiddenLayers = (qdf.match(/3\s+Tr/g) || []).length;
+  const visibleModes = (qdf.match(/0\s+Tr/g) || []).length;
+  const artifactRuns = (qdf.match(/\/Artifact\s+BMC/g) || []).length;
+  check(hiddenLayers === r.length, `${label}: one invisible logical layer per run`,
+    `${hiddenLayers}/${r.length}`);
+  check(visibleModes === r.length, `${label}: visible text rendering mode restored`,
+    `${visibleModes}/${r.length}`);
+  check(artifactRuns === r.length, `${label}: visible runs marked as artifacts`,
+    `${artifactRuns}/${r.length}`);
 }
 
 console.log("\nmulti-page export");
