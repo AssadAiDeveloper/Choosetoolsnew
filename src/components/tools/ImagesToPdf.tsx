@@ -16,7 +16,7 @@ export default function ImagesToPdf() {
   const [stage, setStage] = useState<"pick" | "busy" | "done" | "error">("pick");
   const [out, setOut] = useState<Blob | null>(null);
   const [orientation, setOrientation] = useState<ImagePdfOrientation>("portrait");
-  const [pageSize, setPageSize] = useState<ImagePdfPageSize>("fit");
+  const [pageSize, setPageSize] = useState<ImagePdfPageSize>("a4");
   const [margin, setMargin] = useState(10);
 
   const move = (i: number, dir: -1 | 1) => {
