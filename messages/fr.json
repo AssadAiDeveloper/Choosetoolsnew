@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Accomplissez vos tâches en toute confidentialité.. et laissez une trace dans le monde.",
     "heroSub": [
-      "Une plateforme gratuite et entièrement sécurisée pour traiter vos fichiers directement dans le navigateur. Votre utilisation des outils contribue directement à planter des arbres, creuser des puits et soutenir des orphelins."
+      "Une plateforme sûre et gratuite pour traiter vos fichiers dans le navigateur. Les chiffres précis doivent encore être confirmés."
     ],
     "search": "Rechercher un outil… (ex. fusionner PDF)",
     "noResults": "Aucun outil ne correspond à votre recherche.",
@@ -172,7 +172,17 @@
     "result": "Résultat",
     "savings": "plus petit",
     "preview": "Aperçu",
-    "morePages": "pages supplémentaires"
+    "morePages": "pages supplémentaires",
+    "redactionSearchLabel": "Mots à masquer",
+    "redactionPlaceholder": "nom, numéro de carte, téléphone\nséparez-les par des virgules ou des retours à la ligne",
+    "redactionCount": "{count} termes masqués · {size}",
+    "redactionRasterNote": "Les pages masquées sont exportées sous forme d'images : le texte masqué est supprimé, mais le reste de la page n'est pas consultable ni sélectionnable.",
+    "howToTitle": "Comment l'utiliser",
+    "limitsLabel": "Limites",
+    "privacyLabel": "Confidentialité",
+    "loremModeLabel": "Type de texte",
+    "loremArabic": "Texte factice arabe",
+    "loremLatin": "Lorem ipsum latin"
   },
   "cv": {
     "personal": "Informations personnelles",
@@ -1072,13 +1082,13 @@
       "faq2a": "Les 14 polices intégrées au format PDF sont toujours disponibles, et vous pouvez téléverser votre propre fichier .ttf ou .otf. Une police téléversée est le seul moyen d'écrire de l'arabe, car les polices intégrées ne couvrent que les caractères latins."
     },
     "pdf-to-audio": {
-      "name": "PDF en audio",
-      "desc": "Écoutez votre PDF en audio parlé.",
-      "long": "Extrayez le texte de votre PDF et faites-le lire à voix haute par le moteur de synthèse vocale intégré de votre navigateur. Réglez la vitesse de lecture, puis conservez le texte extrait en fichier si vous le souhaitez.",
+      "name": "Lire un PDF à voix haute",
+      "desc": "Écoutez votre PDF avec la synthèse vocale du navigateur. Sans téléversement, sans filigrane, sans inscription.",
+      "long": "Extrayez le texte de votre PDF et laissez le navigateur le lire à voix haute. Ajustez la vitesse de lecture et conservez le texte extrait dans un fichier si vous le souhaitez. L'outil lit la parole en temps réel et ne crée pas de fichier audio.",
       "faq1q": "Fonctionne-t-il hors ligne ?",
-      "faq1a": "L'extraction de texte s'exécute localement. La lecture vocale utilise les voix de votre système, qui fonctionnent généralement hors ligne.",
-      "faq2q": "L'audio est-il téléchargé en fichier ?",
-      "faq2a": "La parole est lue en temps réel via votre navigateur. Vous pouvez aussi télécharger le fichier texte extrait pour d'autres usages."
+      "faq1a": "L'extraction du texte se fait localement. La lecture vocale utilise les voix du système, qui fonctionnent généralement hors ligne.",
+      "faq2q": "Puis-je télécharger un fichier audio ?",
+      "faq2a": "Non. La voix est lue en temps réel dans le navigateur. Vous pouvez télécharger le fichier de texte extrait à la place."
     },
     "document-scanner": {
       "name": "Scanner un document",

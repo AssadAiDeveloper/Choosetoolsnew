@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { InOut } from "./TextAreas";
 
 export default function BinaryText() {
+  const t = useTranslations("toolUi");
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
   const [error, setError] = useState(false);
@@ -32,9 +34,9 @@ export default function BinaryText() {
   return (
     <div className="space-y-4">
       <div className="flex gap-3">
-        <button className={btnClass} onClick={toBinary}>Text → 01</button>
-        <button className={btnClass} onClick={fromBinary}>01 → Text</button>
-        {error && <span className="self-center text-sm text-red-600">✕</span>}
+        <button className={btnClass} onClick={toBinary}>{t("binaryToText")}</button>
+        <button className={btnClass} onClick={fromBinary}>{t("textToBinary")}</button>
+        {error && <span className="self-center text-sm text-red-600" role="alert" title={t("parseError")}>✕</span>}
       </div>
       <InOut input={input} setInput={setInput} output={output} outputDir="ltr" />
     </div>

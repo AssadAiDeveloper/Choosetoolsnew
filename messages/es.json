@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Haz tus tareas con privacidad.. y deja huella en el mundo.",
     "heroSub": [
-      "Una plataforma gratuita y totalmente segura para procesar tus archivos directamente en el navegador. Tu uso de las herramientas contribuye directamente a plantar árboles, cavar pozos y apoyar a huérfanos."
+      "Una plataforma segura y gratuita para procesar tus archivos en el navegador. Las cifras concretas están pendientes de confirmación."
     ],
     "search": "Buscar herramientas… (ej. unir PDF)",
     "noResults": "Ninguna herramienta coincide con tu búsqueda.",
@@ -172,7 +172,17 @@
     "result": "Resultado",
     "savings": "más pequeño",
     "preview": "Vista previa",
-    "morePages": "páginas más"
+    "morePages": "páginas más",
+    "redactionSearchLabel": "Palabras que ocultar",
+    "redactionPlaceholder": "nombre, número de tarjeta, teléfono\nsepáralas con comas o líneas",
+    "redactionCount": "{count} términos ocultados · {size}",
+    "redactionRasterNote": "Las páginas redactadas se exportan como imágenes: el texto oculto se elimina, pero el resto de la página no se puede buscar ni seleccionar.",
+    "howToTitle": "Cómo usarlo",
+    "limitsLabel": "Límites",
+    "privacyLabel": "Privacidad",
+    "loremModeLabel": "Tipo de texto",
+    "loremArabic": "Texto de relleno árabe",
+    "loremLatin": "Lorem ipsum latino"
   },
   "cv": {
     "personal": "Datos personales",
@@ -1072,13 +1082,13 @@
       "faq2a": "Las 14 fuentes integradas en el formato PDF están siempre disponibles, y puedes subir tu propio archivo .ttf u .otf. Una fuente subida es la única forma de escribir árabe, porque las fuentes integradas solo cubren caracteres latinos."
     },
     "pdf-to-audio": {
-      "name": "PDF a audio",
-      "desc": "Escucha tu PDF como audio hablado.",
-      "long": "Extrae el texto de tu PDF y reprodúcelo en voz alta con el motor de voz integrado del navegador. Ajusta la velocidad de lectura y conserva el texto extraído como archivo si quieres.",
+      "name": "Leer PDF en voz alta",
+      "desc": "Escucha tu PDF con la voz del navegador. Sin subidas, sin marcas de agua, sin registro.",
+      "long": "Extrae el texto de tu PDF y deja que el navegador lo lea en voz alta. Ajusta la velocidad de lectura y guarda el texto extraído como archivo si quieres. La herramienta reproduce voz en tiempo real y no crea un archivo de audio.",
       "faq1q": "¿Funciona sin conexión?",
-      "faq1a": "La extracción de texto es local. La reproducción usa las voces de tu sistema y normalmente funciona sin conexión.",
-      "faq2q": "¿El audio se descarga como archivo?",
-      "faq2a": "El audio se reproduce en tiempo real en tu navegador. También puedes descargar el archivo de texto extraído."
+      "faq1a": "La extracción de texto se ejecuta en local. La voz utiliza las voces del sistema, que suelen funcionar sin conexión.",
+      "faq2q": "¿Puedo descargar un archivo de audio?",
+      "faq2a": "No. La voz se reproduce en tiempo real en el navegador. Puedes descargar el archivo de texto extraído en su lugar."
     },
     "document-scanner": {
       "name": "Escáner de documentos",

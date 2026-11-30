@@ -24,16 +24,10 @@ function highlight(code: string, theme: typeof THEMES[0]) {
 }
 
 export default function CodeSnippet() {
-  const locale = useLocale();
+  const tu = useTranslations("toolUi");
   const [code, setCode] = useState("function greet(name) {\n  return `Hello, ${name}!`;\n}");
   const [title, setTitle] = useState("snippet.js");
   const [theme, setTheme] = useState(THEMES[0]);
-
-  const L = locale === "ar"
-    ? { placeholder: "الصق الكود هنا", download: "تنزيل الصورة (PNG)" }
-    : locale === "es"
-    ? { placeholder: "Pega tu código aquí", download: "Descargar imagen (PNG)" }
-    : { placeholder: "Paste your code here", download: "Download image (PNG)" };
 
   const download = async () => {
     const lines = code.split("\n");
@@ -115,7 +109,7 @@ export default function CodeSnippet() {
         value={code}
         onChange={(e) => setCode(e.target.value)}
         rows={10}
-        placeholder={L.placeholder}
+        placeholder={tu("codePlaceholder")}
         className="w-full resize-y rounded-card border border-line bg-surface p-4 font-mono text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
       />
       <div
@@ -132,7 +126,7 @@ export default function CodeSnippet() {
           style={{ color: theme.text }}
           dangerouslySetInnerHTML={{ __html: highlight(code, theme) }} />
       </div>
-      <PrimaryButton onClick={download}>{L.download}</PrimaryButton>
+      <PrimaryButton onClick={download}>{tu("downloadImagePng")}</PrimaryButton>
     </div>
   );
 }

@@ -12,6 +12,7 @@ interface Thumb { index: number; url: string; rotate: number; selected: boolean 
 
 export default function OrganizePdf() {
   const t = useTranslations("tool");
+  const tu = useTranslations("toolUi");
   const [file, setFile] = useState<File | null>(null);
   const [thumbs, setThumbs] = useState<Thumb[]>([]);
   const [stage, setStage] = useState<"pick" | "loading" | "arrange" | "busy" | "done" | "error">("pick");
@@ -109,8 +110,8 @@ export default function OrganizePdf() {
     return (
       <div className="space-y-4">
         <div className="flex flex-wrap gap-2">
-          <button onClick={reverse} className="rounded-lg border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:border-brand-500">Reverse</button>
-          <button onClick={removeSelected} className="rounded-lg border border-red-200 bg-surface px-3 py-1.5 text-sm font-medium text-red-600 hover:bg-red-50">Delete selected</button>
+          <button onClick={reverse} className="rounded-lg border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:border-brand-500">{tu("reverse")}</button>
+          <button onClick={removeSelected} className="rounded-lg border border-red-200 bg-surface px-3 py-1.5 text-sm font-medium text-red-600 hover:bg-red-50">{tu("deleteSelected")}</button>
         </div>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-5">
           {thumbs.map((th, pos) => (

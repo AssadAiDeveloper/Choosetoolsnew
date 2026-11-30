@@ -1,14 +1,22 @@
 {
   "slug": "pdf-to-audio",
-  "title": "PDF'i Çevrimiçi Ücretsiz Sese Dönüştürme: Belgelerinizi Dinleyin",
-  "description": "ChooseTools'un ücretsiz çevrimiçi PDF'ten sese dönüştürücüsüyle PDF'lerinizi dinleyin. Metin belgelerini tarayıcınızda tam gizlilikle konuşmalı sese dönüştürün — yükleme yok.",
-  "keywords": ["pdf'ten sese", "pdf'ten konuşmaya", "pdf'i sese dönüştürme", "pdf dinleme", "pdf metin seslendirme", "çevrimiçi pdf sesli okuyucu", "ücretsiz pdf sese çevirme"],
+  "title": "PDF'i Ücretsiz Sesli Oku: Belgelerinizi Dinleyin",
+  "description": "PDF'inizi tarayıcıda sesli okutun. Yükleme, filigran veya kayıt yok. Ses dosyası oluşturulmaz.",
+  "keywords": [
+    "pdf sesli oku",
+    "pdf metinden konuşma",
+    "pdf dinle",
+    "pdf sesli okuyucu",
+    "pdf konuşma oynatma",
+    "pdf sesli oku ücretsiz"
+  ],
   "readingTime": 7,
   "sections": [
     {
       "heading": "Gözlerinize Mola Verin: PDF Dinlemek",
       "paragraphs": [
-        "Uzun belgeler gözleri yorar ve elleriniz meşgulken zihninizin serbest olduğu anlar vardır: işe gidip gelirken, yemek yaparken, spor yaparken. [pdf-to-audio:PDF'i sese dönüştürmek], raporları, araştırmaları ve makaleleri podcast dinler gibi içselleştirmenizi sağlar.",
+        "Not: Bu araç PDF'i tarayıcının ses motoruyla sesli okur. Ses dosyası oluşturmaz; çıkarılan metni .txt olarak indirebilirsiniz.",
+        "Uzun belgeler gözleri yorar ve elleriniz meşgulken zihninizin serbest olduğu anlar vardır: işe gidip gelirken, yemek yaparken, spor yaparken. [pdf-to-audio:PDF'i sesli oku], raporları, araştırmaları ve makaleleri podcast dinler gibi içselleştirmenizi sağlar.",
         "Öğrenciler, profesyoneller ile okuma yorgunluğu yaşayan veya görme engeli olan kişiler için güvenilir bir metinden sese hattı, statik belgeleri erişilebilir bir yoldaş hâline getirir.",
         "ChooseTools dönüştürmeyi tarayıcınızda yerel olarak gerçekleştirir. Çıkarılan metin, makinenizde bir ses dosyası olarak seslendirilir ve sentezlenir — belgenizi sizden başka kimse duymaz."
       ]
@@ -101,8 +109,8 @@
   ],
   "faqs": [
     {
-      "q": "PDF'i sese dönüştürme aracı her belge için çalışır mı?",
-      "a": "Çıkarıcının okuyabildiği bir metin katmanı içeren her PDF ile çalışır ve içeriği doğrudan tarayıcınızda konuşmalı bir ses dosyasına dönüştürür."
+      "q": "PDF sesli okuma her belge için çalışır mı?",
+      "a": "Okunabilir metin katmanı olan her PDF ile çalışır. Metin tarayıcıda sesli okunur; ses dosyası oluşturulmaz."
     },
     {
       "q": "Dönüştürme sırasında belgemin gizliliği korunur mu?",
@@ -117,8 +125,8 @@
       "a": "Araç, belgede metin katmanı olmadığını bildirir. Önce seçilebilir metni çıkarmak için OCR işlemi çalıştırabilir, ardından ortaya çıkan metin zengini PDF'i sese dönüştürebilirsiniz."
     },
     {
-      "q": "Üretilen ses dosyaları ne kadar büyük olur?",
-      "a": "Konuşma sesi nispeten düşük bit hızları gerektirir; bu nedenle çıktı dosyaları, zorluk yaşamadan e-posta ile gönderilebilecek, mobil cihazlarda saklanabilecek veya standart bağlantılar üzerinden aktarılabilecek kadar küçüktür."
+      "q": "Bu araçtan ne indirebilirim?",
+      "a": "Yalnızca çıkarılan metnin .txt dosyasını. Ses tarayıcıda gerçek zamanlı oynatılır; ses dosyası için ayrı bir kayıt adımı gerekir."
     }
   ]
 }

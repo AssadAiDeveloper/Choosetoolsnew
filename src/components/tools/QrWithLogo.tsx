@@ -8,6 +8,7 @@ const ACCENT_COLORS = ["#0e8a6c", "#1a1a2e", "#e05555", "#2a6fdb", "#16a34a", "#
 
 export default function QrWithLogo() {
   const t = useTranslations("tool");
+  const tu = useTranslations("toolUi");
   const [text, setText] = useState("https://");
   const [fg, setFg] = useState("#0e8a6c");
   const [logoData, setLogoData] = useState<string>("");
@@ -76,14 +77,14 @@ export default function QrWithLogo() {
           </div>
         </div>
         <div>
-          <span className="mb-1 block text-xs font-medium text-ink-soft">Logo (optional, center)</span>
+          <span className="mb-1 block text-xs font-medium text-ink-soft">{tu("logoOptionalCenter")}</span>
           <div className="flex items-center gap-3">
             <button onClick={() => document.getElementById("qr-logo-input")?.click()}
               className="rounded-lg border border-line bg-surface px-4 py-2 text-sm font-medium hover:border-brand-500">
-              {logoData ? "Change logo" : "Upload logo"}
+              {logoData ? tu("changeLogo") : tu("uploadLogo")}
             </button>
             {logoData && (
-              <button onClick={() => setLogoData("")} className="text-xs text-red-500 hover:underline">Remove</button>
+              <button onClick={() => setLogoData("")} className="text-xs text-red-500 hover:underline">{tu("removeLogo")}</button>
             )}
             <input id="qr-logo-input" type="file" accept="image/png,image/jpeg"
               className="hidden" onChange={(e) => e.target.files?.[0] && onLogo(e.target.files[0])} />

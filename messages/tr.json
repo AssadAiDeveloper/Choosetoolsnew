@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "İşlerinizi gizlilikle halledin.. ve dünyada iz bırakın.",
     "heroSub": [
-      "Dosyalarınızı doğrudan tarayıcınızda işlemek için tamamen güvenli, ücretsiz bir platform. Araçları kullanmanız, ağaç dikmeye, kuyu açmaya ve yetimlere bakmaya doğrudan katkı sağlar."
+      "Dosyalarınızı tarayıcıda işlemek için güvenli ve ücretsiz bir platform. Davalarla ilgili belirli rakamlar henüz doğrulanmadı."
     ],
     "search": "Araç arayın… (ör. PDF birleştir)",
     "noResults": "Aramanızla eşleşen bir araç bulunamadı.",
@@ -172,7 +172,17 @@
     "result": "Sonuç",
     "savings": "daha küçük",
     "preview": "Önizleme",
-    "morePages": "daha fazla sayfa"
+    "morePages": "daha fazla sayfa",
+    "redactionSearchLabel": "Gizlenecek kelimeler",
+    "redactionPlaceholder": "isim, kart numarası, telefon\nvirgül veya satır ile ayırın",
+    "redactionCount": "{count} terim gizlendi · {size}",
+    "redactionRasterNote": "Gizlenen sayfalar görüntü olarak dışa aktarılır: gizli metin kaldırılır, ancak sayfanın geri kalanı aranabilir veya seçilebilir değildir.",
+    "howToTitle": "Nasıl kullanılır",
+    "limitsLabel": "Sınırlar",
+    "privacyLabel": "Gizlilik",
+    "loremModeLabel": "Metin türü",
+    "loremArabic": "Arapça yer tutucu metin",
+    "loremLatin": "Latince lorem ipsum"
   },
   "cv": {
     "personal": "Kişisel bilgiler",
@@ -1072,13 +1082,13 @@
       "faq2a": "PDF biçimine gömülü 14 yazı tipi her zaman kullanılabilir; ayrıca kendi .ttf veya .otf dosyanızı yükleyebilirsiniz. Gömülü yazı tipleri yalnızca Latin karakterlerini kapsadığı için Arapça yazmanın tek yolu yüklenen bir yazı tipidir."
     },
     "pdf-to-audio": {
-      "name": "PDF’ten Sese Çevir",
-      "desc": "PDF'inizi sesli olarak dinleyin.",
-      "long": "PDF'inizden metni çıkarın ve tarayıcınızın yerleşik ses motoruyla sesli olarak çalın. Okuma hızını ayarlayın, sonra isterseniz çıkarılmış metni dosya olarak saklayın.",
-      "faq1q": "Çevrimdışı çalışıyor mu?",
-      "faq1a": "Metin çıkarma yerel olarak çalışır. Sesli çalma sistem seslerinizi kullanır; bunlar genellikle çevrimdışı çalışır.",
-      "faq2q": "Ses dosya olarak indiriliyor mu?",
-      "faq2a": "Ses tarayıcınız üzerinden gerçek zamanlı olarak çalınır. Çıkarılmış metin dosyasını da diğer kullanımlar için indirebilirsiniz."
+      "name": "PDF'i sesli oku",
+      "desc": "PDF'inizi tarayıcının sesiyle dinleyin. Yükleme yok, filigran yok, kayıt yok.",
+      "long": "PDF'inizden metni çıkarın ve tarayıcının sesli okumasını sağlayın. Okuma hızını ayarlayın ve isterseniz çıkarılan metni dosya olarak saklayın. Bu araç sesi gerçek zamanlı oynatır; ses dosyası oluşturmaz.",
+      "faq1q": "Çevrimdışı çalışır mı?",
+      "faq1a": "Metin çıkarma yerel olarak çalışır. Ses oynatma sistem seslerini kullanır ve genellikle çevrimdışı çalışır.",
+      "faq2q": "Ses dosyası indirebilir miyim?",
+      "faq2a": "Hayır. Ses tarayıcıda gerçek zamanlı olarak oynatılır. Bunun yerine çıkarılan metin dosyasını indirebilirsiniz."
     },
     "document-scanner": {
       "name": "Belge Tarayıcı",

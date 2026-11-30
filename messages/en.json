@@ -1082,13 +1082,13 @@
       "faq2a": "The 14 fonts built into the PDF format are always available, and you can upload your own .ttf or .otf file. An uploaded font is the only way to write Arabic, because the built-in fonts cover Latin characters only."
     },
     "pdf-to-audio": {
-      "name": "PDF to Audio",
-      "desc": "Listen to your PDF as spoken audio. Free, private, runs in your browser — no uploads, no watermarks. Try it free — no sign-up required.",
-      "long": "Extract the text from your PDF and play it back aloud using your browser built-in speech engine. Adjust the reading speed, then keep the extracted text as a file if you like.",
+      "name": "Read PDF aloud",
+      "desc": "Read your PDF aloud in your browser with speech playback. No uploads, no watermarks, no sign-up.",
+      "long": "Extract the text from your PDF and have your browser read it aloud. Adjust the reading speed and keep the extracted text as a file if you like. This tool plays speech in real time; it does not create an audio download.",
       "faq1q": "Does it work offline?",
-      "faq1a": "The text extraction runs locally. Speech playback uses your system voices, which usually work offline.",
-      "faq2q": "Is the audio downloaded as a file?",
-      "faq2a": "Speech plays in real time through your browser. You can also download the extracted text file for other uses."
+      "faq1a": "Text extraction runs locally. Speech playback uses your system voices, which usually work offline.",
+      "faq2q": "Can I download an audio file?",
+      "faq2a": "No. Speech plays in real time through your browser. You can download the extracted text file instead."
     },
     "document-scanner": {
       "name": "Document Scanner",

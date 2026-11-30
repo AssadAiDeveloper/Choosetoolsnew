@@ -1,22 +1,24 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { InOut } from "./TextAreas";
 
 const OPS = [
-  { id: "upper", label: "UPPERCASE", fn: (s: string) => s.toUpperCase() },
-  { id: "lower", label: "lowercase", fn: (s: string) => s.toLowerCase() },
+  { id: "upper", key: "caseUpper", fn: (s: string) => s.toUpperCase() },
+  { id: "lower", key: "caseLower", fn: (s: string) => s.toLowerCase() },
   {
-    id: "title", label: "Title Case",
+    id: "title", key: "caseTitle",
     fn: (s: string) => s.replace(/\p{L}[\p{L}\p{M}']*/gu, (w) => w[0].toUpperCase() + w.slice(1).toLowerCase()),
   },
   {
-    id: "sentence", label: "Sentence case",
+    id: "sentence", key: "caseSentence",
     fn: (s: string) => s.toLowerCase().replace(/(^\s*\p{L}|[.!?]\s+\p{L})/gu, (m) => m.toUpperCase()),
   },
-];
+] as const;
 
 export default function CaseConverter() {
+  const t = useTranslations("toolUi");
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
 
@@ -26,7 +28,7 @@ export default function CaseConverter() {
         {OPS.map((op) => (
           <button key={op.id} onClick={() => setOutput(op.fn(input))}
             className="rounded-lg border border-line bg-surface px-4 py-2 font-mono text-sm transition hover:border-brand-500 hover:text-brand-700">
-            {op.label}
+            {t(op.key)}
           </button>
         ))}
       </div>

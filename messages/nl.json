@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Doe je taken met privacy.. en laat een indruk in de wereld achter.",
     "heroSub": [
-      "Een volledig veilig, gratis platform om je bestanden in je browser te verwerken. Jouw gebruik van de tools draagt direct bij aan het planten van bomen, het graven van putten en de zorg voor wezen."
+      "Een veilig, gratis platform om je bestanden in de browser te verwerken. Specifieke cijfers voor de doelen moeten nog worden bevestigd."
     ],
     "search": "Zoek tools… (bijv. PDF samenvoegen)",
     "noResults": "Geen tool komt overeen met je zoekopdracht.",
@@ -172,7 +172,17 @@
     "result": "Resultaat",
     "savings": "kleiner",
     "preview": "Voorbeeld",
-    "morePages": "meer pagina's"
+    "morePages": "meer pagina's",
+    "redactionSearchLabel": "Woorden die je wilt verbergen",
+    "redactionPlaceholder": "naam, kaartnummer, telefoon\nscheid met komma's of nieuwe regels",
+    "redactionCount": "{count} termen zwart gemaakt · {size}",
+    "redactionRasterNote": "Zwart gemaakte pagina's worden als afbeeldingen geëxporteerd: de verborgen tekst is verwijderd, maar de rest van de pagina is niet doorzoekbaar of selecteerbaar.",
+    "howToTitle": "Zo gebruik je het",
+    "limitsLabel": "Beperkingen",
+    "privacyLabel": "Privacy",
+    "loremModeLabel": "Teksttype",
+    "loremArabic": "Arabische vultekst",
+    "loremLatin": "Latijns lorem ipsum"
   },
   "cv": {
     "personal": "Persoonsgegevens",
@@ -289,7 +299,7 @@
       "faq2a": "Nee. Deze optimalisatie is volledig verliesvrij — elke pagina ziet er exact hetzelfde uit."
     },
     "compress-image": {
-      "name": "Afbeelding verkleinen",
+      "name": "Afbeelding comprimeren",
       "desc": "Verklein afbeeldingen zoals JPG en PNG voor een kleiner bestandsformaat.",
       "long": "Slimme compressie verkleint de bestandsgrootte drastisch terwijl afbeeldingen scherp blijven. Perfect voor websites, e-mailbijlagen en formulieren met uploadlimieten.",
       "faq1q": "Hoeveel kan ik naar verwachting besparen?",

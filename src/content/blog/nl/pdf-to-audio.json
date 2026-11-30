@@ -1,14 +1,22 @@
 {
   "slug": "pdf-to-audio",
-  "title": "Hoe PDF Gratis Online naar Audio Converteren: Luister naar Je Documenten",
-  "description": "Luister naar je PDF's met de gratis online PDF-naar-audioconverter van ChooseTools. Zet tekstdocumenten om in gesproken audio in je browser met volledige privacy — geen uploads.",
-  "keywords": ["pdf naar audio", "pdf naar spraak", "pdf omzetten naar audio", "luister naar pdf", "tekst naar spraak pdf", "pdf reader audio online", "pdf naar audio gratis"],
+  "title": "PDF voorlezen online gratis: luister naar je documenten",
+  "description": "Laat je PDF voorlezen in de browser met spraakafspeel. Geen uploads, watermerken of registratie. Er wordt geen audiobestand gemaakt.",
+  "keywords": [
+    "pdf voorlezen",
+    "pdf text-to-speech",
+    "pdf luisteren",
+    "pdf voorlezer",
+    "pdf spraakafspeel",
+    "pdf voorlezen gratis"
+  ],
   "readingTime": 7,
   "sections": [
     {
       "heading": "Geef Je Ogen een Pauze: Luister naar PDF's",
       "paragraphs": [
-        "Lange documenten vermoeien de ogen, en er zijn momenten dat je handen bezig zijn maar je geest vrij: woon-werkverkeer, koken, sporten. [pdf-to-audio:PDF naar audio converteren] laat je rapporten, studies en artikelen opnemen zoals je podcasts opneemt.",
+        "Let op: deze tool leest de PDF voor met de spraakengine van je browser. Er wordt geen audiobestand gemaakt; je kunt de geëxtraheerde tekst als .txt downloaden.",
+        "Lange documenten vermoeien de ogen, en er zijn momenten dat je handen bezig zijn maar je geest vrij: woon-werkverkeer, koken, sporten. [pdf-to-audio:PDF voorlezen] laat je rapporten, studies en artikelen opnemen zoals je podcasts opneemt.",
         "Voor studenten, professionals en mensen met leesvermoeidheid of visuele beperkingen verandert een betrouwbare tekst-naar-spraakpijplijn statische documenten in een toegankelijke metgezel.",
         "ChooseTools voert de conversie lokaal uit in je browser. De geëxtraheerde tekst wordt uitgesproken en gesynthetiseerd tot een audiobestand op je apparaat — niemand anders hoort ooit je document."
       ]
@@ -101,8 +109,8 @@
   ],
   "faqs": [
     {
-      "q": "Werkt de PDF-naar-audiotool voor elk document?",
-      "a": "Het werkt met elke PDF die een tekstlaag bevat die door de extractor leesbaar is, en convergeert de inhoud direct in je browser naar een gesproken audiobestand."
+      "q": "Werkt PDF voorlezen voor elk document?",
+      "a": "Het werkt met elke PDF met een leesbare tekstlaag. De tekst wordt in de browser voorgelezen; er wordt geen audiobestand gemaakt."
     },
     {
       "q": "Wordt de privacy van mijn document beschermd tijdens conversie?",
@@ -117,8 +125,8 @@
       "a": "Het tool meldt dat het document een tekstlaag mist. Je kunt eerst OCR-verwerking uitvoeren om selecteerbare tekst te extraheren, en dan de resulterende tekstrijke PDF naar audio converteren."
     },
     {
-      "q": "Hoe groot zijn de gegenereerde audiobestanden?",
-      "a": "Gesproken woordaudio vereist relatief lage bitsnelheden, dus de uitvoerbestanden zijn klein genoeg om te e-mailen, op mobiele apparaten op te slaan of via standaard verbindingen over te dragen zonder problemen."
+      "q": "Wat kan ik uit deze tool downloaden?",
+      "a": "Alleen het geëxtraheerde .txt-bestand. Spraak wordt in realtime in de browser afgespeeld; voor een audiobestand is een aparte opnamestap nodig."
     }
   ]
 }

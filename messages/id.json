@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Selesaikan tugas Anda dengan privasi.. dan buat jejak di dunia.",
     "heroSub": [
-      "Platform gratis yang sepenuhnya aman untuk memproses file Anda langsung di peramban. Penggunaan alat Anda berkontribusi langsung untuk menanam pohon, menggali sumur, dan merawat anak yatim."
+      "Platform aman dan gratis untuk memproses berkas di browser. Angka spesifik untuk penyebab ini masih perlu dikonfirmasi."
     ],
     "search": "Cari alat… (mis. gabungkan PDF)",
     "noResults": "Tidak ada alat yang cocok dengan pencarian Anda.",
@@ -172,7 +172,17 @@
     "result": "Hasil",
     "savings": "lebih kecil",
     "preview": "Pratinjau",
-    "morePages": "halaman lainnya"
+    "morePages": "halaman lainnya",
+    "redactionSearchLabel": "Kata yang disembunyikan",
+    "redactionPlaceholder": "nama, nomor kartu, telepon\npisahkan dengan koma atau baris baru",
+    "redactionCount": "{count} kata disembunyikan · {size}",
+    "redactionRasterNote": "Halaman yang disunting diekspor sebagai gambar: teks yang disembunyikan dihapus, tetapi bagian lain halaman tidak dapat dicari atau dipilih.",
+    "howToTitle": "Cara menggunakan",
+    "limitsLabel": "Batasan",
+    "privacyLabel": "Privasi",
+    "loremModeLabel": "Jenis teks",
+    "loremArabic": "Teks placeholder Arab",
+    "loremLatin": "Lorem ipsum Latin"
   },
   "cv": {
     "personal": "Data pribadi",
@@ -1072,13 +1082,13 @@
       "faq2a": "Keempat belas font yang tertanam dalam format PDF selalu tersedia, dan Anda dapat mengunggah berkas .ttf atau .otf sendiri. Font yang diunggah adalah satu-satunya cara menulis Arab karena font bawaan hanya mencakup karakter Latin."
     },
     "pdf-to-audio": {
-      "name": "PDF ke Audio",
-      "desc": "Dengarkan PDF Anda sebagai audio yang diucapkan.",
-      "long": "Ekstrak teks dari PDF Anda dan putar kembali dengan lantang menggunakan mesin ucapan bawaan peramban Anda. Sesuaikan kecepatan baca, lalu simpan teks yang diekstrak sebagai berkas jika Anda suka.",
-      "faq1q": "Apakah ini berfungsi secara offline?",
-      "faq1a": "Ekstraksi teks berjalan secara lokal. Pemutaran ucapan menggunakan suara sistem Anda, yang biasanya berfungsi secara offline.",
-      "faq2q": "Apakah audionya diunduh sebagai berkas?",
-      "faq2a": "Ucapan diputar secara real-time melalui peramban Anda. Anda juga dapat mengunduh berkas teks yang diekstrak untuk keperluan lain."
+      "name": "Bacakan PDF dengan suara",
+      "desc": "Dengarkan PDF Anda dengan suara browser. Tanpa unggahan, tanpa watermark, tanpa pendaftaran.",
+      "long": "Ekstrak teks dari PDF Anda dan biarkan browser membacakannya dengan suara. Atur kecepatan membaca dan simpan teks yang diekstrak sebagai berkas jika mau. Alat ini memutar suara secara langsung dan tidak membuat berkas audio.",
+      "faq1q": "Apakah bekerja offline?",
+      "faq1a": "Ekstraksi teks berjalan secara lokal. Pemutaran suara menggunakan suara sistem, yang biasanya bekerja offline.",
+      "faq2q": "Bisakah saya mengunduh berkas audio?",
+      "faq2a": "Tidak. Suara diputar langsung di browser. Anda dapat mengunduh berkas teks yang diekstrak sebagai gantinya."
     },
     "document-scanner": {
       "name": "Pindai Dokumen",

@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Erledigen Sie Ihre Aufgaben privat.. und hinterlassen Sie Spuren in der Welt.",
     "heroSub": [
-      "Eine völlig sichere, kostenlose Plattform zur Verarbeitung Ihrer Dateien direkt im Browser. Ihre Nutzung der Tools trägt direkt dazu bei, Bäume zu pflanzen, Brunnen zu graben und Waisen zu unterstützen."
+      "Eine sichere, kostenlose Plattform zur Verarbeitung Ihrer Dateien im Browser. Konkrete Zahlen zu den Anliegen müssen noch bestätigt werden."
     ],
     "search": "Tools suchen… (z. B. PDF zusammenführen)",
     "noResults": "Kein Tool passt zu Ihrer Suche.",
@@ -172,7 +172,17 @@
     "result": "Ergebnis",
     "savings": "kleiner",
     "preview": "Vorschau",
-    "morePages": "weitere Seiten"
+    "morePages": "weitere Seiten",
+    "redactionSearchLabel": "Zu verbergende Wörter",
+    "redactionPlaceholder": "Name, Kartennummer, Telefon\ndurch Kommas oder Zeilen trennen",
+    "redactionCount": "{count} Begriffe geschwärzt · {size}",
+    "redactionRasterNote": "Geschwärzte Seiten werden als Bilder exportiert: Die verborgenen Wörter sind entfernt, der übrige Text ist jedoch nicht durchsuchbar oder auswählbar.",
+    "howToTitle": "So geht es",
+    "limitsLabel": "Grenzen",
+    "privacyLabel": "Datenschutz",
+    "loremModeLabel": "Textart",
+    "loremArabic": "Arabischer Platzhaltertext",
+    "loremLatin": "Lateinisches Lorem Ipsum"
   },
   "cv": {
     "personal": "Persönliche Daten",
@@ -1072,13 +1082,13 @@
       "faq2a": "Die 14 in PDF eingebauten Schriften sind immer verfügbar, und du kannst eine eigene .ttf- oder .otf-Datei hochladen. Eine hochgeladene Schrift ist der einzige Weg, Arabisch zu schreiben, da die eingebauten Schriften nur lateinische Zeichen abdecken."
     },
     "pdf-to-audio": {
-      "name": "PDF in Audio",
-      "desc": "Ihre PDF als gesprochenes Audio anhören.",
-      "long": "Extrahieren Sie den Text aus Ihrer PDF und spielen Sie ihn mit der eingebauten Sprachausgabe Ihres Browsers laut ab. Passen Sie die Lesegeschwindigkeit an und behalten Sie den extrahierten Text bei Bedarf als Datei.",
+      "name": "PDF vorlesen",
+      "desc": "Lassen Sie sich Ihr PDF im Browser vorlesen. Keine Uploads, keine Wasserzeichen, keine Anmeldung.",
+      "long": "Extrahieren Sie den Text aus Ihrem PDF und lassen Sie ihn vom Browser vorlesen. Passen Sie die Lesegeschwindigkeit an und speichern Sie den extrahierten Text bei Bedarf als Datei. Das Tool gibt Sprache in Echtzeit wieder und erstellt keine Audiodatei.",
       "faq1q": "Funktioniert es offline?",
-      "faq1a": "Die Textextraktion läuft lokal. Die Sprachwiedergabe verwendet Ihre Systemstimmen, die normalerweise offline funktionieren.",
-      "faq2q": "Wird das Audio als Datei heruntergeladen?",
-      "faq2a": "Sprache wird in Echtzeit über Ihren Browser abgespielt. Sie können die extrahierte Textdatei auch für andere Zwecke herunterladen."
+      "faq1a": "Die Textextraktion läuft lokal. Die Sprachwiedergabe nutzt die Systemstimmen, die meist offline funktionieren.",
+      "faq2q": "Kann ich eine Audiodatei herunterladen?",
+      "faq2a": "Nein. Die Sprache wird in Echtzeit im Browser wiedergegeben. Sie können stattdessen den extrahierten Text herunterladen."
     },
     "document-scanner": {
       "name": "Dokumente scannen",

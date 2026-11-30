@@ -5,9 +5,11 @@ import { useTranslations } from "next-intl";
 import { FileDropzone } from "../FileDropzone";
 import { Processing, ErrorBox, PrimaryButton, ResultCard } from "../ToolShell";
 import { downloadBlob, formatBytes } from "@/lib/download";
+import { canvasToBlob } from "@/lib/canvas";
+import { findRedactionRects, buildRedactedPdf } from "@/lib/redaction.mjs";
 import { PdfPreview } from "./PdfPreview";
 
-interface Rect { x: number; y: number; w: number; h: number }
+const SCALE = 2;
 
 export default function PdfRedaction() {
   const t = useTranslations("tool");
@@ -20,53 +22,42 @@ export default function PdfRedaction() {
     setStage("busy");
     try {
       const terms = keywords.split(/[,\n]/).map((s) => s.trim().toLowerCase()).filter(Boolean);
+      if (!terms.length) {
+        setStage("pick");
+        return;
+      }
       const pdfjs = await import("pdfjs-dist");
       pdfjs.GlobalWorkerOptions.workerSrc = new URL(
         "pdfjs-dist/build/pdf.worker.min.mjs", import.meta.url
       ).toString();
       const doc = await pdfjs.getDocument({ data: await file.arrayBuffer() }).promise;
-
-      const { PDFDocument, rgb } = await import("pdf-lib");
-      const pdf = await PDFDocument.load(await file.arrayBuffer());
+      const pages: { jpegBytes: ArrayBuffer; widthPt: number; heightPt: number }[] = [];
       let total = 0;
 
       for (let p = 1; p <= doc.numPages; p++) {
         const page = await doc.getPage(p);
-        const viewport = page.getViewport({ scale: 1 });
+        const viewport = page.getViewport({ scale: SCALE });
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.round(viewport.width);
+        canvas.height = Math.round(viewport.height);
+        const ctx = canvas.getContext("2d")!;
+        await page.render({ canvasContext: ctx, viewport, canvas } as Parameters<typeof page.render>[0]).promise;
         const content = await page.getTextContent();
-        const pdfPage = pdf.getPage(p - 1);
-        const rects: Rect[] = [];
-
-        for (const item of content.items) {
-          const str = "str" in item ? item.str : "";
-          if (!str) continue;
-          const low = str.toLowerCase();
-          const found = terms.find((term) => low.includes(term));
-          if (!found) continue;
-          const tr = (item as unknown as { transform: number[] }).transform;
-          // pdfjs coords: x = tr[4], y from top = tr[5]; height = item.height
-          const w = (item as unknown as { width: number }).width;
-          const h = (item as unknown as { height: number }).height || 10;
-          const x = tr[4];
-          const yTop = tr[5];
-          // convert to pdf-lib (origin bottom-left, y up), scale 1 = same units
-          const pageHeight = viewport.height;
-          rects.push({ x, y: pageHeight - yTop - h, w, h: h + 2 });
-        }
-
+        const rects = findRedactionRects(content.items, viewport, SCALE, terms);
+        ctx.fillStyle = "#000";
         for (const r of rects) {
-          pdfPage.drawRectangle({
-            x: r.x,
-            y: r.y,
-            width: r.w,
-            height: r.h,
-            color: rgb(0, 0, 0),
-          });
+          ctx.fillRect(r.x, r.y, r.w, r.h);
           total++;
         }
+        const jpeg = await canvasToBlob(canvas, "image/jpeg", 0.9);
+        pages.push({
+          jpegBytes: await jpeg.arrayBuffer(),
+          widthPt: viewport.width / SCALE,
+          heightPt: viewport.height / SCALE,
+        });
       }
 
-      const bytes = await pdf.save();
+      const bytes = await buildRedactedPdf(pages);
       setCount(total);
       setOut(new Blob([bytes as unknown as ArrayBuffer], { type: "application/pdf" }));
       setStage("done");
@@ -83,7 +74,10 @@ export default function PdfRedaction() {
     return (
       <ResultCard onReset={reset}>
         <PdfPreview blob={out} />
-        <p className="font-mono text-sm text-ink-soft">{count} term(s) redacted · {formatBytes(out.size)}</p>
+        <p className="font-mono text-sm text-ink-soft">
+          {t("redactionCount", { count, size: formatBytes(out.size) })}
+        </p>
+        <p className="mt-1 text-xs text-ink-soft">{t("redactionRasterNote")}</p>
         <PrimaryButton className="mt-3" onClick={() => downloadBlob(out, "redacted.pdf")}>{t("download")}</PrimaryButton>
       </ResultCard>
     );
@@ -91,13 +85,13 @@ export default function PdfRedaction() {
   return (
     <div className="space-y-4">
       <div className="rounded-card border border-line bg-surface p-4">
-        <span className="mb-1 block text-xs font-medium text-ink-soft">Search for these words</span>
+        <span className="mb-1 block text-xs font-medium text-ink-soft">{t("redactionSearchLabel")}</span>
         <textarea dir="auto" value={keywords} onChange={(e) => setKeywords(e.target.value)} rows={3}
-          placeholder="name, card number, phone&#10;separate with commas or lines"
+          placeholder={t("redactionPlaceholder")}
           className="w-full rounded-lg border border-line px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100" />
       </div>
       <FileDropzone accept="application/pdf" onFiles={(f) => run(f[0])} />
-      <p className="font-mono text-[11px] text-red-600">Only matching text is blacked out; underlying text is removed on export.</p>
+      <p className="font-mono text-[11px] text-red-600">{t("redactionRasterNote")}</p>
     </div>
   );
 }

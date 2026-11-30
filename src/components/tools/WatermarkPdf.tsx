@@ -1,8 +1,9 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { SinglePdfShell } from "./SinglePdfShell";
+import { drawPdfText } from "@/lib/pdfText.mjs";
 
 type Mode = "text" | "image";
 // 0..8 = top-left, top-center, top-right, mid-left, center, mid-right, bottom-left, bottom-center, bottom-right
@@ -10,9 +11,10 @@ const POSITIONS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 
 export default function WatermarkPdf() {
   const locale = useLocale();
+  const t = useTranslations("toolUi");
   const L = useMemo(() => (locale === "ar" ? {
     text: "علامة مائية نصية", image: "علامة مائية صورة / شعار",
-    textLabel: "النص", textPlaceholder: "مثال: CONFIDENTIAL أو سرّي",
+    textLabel: "النص", textPlaceholder: t("watermarkPlaceholder"),
     imageLabel: "صورة الشعار", imagePlaceholder: "اختر صورة PNG أو JPG",
     changeImage: "تغيير الصورة", removeImage: "إزالة الصورة",
     position: "المكان", size: "الحجم", rotation: "الزاوية", opacity: "الشفافية", color: "اللون",
@@ -22,7 +24,7 @@ export default function WatermarkPdf() {
     sizeHint: "نسبة من عرض الصفحة", preview: "معاينة حية",
   } : {
     text: "Text watermark", image: "Image / logo watermark",
-    textLabel: "Text", textPlaceholder: "e.g. CONFIDENTIAL",
+    textLabel: "Text", textPlaceholder: t("watermarkPlaceholder"),
     imageLabel: "Logo image", imagePlaceholder: "Choose a PNG or JPG image",
     changeImage: "Change image", removeImage: "Remove image",
     position: "Position", size: "Size", rotation: "Rotation", opacity: "Opacity", color: "Color",
@@ -30,7 +32,7 @@ export default function WatermarkPdf() {
     pos3: "Middle left", pos4: "Center", pos5: "Middle right",
     pos6: "Bottom left", pos7: "Bottom center", pos8: "Bottom right",
     sizeHint: "% of page width", preview: "Live preview",
-  }), [locale]);
+  }), [locale, t]);
 
   const [mode, setMode] = useState<Mode>("text");
   const [text, setText] = useState("CONFIDENTIAL");

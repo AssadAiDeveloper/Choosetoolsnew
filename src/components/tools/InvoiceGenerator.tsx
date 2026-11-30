@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Cormorant_Garamond, Amiri } from "next/font/google";
 import { PrimaryButton, GhostButton } from "../ToolShell";
 import { downloadBlob } from "@/lib/download";
@@ -67,6 +67,7 @@ const defaultDate = (offsetDays = 0) => {
 
 export default function InvoiceGenerator() {
   const locale = useLocale();
+  const tu = useTranslations("toolUi");
   const isRtlLocale = locale === "ar";
 
   const L =
@@ -1173,7 +1174,11 @@ return (
                     </select></label>
                   <label><span className={labelClass}>{L.taxSystem}</span>
                     <select value={s.taxLabel} onChange={(e) => set({ taxLabel: e.target.value })} className={inputClassDark}>
-                      {TAX_LABELS.map((c) => <option key={c} value={c}>{c}</option>)}
+                      {TAX_LABELS.map((c) => (
+                        <option key={c} value={c}>
+                          {c === "Sales Tax" ? tu("salesTax") : c === "None" ? tu("taxNone") : c}
+                        </option>
+                      ))}
                     </select></label>
                   <label><span className={labelClass}>{L.invoiceLang}</span>
                     <select value={s.lang} onChange={(e) => set({ lang: e.target.value })} className={inputClassDark}>

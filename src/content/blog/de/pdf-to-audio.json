@@ -1,14 +1,22 @@
 {
   "slug": "pdf-to-audio",
-  "title": "So konvertieren Sie PDF online kostenlos in Audio: Hören Sie Ihre Dokumente",
-  "description": "Hören Sie Ihre PDFs mit dem kostenlosen Online-PDF-zu-Audio-Konverter von ChooseTools. Verwandeln Sie Textdokumente in Ihrem Browser in gesprochenes Audio – vollständig privat, ohne Uploads.",
-  "keywords": ["PDF zu Audio", "PDF zu Sprache", "PDF in Audio umwandeln", "PDF anhören", "Text zu Sprache PDF", "PDF Reader Audio online", "PDF zu Audio kostenlos"],
+  "title": "PDF vorlesen online kostenlos: Dokumente anhören",
+  "description": "Lassen Sie Ihr PDF im Browser vorlesen. Keine Uploads, keine Wasserzeichen, keine Anmeldung. Es wird keine Audiodatei erstellt.",
+  "keywords": [
+    "PDF vorlesen",
+    "PDF Text-to-Speech",
+    "PDF anhören",
+    "PDF Sprachausgabe",
+    "PDF Vorleser",
+    "PDF vorlesen kostenlos"
+  ],
   "readingTime": 7,
   "sections": [
     {
       "heading": "Gönnen Sie Ihren Augen eine Pause: PDFs anhören",
       "paragraphs": [
-        "Lange Dokumente ermüden die Augen, und es gibt Momente, in denen Ihre Hände beschäftigt, aber Ihr Geist frei ist: beim Pendeln, Kochen, Sporttreiben. [pdf-to-audio:Das Umwandeln von PDF in Audio] lässt Sie Berichte, Studien und Artikel so aufnehmen, wie Sie Podcasts aufnehmen.",
+        "Hinweis: Dieses Tool liest das PDF mit der Sprachausgabe Ihres Browsers vor. Es wird keine Audiodatei erstellt; Sie können den extrahierten Text als .txt herunterladen.",
+        "Lange Dokumente ermüden die Augen, und es gibt Momente, in denen Ihre Hände beschäftigt, aber Ihr Geist frei ist: beim Pendeln, Kochen, Sporttreiben. [pdf-to-audio:PDF vorlesen] lässt Sie Berichte, Studien und Artikel so aufnehmen, wie Sie Podcasts aufnehmen.",
         "Für Studenten, Fachleute und Menschen mit Lesemüdigkeit oder Sehbehinderungen verwandelt eine zuverlässige Text-zu-Sprache-Pipeline statische Dokumente in einen zugänglichen Begleiter.",
         "ChooseTools führt die Konvertierung lokal in Ihrem Browser durch. Der extrahierte Text wird gesprochen und auf Ihrer Maschine zu einer Audiodatei synthetisiert – niemand sonst hört je Ihr Dokument."
       ]
@@ -101,8 +109,8 @@
   ],
   "faqs": [
     {
-      "q": "Funktioniert das PDF-zu-Audio-Tool für jedes Dokument?",
-      "a": "Es funktioniert mit jedem PDF, das eine vom Extraktor lesbare Textebene enthält, und wandelt den Inhalt direkt in Ihrem Browser in eine gesprochene Audiodatei um."
+      "q": "Funktioniert PDF vorlesen mit jedem Dokument?",
+      "a": "Es funktioniert mit jedem PDF mit einer lesbaren Textschicht. Der Text wird im Browser vorgelesen; eine Audiodatei wird nicht erstellt."
     },
     {
       "q": "Ist meine Dokumentenprivatsphäre während der Konvertierung geschützt?",
@@ -117,8 +125,8 @@
       "a": "Das Tool meldet, dass das Dokument keine Textebene hat. Sie können zuerst OCR-Verarbeitung ausführen, um auswählbaren Text zu extrahieren, und dann das resultierende textreiche PDF in Audio konvertieren."
     },
     {
-      "q": "Wie groß sind die erzeugten Audiodateien?",
-      "a": "Gesprochenes Audio erfordert relativ niedrige Bitraten, sodass die Ausgabedateien klein genug sind, um sie per E-Mail zu versenden, auf mobilen Geräten zu speichern oder über Standardverbindungen ohne Schwierigkeiten zu übertragen."
+      "q": "Was kann ich aus dem Tool herunterladen?",
+      "a": "Nur die extrahierte .txt-Datei. Die Sprachausgabe läuft in Echtzeit im Browser; für eine Audiodatei wäre ein separater Aufnahmeschritt nötig."
     }
   ]
 }
