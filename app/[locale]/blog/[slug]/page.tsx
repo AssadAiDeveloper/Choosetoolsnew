@@ -186,6 +186,20 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
 
         <h1 className="mt-5 text-3xl font-bold tracking-tight text-ink">{article.title}</h1>
         <p className="mt-3 text-lg leading-relaxed text-ink-soft">{article.description}</p>
+        {(() => {
+          // The JSON-LD already carries these dates; show them to readers too so
+          // the byline and the machine-readable metadata cannot disagree.
+          const dateLabel = new Intl.DateTimeFormat(locale, {
+            year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
+          }).format(new Date(`${lastModified()}T00:00:00Z`));
+          return (
+            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-soft">
+              <span>{t("bylineBy", { author: ARTICLE_AUTHOR })}</span>
+              <span>{t("publishedOn", { date: dateLabel })}</span>
+              <span>{t("updatedOn", { date: dateLabel })}</span>
+            </div>
+          );
+        })()}
       </header>
 
       {/* Table of contents */}

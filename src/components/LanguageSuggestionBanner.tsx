@@ -34,6 +34,7 @@ function withLocale(pathname: string, locale: string): string {
  */
 export function LanguageSuggestionBanner() {
   const current = useLocale();
+  const t = useTranslations("toolUi");
   const pathname = usePathname() || "/";
   const [suggested, setSuggested] = useState<string | null>(null);
   const [dismissed, setDismissed] = useState(false);
@@ -61,11 +62,11 @@ export function LanguageSuggestionBanner() {
       className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-brand-200 bg-brand-50 px-4 py-2 text-sm text-brand-800"
     >
       <span>
-        This page is in {current.toUpperCase()}. View it in {suggested.toUpperCase()}?
+        {t("suggestedLanguage", { current: current.toUpperCase(), suggested: suggested.toUpperCase() })}
       </span>
       <span className="flex items-center gap-3">
         <a href={href} className="font-semibold underline">
-          Switch
+          {t("switchLanguage")}
         </a>
         <button
           type="button"
@@ -74,7 +75,7 @@ export function LanguageSuggestionBanner() {
             setDismissed(true);
           }}
           className="text-brand-700 hover:text-brand-900"
-          aria-label="Dismiss language suggestion"
+          aria-label={t("dismissLanguage")}
         >
           ✕
         </button>
