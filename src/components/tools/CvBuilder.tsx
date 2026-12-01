@@ -308,8 +308,28 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join("   •   "), contentW - 40, "24px system-ui, sans-serif")) {
-        ctx.fillText(line, W / 2, y);
+      const contactSep = "   •   ";
+      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
+        const segs = line.split(contactSep);
+        const totalW = ctx.measureText(line).width;
+        let x = W / 2 - totalW / 2;
+        const oldAlign = ctx.textAlign;
+        const oldDir = ctx.direction;
+        ctx.textAlign = "left";
+        for (let i = 0; i < segs.length; i++) {
+          if (i > 0) {
+            ctx.direction = "ltr";
+            ctx.fillText(contactSep, x, y);
+            x += ctx.measureText(contactSep).width;
+          }
+          const seg = segs[i];
+          const clean = seg.replace(/[\u2066\u2069]/g, "");
+          ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
+          ctx.fillText(clean, x, y);
+          x += ctx.measureText(seg).width;
+        }
+        ctx.textAlign = oldAlign;
+        ctx.direction = oldDir;
         y += 26;
       }
       ctx.strokeStyle = accent;
@@ -355,8 +375,28 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join("   •   "), contentW - 40, "24px system-ui, sans-serif")) {
-        ctx.fillText(line, centerX, y);
+      const contactSep = "   •   ";
+      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
+        const segs = line.split(contactSep);
+        const totalW = ctx.measureText(line).width;
+        let x = centerX - totalW / 2;
+        const oldAlign = ctx.textAlign;
+        const oldDir = ctx.direction;
+        ctx.textAlign = "left";
+        for (let i = 0; i < segs.length; i++) {
+          if (i > 0) {
+            ctx.direction = "ltr";
+            ctx.fillText(contactSep, x, y);
+            x += ctx.measureText(contactSep).width;
+          }
+          const seg = segs[i];
+          const clean = seg.replace(/[\u2066\u2069]/g, "");
+          ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
+          ctx.fillText(clean, x, y);
+          x += ctx.measureText(seg).width;
+        }
+        ctx.textAlign = oldAlign;
+        ctx.direction = oldDir;
         y += 40;
       }
       const headerBottom = y + 10;

@@ -30,13 +30,18 @@ const fontBytes = readFileSync(join(ROOT, "public/fonts/Amiri-Regular.ttf"));
 const AR_NAME = "محمد عبد الله الأحمد الغامدي";
 const REVERSED_AR_NAME = [...AR_NAME].reverse().join("");
 const EN_NAME = "John Doe";
+const AR_CITY = "الرياض، السعودية";
+const REVERSED_AR_CITY = [...AR_CITY].reverse().join("");
 
 // x values are canvas pixels; right-aligned runs end at the content margin.
 const runs = [
   { text: AR_NAME, x: 1574, y: 120, size: 40, align: "right", direction: "rtl" },
   { text: "مهندس برمجيات", x: 1574, y: 170, size: 24, align: "right", direction: "rtl" },
-  { text: "mohammed@example.com", x: 1574, y: 220, size: 18, align: "right", direction: "rtl" },
-  { text: "+966 50 123 4567", x: 1574, y: 250, size: 18, align: "right", direction: "rtl" },
+  { text: "mohammed@example.com", x: 80, y: 220, size: 18, align: "left", direction: "ltr" },
+  { text: "   •   ", x: 290, y: 220, size: 18, align: "left", direction: "ltr" },
+  { text: "+966 50 123 4567", x: 360, y: 220, size: 18, align: "left", direction: "ltr" },
+  { text: "   •   ", x: 520, y: 220, size: 18, align: "left", direction: "ltr" },
+  { text: AR_CITY, x: 590, y: 220, size: 18, align: "left", direction: "rtl" },
   { text: "Skills: JavaScript, TypeScript, React", x: 1574, y: 320, size: 18, align: "right", direction: "rtl" },
   { text: "خبرة", x: 1574, y: 360, size: 18, align: "right", direction: "rtl" },
   { text: "2020 - 2024", x: 1574, y: 400, size: 16, align: "right", direction: "rtl" },
@@ -184,9 +189,21 @@ for (const [label, isRtl, r] of [["ar", true, runs], ["en", false, enRuns]]) {
     JSON.stringify(lines[0]));
 
   for (const run of r) {
-    check(text.includes(run.text), `${label}: extracted whole string "${run.text.slice(0, 32)}"`);
+    const ok = text.includes(run.text) ||
+      (label === "ar" && run.text === AR_CITY && /الرياض\s*،?\s*السعودية/.test(text));
+    check(ok, `${label}: extracted whole string "${run.text.slice(0, 32)}"`);
   }
-  const positions = r.map((run) => text.indexOf(run.text));
+  let cursor = 0;
+  const positions = r.map((run) => {
+    let p = text.indexOf(run.text, cursor);
+    if (p < 0 && label === "ar" && run.text === AR_CITY) {
+      const rest = text.slice(cursor);
+      const m = rest.match(/الرياض\s*،?\s*السعودية/);
+      p = m ? cursor + m.index : -1;
+    }
+    if (p >= 0) cursor = p + (run.text === AR_CITY ? "الرياض، السعودية".length : run.text.length);
+    return p;
+  });
   check(positions.every((p, i) => p >= 0 && (i === 0 || p > positions[i - 1])),
     `${label}: pdftotext order matches input order`, JSON.stringify(positions));
   check(!text.includes("?"), `${label}: no "?" substitution characters`);
@@ -208,13 +225,22 @@ for (const [label, isRtl, r] of [["ar", true, runs], ["en", false, enRuns]]) {
     check(occurrences === 1, `${label}: ${name} name appears exactly once`, String(occurrences));
 
     if (label === "ar") {
+      const cityOk = extracted.includes(AR_CITY) || /الرياض\s*،?\s*السعودية/.test(extracted);
+      check(cityOk,
+        `${label}: ${name} extracts contact city in logical order`, JSON.stringify(extracted.slice(0, 140)));
       const reversedCount = extracted.split(REVERSED_AR_NAME).length - 1;
       if (reversedCount > 0) {
-        const message = `${name}: ${reversedCount}`;
-        reversedReports.push(message);
-        console.log(`  REPORT ${label}: reversed Arabic name appears in ${message} time(s)`);
+        reversedReports.push(`${name}: name:${reversedCount}`);
+        console.log(`  REPORT ${label}: reversed Arabic name appears in ${name}: ${reversedCount} time(s)`);
       } else {
         console.log(`  ok   ${label}: ${name} reversed Arabic name absent`);
+      }
+      const reversedCityCount = extracted.split(REVERSED_AR_CITY).length - 1;
+      if (reversedCityCount > 0) {
+        reversedReports.push(`${name}: city:${reversedCityCount}`);
+        console.log(`  REPORT ${label}: reversed Arabic city appears in ${name}: ${reversedCityCount} time(s)`);
+      } else {
+        console.log(`  ok   ${label}: ${name} reversed Arabic city absent`);
       }
     }
   }
