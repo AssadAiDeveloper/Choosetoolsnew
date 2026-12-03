@@ -14,6 +14,7 @@
  */
 import {
   PDFDocument,
+  PDFHexString,
   PDFName,
   PDFOperator,
   popGraphicsState,
@@ -24,12 +25,20 @@ import {
 } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 
-function beginExcludedText() {
-  return PDFOperator.of("BMC", [PDFName.of("Artifact")]);
+const EMPTY_ACTUAL_TEXT = PDFHexString.fromText("");
+
+// Poppler skips spans with an empty /ActualText; pdf.js ignores /Artifact
+// marked content when asked to include marked-content boundaries. Both marks
+// keep the shaped visible run out of text extraction without changing paint.
+function beginExcludedText(dict) {
+  return [
+    PDFOperator.of("BDC", [PDFName.of("Span"), dict]),
+    PDFOperator.of("BMC", [PDFName.of("Artifact")]),
+  ];
 }
 
 function endExcludedText() {
-  return PDFOperator.of("EMC", []);
+  return [PDFOperator.of("EMC", []), PDFOperator.of("EMC", [])];
 }
 
 export function sortRuns(runs, isRtl) {
@@ -84,17 +93,32 @@ export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
 
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
+  const excludedFromExtraction = doc.context.obj({ ActualText: EMPTY_ACTUAL_TEXT });
 
   let font = null;
+  let extractionFont = null;
   if (fontBytes) {
     try {
       // Full (not per-code-point) encoding is essential: fontkit must see the
       // whole Arabic word to shape joined glyph forms. Normal logical order
       // still extracts correctly via the embedded ToUnicode map.
       font = await doc.embedFont(fontBytes, { subset: true, features: [] });
+      // Required ligatures (rlig) create contextual glyphs whose `codePoints`
+      // array is empty in fontkit. pdf-lib then emits an empty `<...> <>`
+      // ToUnicode entry, so extractors return a control character (seen as
+      // "X" in "الخبرات العملية"). The invisible layer only exists for
+      // extraction, so it uses the same font with rlig disabled: every glyph
+      // retains a real code point and the ToUnicode map stays exact. The
+      // visible run keeps the fully shaped font above, so rendering is
+      // unchanged.
+      extractionFont = await doc.embedFont(fontBytes, {
+        subset: true,
+        features: { rlig: false },
+      });
     } catch (e) {
       console.warn("cvPdf: font embed failed", e);
       font = null;
+      extractionFont = null;
     }
   }
 
@@ -121,18 +145,18 @@ export async function buildCvPdf({ pages, pageSizePt, isRtl, fontBytes }) {
       try {
         const color = colorFromCss(run.color);
 
-        // Invisible logical-order layer. It is drawn with the same embedded
-        // font so its ToUnicode map yields the exact string the user typed,
-        // while `3 Tr` keeps it off the rendered page.
+        // Invisible logical-order layer. It uses the rlig-free embedding so
+        // its ToUnicode map yields the exact string the user typed, while
+        // `3 Tr` keeps it off the rendered page.
         p.pushOperators(pushGraphicsState(), setTextRenderingMode(TextRenderingMode.Invisible));
-        p.drawText(text, { x, y, size, font, color });
+        p.drawText(text, { x, y, size, font: extractionFont || font, color });
         p.pushOperators(setTextRenderingMode(TextRenderingMode.Fill), popGraphicsState());
 
         // Visible shaped run. /Artifact tells extractors to skip this
         // visual-order glyph sequence; the invisible layer is the only text.
-        p.pushOperators(beginExcludedText());
+        p.pushOperators(...beginExcludedText(excludedFromExtraction));
         p.drawText(text, { x, y, size, font, color });
-        p.pushOperators(endExcludedText());
+        p.pushOperators(...endExcludedText());
       } catch (e) {
         // A missing glyph must not abort the whole export.
         console.warn("cvPdf: skipped run", JSON.stringify(text.slice(0, 40)), e);

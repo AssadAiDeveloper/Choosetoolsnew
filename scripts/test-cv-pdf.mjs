@@ -32,6 +32,14 @@ const REVERSED_AR_NAME = [...AR_NAME].reverse().join("");
 const EN_NAME = "John Doe";
 const AR_CITY = "الرياض، السعودية";
 const REVERSED_AR_CITY = [...AR_CITY].reverse().join("");
+const arMessages = JSON.parse(readFileSync(join(ROOT, "messages", "ar.json"), "utf8"));
+const HEADINGS = [
+  arMessages.cv.summary,
+  arMessages.cv.experience,
+  arMessages.cv.education,
+  arMessages.cv.skills,
+  arMessages.cv.languages,
+];
 
 // x values are canvas pixels; right-aligned runs end at the content margin.
 const runs = [
@@ -278,6 +286,32 @@ console.log("\nmulti-page export");
   const text = extract(pdfPath, join(TD, "cv-multipage.txt"));
   check(text.includes("Page one selectable text") && text.includes("Page two selectable text"),
     "both pages contain selectable text");
+}
+
+console.log("\nArabic section headings");
+{
+  const headingRuns = HEADINGS.map((text, i) => ({
+    text, x: 1574, y: 120 + i * 70, size: 34, align: "right", direction: "rtl",
+  }));
+  const bytes = await buildCvPdf({
+    pages: [{ png, runs: headingRuns }], pageSizePt: [595.28, 841.89], isRtl: true, fontBytes,
+  });
+  const pdfPath = join(TD, "cv-headings.pdf");
+  writeFileSync(pdfPath, bytes);
+
+  const text = stripBidi(extract(pdfPath, join(TD, "cv-headings.txt")));
+  const lines = text.split(/\r?\n|\f/).map((line) => line.trim()).filter(Boolean);
+  check(JSON.stringify(lines) === JSON.stringify(HEADINGS),
+    "pdftotext extracts all five headings exactly", JSON.stringify(lines));
+  check(!text.includes("الخ\u0015برات العملية") && !text.includes("الخXبرات العملية"),
+    "experience heading has no ligature escape or stray X");
+
+  const pdfJsText = stripBidi(await extractPdfJs(pdfPath));
+  const pdfJsLines = pdfJsText.split(/\r?\n|\f/).map((line) => line.trim()).filter(Boolean);
+  check(JSON.stringify(pdfJsLines) === JSON.stringify(HEADINGS),
+    "pdf.js extracts all five headings exactly", JSON.stringify(pdfJsLines));
+  check(!pdfJsText.includes("\u0015") && !pdfJsText.includes("X"),
+    "all extracted headings are free of control characters and stray X");
 }
 
 console.log("\nsortRuns");

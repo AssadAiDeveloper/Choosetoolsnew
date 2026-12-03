@@ -308,25 +308,32 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      const contactSep = "   •   ";
+      // wrapText() normalises whitespace, so the wrapped line contains this
+      // exact separator. Splitting on it keeps Arabic and Latin contact parts
+      // in separate runs (otherwise the whole line is shaped as RTL).
+      const contactSep = " • ";
       for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
         const segs = line.split(contactSep);
         const totalW = ctx.measureText(line).width;
-        let x = W / 2 - totalW / 2;
+        const leftX = W / 2 - totalW / 2;
+        let cursor = 0;
         const oldAlign = ctx.textAlign;
         const oldDir = ctx.direction;
         ctx.textAlign = "left";
         for (let i = 0; i < segs.length; i++) {
           if (i > 0) {
+            const sepStart = line.indexOf(contactSep, cursor);
             ctx.direction = "ltr";
-            ctx.fillText(contactSep, x, y);
-            x += ctx.measureText(contactSep).width;
+            // Measure the prefix so each run lands exactly where it would in
+            // the single collapsed line drawn before this split.
+            ctx.fillText(contactSep, leftX + ctx.measureText(line.slice(0, sepStart)).width, y);
+            cursor = sepStart + contactSep.length;
           }
           const seg = segs[i];
           const clean = seg.replace(/[\u2066\u2069]/g, "");
           ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
-          ctx.fillText(clean, x, y);
-          x += ctx.measureText(seg).width;
+          ctx.fillText(clean, leftX + ctx.measureText(line.slice(0, cursor)).width, y);
+          cursor += seg.length;
         }
         ctx.textAlign = oldAlign;
         ctx.direction = oldDir;
@@ -375,25 +382,30 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      const contactSep = "   •   ";
+      // Same normalised separator as the minimal header above. The prefix
+      // measurements preserve the original centred layout while giving each
+      // contact part its own direction and its own PDF text run.
+      const contactSep = " • ";
       for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
         const segs = line.split(contactSep);
         const totalW = ctx.measureText(line).width;
-        let x = centerX - totalW / 2;
+        const leftX = centerX - totalW / 2;
+        let cursor = 0;
         const oldAlign = ctx.textAlign;
         const oldDir = ctx.direction;
         ctx.textAlign = "left";
         for (let i = 0; i < segs.length; i++) {
           if (i > 0) {
+            const sepStart = line.indexOf(contactSep, cursor);
             ctx.direction = "ltr";
-            ctx.fillText(contactSep, x, y);
-            x += ctx.measureText(contactSep).width;
+            ctx.fillText(contactSep, leftX + ctx.measureText(line.slice(0, sepStart)).width, y);
+            cursor = sepStart + contactSep.length;
           }
           const seg = segs[i];
           const clean = seg.replace(/[\u2066\u2069]/g, "");
           ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
-          ctx.fillText(clean, x, y);
-          x += ctx.measureText(seg).width;
+          ctx.fillText(clean, leftX + ctx.measureText(line.slice(0, cursor)).width, y);
+          cursor += seg.length;
         }
         ctx.textAlign = oldAlign;
         ctx.direction = oldDir;
