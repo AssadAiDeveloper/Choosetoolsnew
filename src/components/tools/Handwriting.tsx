@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Caveat, Reem_Kufi } from "next/font/google";
 import { PrimaryButton } from "../ToolShell";
 import { downloadBlob } from "@/lib/download";
+import { directionForLocale, drawTextRun, measureTextRun } from "@/lib/canvasText.mjs";
 
 // Decorative handwriting-style fonts — loaded only inside this tool, not site-wide.
 const latinHand = Caveat({ subsets: ["latin"], weight: "600" });
@@ -15,16 +16,17 @@ type Paper = (typeof PAPER_STYLES)[number];
 
 export default function Handwriting() {
   const locale = useLocale();
+  const tu = useTranslations("toolUi");
   const isRtl = locale === "ar";
   const [text, setText] = useState(isRtl ? "مرحباً بك في ChooseTools" : "Hello from ChooseTools");
   const [paper, setPaper] = useState<Paper>("lined");
   const [ink, setInk] = useState("#1d3557");
 
-  const L = isRtl
-    ? { placeholder: "اكتب نصك هنا", download: "تنزيل الصورة (PNG)", paper: { lined: "مسطّر", plain: "سادة", grid: "مربّعات" } }
-    : locale === "es"
-    ? { placeholder: "Escribe tu texto aquí", download: "Descargar imagen (PNG)", paper: { lined: "Rayado", plain: "Liso", grid: "Cuadrícula" } }
-    : { placeholder: "Type your text here", download: "Download image (PNG)", paper: { lined: "Lined", plain: "Plain", grid: "Grid" } };
+  const PAPER_LABEL: Record<Paper, string> = {
+    lined: tu("paperLined"),
+    plain: tu("paperPlain"),
+    grid: tu("paperGrid"),
+  };
 
   const fontFamily = isRtl ? arabicHand.style.fontFamily : latinHand.style.fontFamily;
   const fontClass = isRtl ? arabicHand.className : latinHand.className;
@@ -34,7 +36,7 @@ export default function Handwriting() {
     const canvas = document.createElement("canvas");
     canvas.width = W; canvas.height = H;
     const ctx = canvas.getContext("2d")!;
-    ctx.direction = isRtl ? "rtl" : "ltr";
+    const direction = directionForLocale(locale);
 
     ctx.fillStyle = "#fffef8";
     ctx.fillRect(0, 0, W, H);
@@ -56,29 +58,34 @@ export default function Handwriting() {
       }
     }
 
-    ctx.fillStyle = ink;
-    ctx.font = `56px "${fontFamily}"`;
-    ctx.textAlign = isRtl ? "right" : "left";
     const startX = isRtl ? W - 70 : 70;
     const maxWidth = W - 140;
     const lineHeight = 70;
     let y = 190;
+    const style = {
+      direction,
+      align: isRtl ? "right" : "left",
+      font: `56px "${fontFamily}"`,
+      color: ink,
+    } as const;
 
-    // Manual word-wrap so long lines break naturally onto the ruled paper
+    // Manual word-wrap so long lines break naturally onto the ruled paper.
+    // Both wrapping and drawing go through the shared helper so the Arabic
+    // page cannot inherit a direction the layout did not ask for.
     for (const paragraph of text.split("\n")) {
       const words = paragraph.split(" ");
       let line = "";
       for (const word of words) {
         const test = line ? line + " " + word : word;
-        if (ctx.measureText(test).width > maxWidth && line) {
-          ctx.fillText(line, startX, y);
+        if (measureTextRun(ctx, test, style) > maxWidth && line) {
+          drawTextRun(ctx, line, startX, y, style);
           line = word;
           y += lineHeight;
         } else {
           line = test;
         }
       }
-      ctx.fillText(line, startX, y);
+      drawTextRun(ctx, line, startX, y, { ...style, maxWidth });
       y += lineHeight;
     }
 
@@ -96,7 +103,7 @@ export default function Handwriting() {
         value={text}
         onChange={(e) => setText(e.target.value)}
         rows={4}
-        placeholder={L.placeholder}
+        placeholder={tu("typeTextPlaceholder")}
         className="w-full resize-y rounded-card border border-line bg-surface p-4 text-base outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
       />
 
@@ -106,7 +113,7 @@ export default function Handwriting() {
             <button key={p} onClick={() => setPaper(p)}
               className={`rounded-lg border px-3.5 py-1.5 text-sm transition
                 ${paper === p ? "border-brand-600 bg-brand-50 text-brand-700" : "border-line hover:border-brand-500"}`}>
-              {L.paper[p]}
+              {PAPER_LABEL[p]}
             </button>
           ))}
         </div>
@@ -121,7 +128,7 @@ export default function Handwriting() {
         {text || "…"}
       </div>
 
-      <PrimaryButton onClick={download}>{L.download}</PrimaryButton>
+      <PrimaryButton onClick={download}>{tu("downloadImagePng")}</PrimaryButton>
     </div>
   );
 }

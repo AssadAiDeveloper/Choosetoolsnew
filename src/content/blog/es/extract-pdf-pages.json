@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Cómo Extraer Páginas de un PDF Online Gratis: Guarda un Rango de Páginas como un Nuevo PDF",
   "description": "Extrae páginas de un PDF online gratis con ChooseTools. Saca páginas individuales o rangos de cualquier documento y guárdalas como un nuevo PDF sin subir ni un solo byte.",
-  "keywords": ["extraer páginas de pdf", "extraer página de pdf online gratis", "guardar páginas de pdf", "sacar páginas de pdf", "extraer páginas de pdf a nuevo archivo", "extractor de páginas pdf", "extraer un rango de páginas de pdf"],
+  "keywords": [
+    "extraer páginas de pdf",
+    "extraer página de pdf online gratis",
+    "guardar páginas de pdf",
+    "sacar páginas de pdf",
+    "extraer páginas de pdf a nuevo archivo",
+    "extractor de páginas pdf",
+    "extraer un rango de páginas de pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Extracción de Una Sola Página para Firmas, Portadas y Pruebas",
       "paragraphs": [
         "La extracción de una sola página es el pan de cada día del trabajo legal y administrativo: aislar una página de firma, una attestación, una página de certificado o una hoja de código de barras de un documento más largo.",
-        "Estos PDFs de una página son candidatos ideales para entrega protegida. Después de la extracción puedes bloquear la página con [protect-pdf:cifrado de PDF], asegurando que solo los destinatarios pretendidos puedan leer el certificado o formulario aislado.",
+        "Estos PDFs de una página son fáciles de compartir tras la extracción; si el archivo original está protegido con contraseña, ábrelo primero con [unlock-pdf:Desbloquear PDF] para que el certificado o formulario aislado sea legible.",
         "La página extraída luce exactamente como en el fuente: mismo diseño, mismas fuentes, porque es el objeto de página original guardado por sí solo, no una captura de pantalla.",
         "Las páginas aisladas también se imprimen limpiamente en una sola hoja, por lo que los equipos de verificación y cumplimiento las solicitan tan frecuentemente."
       ]

@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "Como Editar um PDF Online Grátis: Alterar Texto, Imagens e Layout No Navegador",
   "description": "Edite um PDF online grátis com a ChooseTools. Modifique texto, substitua imagens e ajuste o layout no seu navegador com pré-visualização ao vivo e total privacidade. Sem instalação, sem carregamento, sem marca de água.",
-  "keywords": ["editar pdf", "editar pdf online grátis", "editar texto em pdf", "editor de pdf grátis", "modificar documento pdf", "editar pdf sem carregar", "alterar conteúdo pdf"],
+  "keywords": [
+    "editar pdf",
+    "editar pdf online grátis",
+    "editar texto em pdf",
+    "editor de pdf grátis",
+    "modificar documento pdf",
+    "editar pdf sem carregar",
+    "alterar conteúdo pdf"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "Edição Como Parte do Polimento Final",
       "paragraphs": [
-        "A passagem final comum combina edições com [compress-pdf:compressão], [watermark-pdf:marca de água] e [protect-pdf:encriptação] antes de despachar.",
+        "A passagem final comum combina as correções de texto com [compress-pdf:compressão] e [watermark-pdf:marca de água]; se a origem estiver protegida por palavra-passe, abra-a com [unlock-pdf:Desbloquear PDF] antes do envio.",
         "Uma correção de uma página já não custa abrir uma suíte de escritório completa.",
         "Edição gratuita no navegador fecha o gap entre «quase final» e «enviado»."
       ]

@@ -2,7 +2,15 @@
   "slug": "pdf-to-text",
   "title": "How to Extract Text From PDF Online Free: Convert PDF to Editable Text",
   "description": "Extract text from a PDF online free with ChooseTools. Turn PDF pages into plain, editable text right in your browser with OCR-ready support and complete privacy.",
-  "keywords": ["pdf to text", "extract text from pdf online free", "convert pdf to text", "pdf text extractor", "copy text from pdf", "pdf to txt converter", "extract text from scanned pdf"],
+  "keywords": [
+    "pdf to text",
+    "extract text from pdf online free",
+    "convert pdf to text",
+    "pdf text extractor",
+    "copy text from pdf",
+    "pdf to txt converter",
+    "extract text from scanned pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "From Text Extraction Back to PDF: a Closed Loop",
       "paragraphs": [
-        "After extracting and editing, rebuild an updated PDF with tools throughout the suite, then [merge-pdf:merge], [protect-pdf:protect] and [compress-pdf:compress] the final product.",
+        "After extracting and editing, rebuild an updated PDF with tools throughout the suite, then [merge-pdf:merge] and [compress-pdf:compress] the final product, and use [unlock-pdf:Unlock PDF] if you need to reopen a protected source.",
         "Free text extraction plus free document building hands you an entirely local office pipeline.",
         "The bottom line: PDFs stop being cages for your text — with a free in-browser extractor, your words are always reusable.",
         "Every stage stays on your machine, so the full loop from locked PDF to refreshed document remains private, fast and entirely free."

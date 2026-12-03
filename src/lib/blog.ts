@@ -1,6 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { TOOLS, findTool, type Category } from "./tools";
+import { ARTICLE_AUTHOR } from "./operator";
+
+export { ARTICLE_AUTHOR };
 
 export interface BlogSection {
   heading: string;
@@ -156,8 +159,6 @@ export function lastModified(): string {
   return "2026-09-01";
 }
 
-/** Visible author for blog articles. Owner to replace "TODO Owner" with a real name. */
-export const ARTICLE_AUTHOR = "ChooseTools Team";
 
 /** Readable keyword columns for authoring convenience (kept here for tool authors). */
 export const SEARCH_INTENT_TEMPLATES = {

@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "Hoe u gratis online PDF-pagina's kunt splitsen: pagina's uit een PDF halen zonder uploaden",
   "description": "Splits gratis online PDF-pagina's met ChooseTools. Deel één grote PDF op in meerdere kleinere bestanden, haal losse pagina's of bereiken eruit, rechtstreeks in uw browser met volledige privacy.",
-  "keywords": ["pdf online gratis splitsen", "pdf opdelen in pagina's", "pagina's uit pdf halen", "pdf-bestand splitsen", "pdf-pagina's scheiden", "pdf-splitser tool", "pdf splitsen zonder uploaden"],
+  "keywords": [
+    "pdf online gratis splitsen",
+    "pdf opdelen in pagina's",
+    "pagina's uit pdf halen",
+    "pdf-bestand splitsen",
+    "pdf-pagina's scheiden",
+    "pdf-splitser tool",
+    "pdf splitsen zonder uploaden"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Veelgestelde vragen over het splitsen van PDF's",
       "paragraphs": [
-        "Kan ik een PDF splitsen zonder software te installeren? Ja — alles draait in de browser, dus installatie is nooit nodig. Gaat de printkwaliteit achteruit door te splitsen? Nee; geëxtraheerde pagina's behouden hun oorspronkelijke vectoren, ingebedde lettertypen en resolutie. Welke formaten kan ik splitsen? Elke PDF, waaronder gescande en met een wachtwoord beveiligde bestanden, zodra het wachtwoord met [protect-pdf:PDF-beveiliging]-tools is verwijderd. Is er een paginalimiet? Er is geen kunstmatige bovengrens; de enige limiet is het geheugen dat uw apparaat beschikbaar heeft.",
+        "Kan ik een PDF splitsen zonder software te installeren? Ja — alles draait in de browser, dus installatie is nooit nodig. Gaat de printkwaliteit achteruit door te splitsen? Nee; geëxtraheerde pagina's behouden hun oorspronkelijke vectoren, ingebedde lettertypen en resolutie. Welke formaten kan ik splitsen? Elke PDF, waaronder gescande en met een wachtwoord beveiligde bestanden, zodra het wachtwoord met [unlock-pdf:PDF ontgrendelen] is verwijderd. Is er een paginalimiet? Er is geen kunstmatige bovengrens; de enige limiet is het geheugen dat uw apparaat beschikbaar heeft.",
         "Heb ik een account nodig? Er is helemaal geen registratie nodig, en geen account betekent geen cookies die uw documenten volgen. Wat als mijn bestand erg groot is? Lokale verwerking verwerkt zelfs extreem grote PDF's sneller dan welke clouddienst dan ook, omdat u de upload- en downloadstappen volledig overslaat."
       ]
     }

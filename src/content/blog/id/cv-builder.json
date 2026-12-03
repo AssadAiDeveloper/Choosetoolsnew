@@ -2,7 +2,15 @@
   "slug": "cv-builder",
   "title": "CV Builder: Buat Resume Profesional Online Gratis dalam Hitungan Menit",
   "description": "Pembuat CV gratis untuk membuat resume profesional dengan bagian, pengalaman, dan keahlian, diekspor sebagai PDF. Privat, di browser Anda, tanpa pendaftaran, tanpa unggahan.",
-  "keywords": ["pembuat cv", "pembuat resume gratis", "buat resume online", "pembuat cv", "resume profesional", "template resume", "buat cv online"],
+  "keywords": [
+    "pembuat cv",
+    "pembuat resume gratis",
+    "buat resume online",
+    "pembuat cv",
+    "resume profesional",
+    "template resume",
+    "buat cv online"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -33,7 +41,7 @@
       "heading": "Poin Pencapaian Terlebih Dahulu dan Hierarki yang Bersih",
       "paragraphs": [
         "Resume yang kuat dimulai dari hasil: «meningkatkan konversi 18%» mengalahkan «bertanggung jawab atas pemasaran» setiap kali karena hasil nyata dan mudah diingat.",
-        "Template membimbing pencapaian ke dalam poin-poin yang mengisi halaman ramah ATS dengan format dan spasi yang konsisten.",
+        "Template membimbing pencapaian menjadi poin-poin yang mengisi halaman teks yang rapi dengan format dan spasi konsisten.",
         "Perekrut membaca hasilnya sebagai insting profesional, bukan upaya format, karena tata letak mengkomunikasikan kompetensi sebelum konten."
       ]
     },
@@ -42,21 +50,21 @@
       "paragraphs": [
         "Ringkasan terletak tepat di bawah detail kontak Anda dan merupakan teks substantif pertama yang dibaca perekrut. Tiga hingga empat kalimat yang menyebutkan posisi Anda, hasil kuantitatif terkuat Anda, dan bidang operasi Anda memberikan konteks yang cukup untuk menempatkan sisa dokumen.",
         "Hindari pernyataan umum seperti «pekerja keras yang suka bekerja sama» yang bisa mendeskripsikan siapa pun. Sebaliknya, referensikan tumpukan teknologi yang spesifik, pencapaian yang dapat diukur, atau industri ceruk sehingga manajer perekrutan langsung melihat relevansi dengan posisi yang terbuka.",
-        "Sesuaikan ringkasan untuk setiap lamaran dengan mengulang kata kunci dari deskripsi pekerjaan. Sistem pelacakan pelamar memberikan bobot berat pada konten awal dokumen, sehingga menempatkan istilah spesifik posisi di ringkasan meningkatkan skor kecocokan sebelum seseorang membuka file."
+        "Sesuaikan ringkasan untuk setiap lamaran dengan memakai kata kunci dari deskripsi pekerjaan. Istilah yang spesifik untuk peran tersebut membuat kesesuaian Anda jelas sebelum berkas dibuka."
       ]
     },
     {
       "heading": "Menyesuaikan CV untuk Berbagai Industri",
       "paragraphs": [
-        "Bidang kreatif memberikan penghargaan pada kepribadian visual. Desainer grafis atau arsitek mendapat manfaat dari tata letak yang menampilkan tipografi dan ruang putih, sambil tetap menjaga teks dapat dipilih untuk parsing ATS. Template bersih pembuat membiarkan desain berbicara melalui struktur alih-alih dekorasi yang berantakan.",
+        "Bidang kreatif menghargai kepribadian visual. Desainer grafis atau arsitek mendapat manfaat dari tata letak yang menampilkan tipografi dan ruang putih, sambil menjaga teks tetap dapat dipilih dan disalin. Template bersih pembuat membiarkan desain berbicara melalui struktur, bukan dekorasi berlebihan.",
         "Posisi korporat dan teknis mengutamakan substansi di atas gaya. Akuntan, insinyur, dan manajer proyek membutuhkan bagian yang padat dan dapat dipindai di mana sertifikasi, alat, dan tanggung jawab muncul dalam urutan yang dapat diprediksi. Pembuat menempatkan bagian-bagian ini secara menonjol sehingga perekrut menemukannya dalam hitungan detik.",
         "CV akademik dan penelitian menyimpang dari format standar dengan memperluas bagian pendidikan dan mencantumkan publikasi, hibah, dan presentasi konferensi. Meskipun pembuat berfokus pada resume profesional, fitur bagian yang dapat disusun ulang mengakomodasi struktur yang diperpanjang ini tanpa memaksakan tata letak yang tidak wajar."
       ]
     },
     {
-      "heading": "Keluaran Ramah ATS yang Tercetak dengan Indah",
+      "heading": "Keluaran berbasis teks yang tercetak dengan indah",
       "paragraphs": [
-        "Sistem pelacakan pelamar mengurai format yang sederhana dan konsisten; ekspor PDF menjaga teks dapat dipilih dan heading tetap jelas sehingga perangkat lunak membaca setiap bagian dengan benar.",
+        "Format yang sederhana dan konsisten menjaga teks PDF tetap dapat dipilih serta judul tetap jelas, sehingga setiap bagian mudah dicari dan disalin.",
         "Dokumen yang sama tercetak tajam pada kertas A4 dan letter standar, dan terbaca di layar untuk reviewer manusia yang lebih suka tinjauan digital.",
         "Penyaringan mesin dan manusia, keduanya dipuaskan oleh satu dokumen yang memenuhi persyaratan teknis kedua audiens."
       ]
@@ -64,7 +72,7 @@
     {
       "heading": "Kesalahan Resume Umum yang Dicegah Pembuat",
       "paragraphs": [
-        "Font yang terlalu kreatif dan tata letak kolom yang kompleks membingungkan parser ATS, menyebabkan informasi penting menghilang dari hasil pencarian. Template kolom tunggal yang bersih dari pembuat menghindari jebakan ini sambil tetap terlihat apik dan profesional.",
+        "Font yang terlalu kreatif dan tata letak kolom yang kompleks menyulitkan pemilihan dan pembacaan teks. Template kolom tunggal yang bersih dari pembuat menghindari jebakan ini sambil tetap terlihat rapi dan profesional.",
         "Format tanggal yang tidak konsisten dan judul pekerjaan yang hilang membuat perekrut mempertanyakan perhatian terhadap detail. Pembuat memberlakukan struktur yang seragam di semua entri pengalaman sehingga dokumen terbaca sebagai narasi profesional yang kohesif.",
         "Melebihi dua halaman mengurangi dampak kecuali kandidat memiliki pengalaman langsung yang relevan selama lima belas tahun atau lebih. Panduan bagian pembuat membantu Anda memprioritaskan informasi yang paling relevan dan tetap dalam panjang yang benar-benar dibaca perekrut."
       ]
@@ -89,7 +97,7 @@
   "faqs": [
     {
       "q": "Apakah resume diekspor sebagai PDF?",
-      "a": "Ya. CV yang selesai diekspor sebagai PDF yang bersih dan siap cetak yang juga dapat dipilih untuk sistem pelacakan pelamar."
+      "a": "Ya. CV yang selesai diekspor sebagai PDF bersih siap cetak dengan teks yang dapat dipilih, dicari, dan disalin."
     },
     {
       "q": "Bisakah saya menyusun ulang bagian untuk bidang saya?",
@@ -105,7 +113,7 @@
     },
     {
       "q": "Haruskah saya menyesuaikan CV untuk setiap lamaran kerja?",
-      "a": "Ya. Menyesuaikan ringkasan, keterampilan kunci, dan pencapaian yang ditonjolkan agar sesuai dengan deskripsi pekerjaan meningkatkan skor kecocokan ATS dan menunjukkan minat yang terarah kepada manajer perekrutan."
+      "a": "Ya. Menyesuaikan ringkasan, keterampilan kunci, dan pencapaian yang ditonjolkan dengan deskripsi pekerjaan membuat kesesuaian Anda jelas bagi manajer perekrutan."
     },
     {
       "q": "Berapa halaman CV saya sebaiknya?",

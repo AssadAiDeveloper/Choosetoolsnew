@@ -8,6 +8,7 @@ import { HomeToolGrid } from "@/components/HomeToolGrid";
 import { routing } from "@/i18n/routing";
 import { INDEXABLE_LOCALES } from "@/lib/indexing";
 import { SITE_URL } from "@/lib/tools";
+import impact from "@/lib/impact.json";
 
 export async function generateMetadata({
   params,
@@ -37,11 +38,12 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <HomeContent />;
+  return <HomeContent locale={locale} />;
 }
 
-function HomeContent() {
+function HomeContent({ locale }: { locale: string }) {
   const t = useTranslations("home");
+  const status = impact.status[locale as keyof typeof impact.status] ?? impact.status.en;
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
       <Hero />
@@ -49,19 +51,19 @@ function HomeContent() {
       <section className="mt-16" aria-label={t("impactTitle")}>
         <h2 className="text-center text-xl font-bold tracking-tight text-ink">{t("impactTitle")}</h2>
         <div className="mt-4 grid gap-4 sm:grid-cols-3">
-          {(["1", "2", "3"] as const).map((n) => (
-            <div key={n} className="rounded-card border border-line bg-surface p-3 text-center">
+          {impact.causes.map((cause) => (
+            <div key={cause.key} className="rounded-card border border-line bg-surface p-3 text-center">
               <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-brand-100 text-brand-700">
-                {n === "1" && <TreeIcon />}
-                {n === "2" && <DropletIcon />}
-                {n === "3" && <HandHeartIcon />}
+                {cause.icon === "tree" && <TreeIcon />}
+                {cause.icon === "droplet" && <DropletIcon />}
+                {cause.icon === "hand" && <HandHeartIcon />}
               </span>
               <p className="mt-2 font-mono text-lg font-bold leading-none tracking-tight text-brand-600">
-                {t(`impact${n}n`)}
-                <span className="ms-1 block text-[11px] font-semibold text-ink">{t(`impact${n}u`)}</span>
+                {cause.value ?? "—"}
+                <span className="ms-1 block text-[11px] font-semibold text-ink">{status}</span>
               </p>
-              <h3 className="mt-1.5 text-[13px] font-semibold text-ink">{t(`impact${n}t`)}</h3>
-              <p className="mt-1 text-xs leading-snug text-ink-soft">{t(`impact${n}d`)}</p>
+              <h3 className="mt-1.5 text-[13px] font-semibold text-ink">{t(cause.homeLabelKey)}</h3>
+              <p className="mt-1 text-xs leading-snug text-ink-soft">{t(cause.homeDescKey)}</p>
               <Link
                 href="/donate"
                 className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-brand-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-brand-700"

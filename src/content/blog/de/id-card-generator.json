@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "Ausweisgenerator: Mitarbeiter- und Studentenausweise online kostenlos erstellen",
   "description": "Kostenloser Ausweisgenerator zur Erstellung von Mitarbeiter-, Studenten- und Veranstaltungsausweisen mit Foto und Details, exportiert als PDF. Privat, in Ihrem Browser, keine Registrierung.",
-  "keywords": ["Ausweis generator", "Ausweis online erstellen", "Ausweis Ersteller", "Mitarbeiterausweis", "Studentenausweis", "Ausweis kostenlos erstellen", "Auszeichnung generator"],
+  "keywords": [
+    "Ausweis generator",
+    "Ausweis online erstellen",
+    "Ausweis Ersteller",
+    "Mitarbeiterausweis",
+    "Studentenausweis",
+    "Ausweis kostenlos erstellen",
+    "Auszeichnung generator"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Ausweise im Büro-Suite",
       "paragraphs": [
-        "Vereinfachen Sie Fotos zuerst mit [id-photo:Ausweisfotos vorbereiten], erstellen Sie dann hier die Karten und schützen Sie Archive mit [protect-pdf:Verschlüsselung].",
+        "Vereinfachen Sie Fotos zuerst mit [id-photo:Ausweisfotos vorbereiten], erstellen Sie dann hier die Karten und entsperren Sie ein passwortgeschütztes Archiv mit [unlock-pdf:PDF entsperren], wenn Sie es aktualisieren müssen.",
         "Die komplette Suite ist kostenlos und browserbasiert.",
         "Vom Foto zum laminierten Abzeichen – intern."
       ]

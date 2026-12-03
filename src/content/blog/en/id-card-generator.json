@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "ID Card Generator: Create Employee and Student ID Cards Online Free",
   "description": "Free ID card generator to create employee, student and event ID cards with photo and details, exported as PDF. Private, in your browser, no sign-up.",
-  "keywords": ["id card generator", "make id card online", "id card maker", "employee id card", "student id card", "create id card free", "badge generator"],
+  "keywords": [
+    "id card generator",
+    "make id card online",
+    "id card maker",
+    "employee id card",
+    "student id card",
+    "create id card free",
+    "badge generator"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "ID Cards in the Office Suite",
       "paragraphs": [
-        "Simplify photos first with [id-photo:ID photo prep], then build cards here and protect archives with [protect-pdf:encryption].",
+        "Simplify photos first with [id-photo:ID photo prep], then build cards here and unlock a password-protected archive with [unlock-pdf:Unlock PDF] when you need to update it.",
         "The full suite is free and browser-based.",
         "From photo to laminated badge, in-house."
       ]

@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "PDF online ontgrendelen: wachtwoord verwijderen",
+  "description": "Verwijder gratis online een PDF-wachtwoord met ChooseTools: voer het bekende wachtwoord in, ontgrendel het bestand lokaal in de browser en download een bruikbare kopie zonder upload.",
+  "keywords": [
+    "pdf ontgrendelen",
+    "pdf-wachtwoord verwijderen",
+    "wachtwoord uit pdf halen",
+    "pdf online ontgrendelen",
+    "beveiligde pdf openen",
+    "pdf ontsleutelen",
+    "pdf zonder wachtwoord openen"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Waarom een PDF ontgrendeld moet worden",
+      "paragraphs": [
+        "Bankafschriften, ondertekende contracten en gearchiveerde rapporten worden vaak met een wachtwoord geleverd. [unlock-pdf:PDF ontgrendelen] verwijdert die drempel wanneer u het wachtwoord kent, zodat u het document opnieuw kunt lezen, printen of bewerken.",
+        "De tool omzeilt geen beveiliging: u moet het bestaande gebruikerswachtwoord invoeren. Hij opent het bestand alleen lokaal en geeft u een onbeveiligde kopie om mee te werken."
+      ]
+    },
+    {
+      "heading": "Hoe verwijdert u een PDF-wachtwoord",
+      "paragraphs": [
+        "Open de tool, kies uw PDF en voer het wachtwoord in dat u al kent.",
+        "Het bestand wordt in de browser ontsleuteld en elke pagina wordt als schone, ontgrendelde PDF weergegeven die u direct kunt downloaden. Omdat de ontgrendelde kopie uit pagina-afbeeldingen bestaat, blijven selecteerbare tekst en formulier velden niet bewaard — houd het origineel als u tekst wilt bewerken."
+      ]
+    },
+    {
+      "heading": "Wat u nodig heeft voordat u begint",
+      "paragraphs": [
+        "U heeft het juiste gebruikerswachtwoord nodig. Beperkingen voor eigenaren kunnen openen zonder wachtwoord soms toestaan, maar een vergrendeld bestand vereist nog steeds de code die de afzender deelde.",
+        "Als het wachtwoord verloren is, kan deze tool het niet raden of herstellen. Vraag de afzender om het wachtwoord of het oorspronkelijke onbeveiligde bestand. Voor een nieuwe frase genereert [password-generator:de wachtwoordgenerator] in een seconde sterke willekeurige sleutels."
+      ]
+    },
+    {
+      "heading": "Privacy bij lokaal ontgrendelen",
+      "paragraphs": [
+        "Een vertrouwelijk document naar een externe dienst sturen alleen om het wachtwoord te verwijderen, gaat in tegen het doel van privacy.",
+        "Hier vindt ontsleuteling op uw eigen apparaat plaats: geen account, geen upload, geen watermerk en hetzelfde gedrag op Windows, macOS, Linux en mobiele browsers. Sluit het tabblad en er wordt niets over uw document op onze servers opgeslagen."
+      ]
+    },
+    {
+      "heading": "Wanneer ontgrendelen in uw workflow past",
+      "paragraphs": [
+        "Een samengevoegd bestand met wachtwoord kan opnieuw worden geopend met [unlock-pdf:PDF ontgrendelen] voordat u [pdf-editor:wijzigingen aanbrengt] of gevoelige details verwijdert met [pdf-redaction:doorhalen]. Daarna ruimt u het bestand op met [pdf-metadata:metagegevens opschonen] of verkleint u het met [compress-pdf:compressie] voor e-mail.",
+        "De ontgrendelde kopie behoudt de pagina-indeling en het uiterlijk, waardoor printen, delen en archiveren eenvoudig blijft."
+      ]
+    },
+    {
+      "heading": "Bewaar alleen de kopieën die u nodig heeft",
+      "paragraphs": [
+        "Een ontgrendelde PDF is makkelijker te gebruiken, maar ook makkelijker door te sturen. Bewaar hem zorgvuldig en verwijder oude kopieën zodra u ze niet meer nodig heeft.",
+        "Deel gevoelige documenten via een ander kanaal dan wachtwoorden of toegangsgegevens, en houd het oorspronkelijke beveiligde bestand als administratie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Heeft u het PDF-wachtwoord nodig?",
+      "a": "Ja. Voer het bestaande gebruikerswachtwoord in om het bestand te ontsleutelen; deze tool omzeilt of raadt geen wachtwoorden."
+    },
+    {
+      "q": "Blijft er selecteerbare tekst in de ontgrendelde PDF?",
+      "a": "Nee. De kopie wordt uit pagina-afbeeldingen opgebouwd, dus tekst en formulier velden zijn niet selecteerbaar. Houd het origineel als u tekst wilt bewerken."
+    },
+    {
+      "q": "Wordt mijn bestand geüpload?",
+      "a": "Nee. Ontsleuteling en weergave verlopen lokaal in uw browser; bestand en wachtwoord verlaten uw apparaat niet."
+    },
+    {
+      "q": "Is ontgrendelen gratis?",
+      "a": "Ja. Geen account, watermerk of upload — de tool werkt in elke moderne browser op desktop en mobiel."
+    },
+    {
+      "q": "Kan ik een PDF ontgrendelen waarvan ik het wachtwoord ben vergeten?",
+      "a": "Nee. Wachtwoordherstel is hier niet mogelijk; vraag de afzender om het wachtwoord of een onbeveiligde kopie."
+    }
+  ]
+}

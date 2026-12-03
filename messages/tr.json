@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "İşlerinizi gizlilikle halledin.. ve dünyada iz bırakın.",
     "heroSub": [
-      "Dosyalarınızı doğrudan tarayıcınızda işlemek için tamamen güvenli, ücretsiz bir platform. Araçları kullanmanız, ağaç dikmeye, kuyu açmaya ve yetimlere bakmaya doğrudan katkı sağlar."
+      "Dosyalarınızı tarayıcıda işlemek için güvenli ve ücretsiz bir platform. Davalarla ilgili belirli rakamlar henüz doğrulanmadı."
     ],
     "search": "Araç arayın… (ör. PDF birleştir)",
     "noResults": "Aramanızla eşleşen bir araç bulunamadı.",
@@ -33,23 +33,23 @@
     "why3t": "Tasarım olarak anlık",
     "why3d": "Yükleme süresi yok, kuyruk yok, indirme beklentisi yok. 100 MB'lık bir dosya, bıraktığınız anda işlemeye başlar.",
     "impactTitle": "Karşılığını veren araçlar",
-    "impact1t": "Bir ağaç dikin",
-    "impact1n": "1$",
-    "impact1u": "dolar başına",
-    "impact1d": "Her dolar, ortaklarımız aracılığıyla gerçek bir ağaç diker.",
-    "impact2t": "Bir kuyu açın",
-    "impact2n": "1",
-    "impact2u": "kuyu = köy",
-    "impact2d": "Bir kuyu, tüm bir topluluğa temiz su getirir.",
-    "impact3t": "Bir yetimi destekleyin",
-    "impact3n": "1",
-    "impact3u": "sponsorluk = gelecek",
-    "impact3d": "Bir sponsorluk bir çocuğa yuva, eğitim ve gelecek verir.",
+    "impact1t": "Yeniden ormanlaşmayı destekle",
+    "impact1n": "—",
+    "impact1u": "doğrulanacak",
+    "impact1d": "Belirli rakamlar henüz doğrulanmadı.",
+    "impact2t": "Temiz suyu destekle",
+    "impact2n": "—",
+    "impact2u": "doğrulanacak",
+    "impact2d": "Belirli rakamlar henüz doğrulanmadı.",
+    "impact3t": "Çocukları destekle",
+    "impact3n": "—",
+    "impact3u": "doğrulanacak",
+    "impact3d": "Belirli rakamlar henüz doğrulanmadı.",
     "impactCta": "Şimdi bağış yap"
   },
   "privacy": {
     "badge": "Sunucularımıza yüklenen: 0 bayt",
-    "note": "Bu araç tamamen tarayıcınızda çalışır. Dosyanız hiçbir yere gönderilmez."
+    "note": "Bu araç tamamen tarayıcınızda çalışır. Üçüncü taraf komut dosyası yoktur; tek çerez dil tercihinizi saklar (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -172,7 +172,17 @@
     "result": "Sonuç",
     "savings": "daha küçük",
     "preview": "Önizleme",
-    "morePages": "daha fazla sayfa"
+    "morePages": "daha fazla sayfa",
+    "redactionSearchLabel": "Gizlenecek kelimeler",
+    "redactionPlaceholder": "isim, kart numarası, telefon\nvirgül veya satır ile ayırın",
+    "redactionCount": "{count} terim gizlendi · {size}",
+    "redactionRasterNote": "Gizlenen sayfalar görüntü olarak dışa aktarılır: gizli metin kaldırılır, ancak sayfanın geri kalanı aranabilir veya seçilebilir değildir.",
+    "howToTitle": "Nasıl kullanılır",
+    "limitsLabel": "Sınırlar",
+    "privacyLabel": "Gizlilik",
+    "loremModeLabel": "Metin türü",
+    "loremArabic": "Arapça yer tutucu metin",
+    "loremLatin": "Latince lorem ipsum"
   },
   "cv": {
     "personal": "Kişisel bilgiler",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "CV Oluşturucu",
       "desc": "Net başlıklara sahip temiz, tek sütunlu bir özgeçmiş oluşturun; yazdırmaya veya PDF olarak kaydetmeye hazır.",
-      "long": "Deneyiminizi, eğitiminizi ve becerilerinizi doldurun. Yerleşim kasıtlı olarak basittir — tek sütun, düz başlıklar, tablo veya grafik yok — böylece ekranda ve kâğıtta okunması kolay kalır; uzun özgeçmişler otomatik olarak ek sayfalara akar. PDF yüksek çözünürlüklü bir görüntü olarak oluşturulur, bu nedenle metni seçilemez.",
-      "faq1q": "Başvuru takip sistemleri (ATS) PDF'i okuyabilir mi?",
-      "faq1a": "Hayır. PDF, Arapça ve diğer yazıların doğru görünmesi için yüksek çözünürlüklü bir görüntü olarak çizilir; bu da metninin seçilemez olduğu ve ATS yazılımının onu ayrıştıramayacağı anlamına gelir. Başvuru formuna yapıştırmanız gerekirse metni düzenleyiciden kopyalayın.",
+      "long": "Deneyiminizi, eğitiminizi ve becerilerinizi doldurun. Yerleşim kasıtlı olarak basittir — tek sütun, düz başlıklar, tablo veya grafik yok — böylece ekranda ve kâğıtta okunması kolay kalır; uzun özgeçmişler otomatik olarak ek sayfalara akar. PDF, arapça dahil gerçek ve seçilebilir metin içerir; metni arayabilir ve kopyalayabilirsiniz.",
+      "faq1q": "PDF'teki metin seçilebilir mi?",
+      "faq1a": "Evet. PDF, Arapça destekleyen bir yazı tipiyle çizilmiş gerçek ve görünür metin içerir; metni seçebilir ve kopyalayabilirsiniz. Tüm şablonlar tek sütunludur ve uzun özgeçmişler ek sayfalara devam eder.",
       "faq2q": "Özgeçmişim birden fazla sayfa olabilir mi?",
       "faq2a": "Evet — ilk sayfaya sığmayan içerik otomatik olarak ek sayfalara devam eder."
     },
@@ -1053,21 +1063,12 @@
       "faq2q": "Sayfa orientasyonunu değiştirebilir miyim?",
       "faq2a": "Evet. A4 sayfalar kullanırken dikey veya yatay seçebilirsiniz; aksi takdirde sayfa her görseli otomatik olarak sığdırır."
     },
-    "protect-pdf": {
-      "name": "PDF Şifresini Kaldır",
-      "desc": "PDF şifresini kaldırın ve kilitli PDF dosyalarınızın kilidini açın.",
-      "long": "Şifre korumalı, kullanma izniniz olan bir PDF yükleyin ve bu araç onu şifre olmadan tarayıcınızda tamamen yeniden kaydeder. Dosya cihazınızdan asla çıkmaz.",
-      "faq1q": "Hangi şifreli PDF'ler destekleniyor?",
-      "faq1a": "Yaygın şifreleme kullanan PDF'ler genellikle şifre olmadan açılıp yeniden kaydedilebilir. Bazı nadir veya güçlü korumalı belgeler desteklenmeyebilir.",
-      "faq2q": "Gerçekten yerel olarak işleniyor mu?",
-      "faq2a": "Evet. Tüm süreç cihazınızda çalışır ve hiçbir şey herhangi bir sunucuya yüklenmez."
-    },
     "pdf-redaction": {
-      "name": "PDF Kırmızılama",
-      "desc": "PDF'inizdeki hassas metni kalıcı olarak silin.",
-      "long": "Gizlenmesini istediğiniz kelimeleri yazın ve bu araç tüm sayfalarda her görünümü bulur, dışa aktarmadan önce üzerlerine katı siyah kutular çizer. Kaldırılan metin artık çıktıda görünmez.",
+      "name": "PDF veri gizleme",
+      "desc": "PDF'deki hassas kelimeleri gizleyin. Gizli metnin gerçekten kaldırılması için sayfalar görüntü olarak dışa aktarılır.",
+      "long": "Gizlemek istediğiniz kelimeleri yazın; araç bunları tüm sayfalarda karartır. Sayfalar daha sonra görüntü olarak dışa aktarılır: gizli kelimeler dosyadan kaldırılır, ancak kalan metin aranabilir veya seçilebilir değildir.",
       "faq1q": "Gizlenen metin gerçekten kaldırılıyor mu?",
-      "faq1a": "Evet. Eşleşen metin dışa aktarılan dosyada kalıcı bir siyah dikdörtgenle kaplanır, yalnızca gizlenmez.",
+      "faq1a": "Evet. Sayfalar görüntü olarak kaydedilir, bu nedenle gizli kelimeler dosyada bulunmaz. Kalan metin seçilebilir veya aranabilir değildir.",
       "faq2q": "Taranmış PDF'lerde çalışır mı?",
       "faq2a": "Metin içeren PDF'lerde çalışır. Metin katmanı olmayan taranmış sayfalarda kelime aranamaz."
     },
@@ -1081,13 +1082,13 @@
       "faq2a": "PDF biçimine gömülü 14 yazı tipi her zaman kullanılabilir; ayrıca kendi .ttf veya .otf dosyanızı yükleyebilirsiniz. Gömülü yazı tipleri yalnızca Latin karakterlerini kapsadığı için Arapça yazmanın tek yolu yüklenen bir yazı tipidir."
     },
     "pdf-to-audio": {
-      "name": "PDF’ten Sese Çevir",
-      "desc": "PDF'inizi sesli olarak dinleyin.",
-      "long": "PDF'inizden metni çıkarın ve tarayıcınızın yerleşik ses motoruyla sesli olarak çalın. Okuma hızını ayarlayın, sonra isterseniz çıkarılmış metni dosya olarak saklayın.",
-      "faq1q": "Çevrimdışı çalışıyor mu?",
-      "faq1a": "Metin çıkarma yerel olarak çalışır. Sesli çalma sistem seslerinizi kullanır; bunlar genellikle çevrimdışı çalışır.",
-      "faq2q": "Ses dosya olarak indiriliyor mu?",
-      "faq2a": "Ses tarayıcınız üzerinden gerçek zamanlı olarak çalınır. Çıkarılmış metin dosyasını da diğer kullanımlar için indirebilirsiniz."
+      "name": "PDF'i sesli oku",
+      "desc": "PDF'inizi tarayıcının sesiyle dinleyin. Yükleme yok, filigran yok, kayıt yok.",
+      "long": "PDF'inizden metni çıkarın ve tarayıcının sesli okumasını sağlayın. Okuma hızını ayarlayın ve isterseniz çıkarılan metni dosya olarak saklayın. Bu araç sesi gerçek zamanlı oynatır; ses dosyası oluşturmaz.",
+      "faq1q": "Çevrimdışı çalışır mı?",
+      "faq1a": "Metin çıkarma yerel olarak çalışır. Ses oynatma sistem seslerini kullanır ve genellikle çevrimdışı çalışır.",
+      "faq2q": "Ses dosyası indirebilir miyim?",
+      "faq2a": "Hayır. Ses tarayıcıda gerçek zamanlı olarak oynatılır. Bunun yerine çıkarılan metin dosyasını indirebilirsiniz."
     },
     "document-scanner": {
       "name": "Belge Tarayıcı",
@@ -1196,11 +1197,20 @@
       "faq1a": "Kart ISO ID-1 standardına (85,6 × 54 mm, kredi kartı veya kimlik kartı boyutu) uygundur ve 300 DPI ile dışa aktarılır.",
       "faq2q": "Barkod personel numaramı kodluyor mu?",
       "faq2a": "Evet — CODE128 barkodu ve QR kodu, girdiğiniz personel numarasını saklar, böylece rozet standart okuyucularla taranabilir."
+    },
+    "unlock-pdf": {
+      "name": "PDF kilidini aç",
+      "desc": "Kullanma izniniz olan şifreli bir PDF'nin kilidini açın. Açılan kopya sayfa görüntülerinden oluşur.",
+      "long": "Kullanma izniniz olan şifreli bir PDF'nin kilidini tamamen tarayıcınızda açın. Dosya cihazınızdan hiç çıkmaz. Açılan kopya sayfa görüntülerinden oluştuğu için metin seçilemez veya aranamaz.",
+      "faq1q": "Hangi şifreli PDF'ler desteklenir?",
+      "faq1a": "Yaygın parola şifrelemesi kullanan PDF'ler genellikle açılabilir ve parola olmadan kaydedilebilir. Nadir veya çok güçlü korunan belgeler desteklenmeyebilir. Sonuç görüntü tabanlı bir kopyadır, bu nedenle metin seçilemez.",
+      "faq2q": "İşlem gerçekten yerel mi?",
+      "faq2a": "Evet. Tüm işlem cihazınızda çalışır ve hiçbir şey yüklenmez. Açılan kopya sayfa görüntülerinden oluştuğu için metin seçilemez veya aranamaz."
     }
   },
   "footer": {
-    "rights": "Tarayıcınızda verilerinizi koruyan ve dünyada iz bırakan hızlı ve güvenli araçlar.",
-    "madeBy": "hoursmedia tarafından yapılmıştır",
+    "rights": "Üçüncü taraf komut dosyası yok, yalnızca dil tercihi çerezi (NEXT_LOCALE).",
+    "madeBy": "ChooseTools tarafından yapılmıştır",
     "toolsCol": "Araçlar",
     "popularCol": "Popüler araçlar",
     "companyCol": "Şirket",
@@ -1220,12 +1230,12 @@
         "- Gizlilik. Hiç iletilmemiş bir dosya asla sızdırılamaz, günlüğe kaydedilemez veya saklanamaz.",
         "- Hız. Yükleme veya indirme süresi yoktur — büyük dosyalar bile anında işlenir.",
         "- Gizli sınır yok. Boyut sınırı yok, günlük kota yok, sizi ücretli bir plana iten filigran yok.",
-        "## Diller",
+        "Platform 11 dilde kullanılabilir. İngilizce kaynak metinleri ekibimiz yazar; diğer diller otomatik araçlarla çevrilir ve ana dil konuşanlarının incelemesi tamamlandıkça iyileştirilir — bazı sayfalar henüz ana dil konuşanı tarafından incelenmedi. Arapça'ya özel araçlar —tashkeel kaldırma, Hicri tarih dönüşümü ve tafqit— Arap kullanıcılar için yapıldı, İngilizceden uyarlanmadı.",
         "Platform 11 dilde sunulur ve tüm açıklamalar makine çevirisi değil, insanlar tarafından yazılmıştır. Arapçaya özel araçlar — tashkeel kaldırma, Hicri tarih dönüşümü ve tafqit gibi — İngilizceden uyarlanmış değil, Arapça kullanıcılar için özel olarak oluşturulmuştur.",
         "## Arkasında kim var",
-        "ChooseTools, hoursmedia tarafından geliştirilir ve sürdürülür. Düzenli olarak yeni araçlar eklenir; eksik olan bir araç varsa, duymayı çok isteriz.",
+        "ChooseTools, ChooseTools tarafından geliştirilir ve sürdürülür. Düzenli olarak yeni araçlar eklenir; eksik olan bir araç varsa, duymayı çok isteriz.",
         "## Karşılık verme",
-        "Bu projeyi ayakta tutmak gerçek zaman ve kaynak gerektirir. Size yardımcı olduysa, bağış sayfamızdaki nedenleri desteklemeyi düşünün: ağaç dikin, topluluklara temiz su ulaştırın ve dünya çapında yetimlere bakın."
+        "Bu projeyi sürdürmek gerçek zaman ve kaynak gerektirir. Size yardımcı olduysa, bağış sayfamızdaki davaları destekleyebilirsiniz; belirli rakamlar henüz doğrulanmadı."
       ]
     },
     "contact": {
@@ -1239,20 +1249,18 @@
       "responseTitle": "Yanıt süresi",
       "responseDesc": "Genellikle bir-iki iş günü.",
       "operatorTitle": "İşleten",
-      "operatorDesc": "ChooseTools'u hoursmedia (Hollanda) işletmektedir.",
+      "operatorDesc": "Bu site {name} tarafından işletilmektedir. Yasal bilgiler doğrulanıyor.",
       "filesTitle": "Dosyalarınız hakkında",
       "filesDesc": "Tüm işlem tarayıcınızda gerçekleştiği için, üzerinde çalıştığınız herhangi bir dosyayı göremiyor veya kurtaramıyoruz. Dosyaya özel sorunlar için lütfen dosya türünü ve soruna yol açan adımları açıklayın."
     },
     "privacy": {
       "title": "Gizlilik Politikası",
       "body": [
-        "Son güncelleme: Temmuz 2026. Bu politika, ChooseTools'un (hoursmedia tarafından işletilen) bu web sitesini kullandığınızda hangi verileri işlediğini ve işlemediğini açıklar.",
+        "Son güncelleme: Temmuz 2026. Bu politika, ChooseTools'un bu web sitesini kullandığınızda hangi verileri işlediğini ve işlemediğini açıklar.",
         "Dosyalarınız. Bu sitedeki tüm araçlar, dosyaları tarayıcınızda JavaScript ve WebAssembly kullanarak yerel olarak işler. Dosyalarınız sunucularımıza asla yüklenmez, saklanmaz veya görülmez. Bunu, bir araç sayfası yüklendikten sonra interneti keserek doğrulayabilirsiniz — araç çalışmaya devam eder.",
-        "Analitik. Hangi araçların kullanıldığını anlamak ve siteyi iyileştirmek için gizliliğe saygılı toplu analitik kullanıyoruz. Bu, ziyaret edilen sayfalar, tarayıcı türü, ülke düzeyinde konum ve yönlendirme kaynağını içerebilir. Dosyalarınızın veya metinlerinizin içeriğini asla içermez.",
-        "Reklamcılık. Bu site, Google AdSense tarafından sunulan reklamlar gösterebilir. Google ve ortakları, bu veya diğer web sitelerine önceki ziyaretlerinize göre reklam sunmak için çerezler kullanabilir. Kişiselleştirilmiş reklamcılıktan Google Reklam Ayarları'nı (adssettings.google.com) ziyaret ederek çıkabilirsiniz. AB/AA/BK ziyaretçilerine GDPR kapsamında onay bannerı gösterilir ve onay verilmediği sürece kişiselleştirilmemiş reklamlar sunulur.",
-        "Çerezler. Yukarıda açıklanan reklam ve onay çerezleri dışında bu site izleme çerezleri ayarlamaz. Dil tercihiniz tarayıcınızda yerel olarak saklanabilir.",
-        "Bülten. Bültenimize abone olursanız, e-posta adresinizi yalnızca size bülteni göndermek için e-posta sağlayıcımızla saklıyoruz. Her e-posta tek tıklamayla abonelikten çıkma bağlantısı içerir ve çift onay kullanıyoruz.",
-        "Haklarınız. GDPR kapsamında hakkınızda tuttuğumuz kişisel verilere erişme, düzeltme veya silme hakkına sahipsiniz (çoğu ziyaretçi için bu, hiç yoktur). İletişim sayfasındaki bilgileri kullanarak bizimle iletişime geçin.",
+        "Üçüncü taraf komut dosyaları. Bu site üçüncü taraf komut dosyası yüklemez ve analiz veya reklam çalıştırmaz.",
+        "Çerezler. Tek çerez dil tercihinizi saklar (NEXT_LOCALE). Başka çerez ayarlanmaz.",
+        "Haklarınız. Ziyaretçilerle ilgili kişisel veri toplamıyoruz.",
         "Değişiklikler. Site geliştikçe bu politikayı güncelleyebiliriz; yukarıdaki tarih her zaman en son revizyonu yansıtır."
       ]
     },
@@ -1263,56 +1271,55 @@
         "Hizmet. ChooseTools tarayıcı tabanlı dosya yardımcı programları sunar. Tüm işleme cihazınızda gerçekleşir; dosyalarınızı asla almıyoruz ve bu nedenle onlara erişme, geri yükleme veya yedekleme yeteneğimiz yoktur.",
         "Kabul edilebilir kullanım. Araçları herhangi bir yasal amaçla, kişisel veya ticari kullanabilirsiniz. Hizmeti bozmaya çalışamaz, suiistimal düzeyinde kazıyamaz veya işleme hakkınız olmayan materyalleri işlemek için kullanamazsınız.",
         "Garanti yok. Araçlar \"olduğu gibi\" hiçbir garanti olmaksızın sunulur. Her aracı dikkatle test etsek de, sonuçlara güvenmeden önce doğrulamak sizin sorumluluğunuzdadır — her zaman orijinal dosyalarınızı saklayın.",
-        "Sorumluluk sınırlaması. Yasaların izin verdiği en üst düzede hoursmedia, bu sitenin kullanımından kaynaklanan herhangi bir hasardan, veri kaybı dahil, sorumlu değildir. Orijinal dosyalarınız asla cihazınızdan çıkmadığı ve biz tarafından asla değiştirilmediğinden, orijinalleriniz her zaman sizin kontrolünüzde kalır.",
-        "Fikri mülkiyet. Site tasarımı, metinleri ve kodu hoursmedia'nın mülkiyetindedir. İşlediğiniz dosyalar tamamen size aittir; bunlar üzerinde hak iddia etmiyoruz.",
+        "Sorumluluk sınırlaması. Yasaların izin verdiği en üst düzede ChooseTools, bu sitenin kullanımından kaynaklanan herhangi bir hasardan, veri kaybı dahil, sorumlu değildir. Orijinal dosyalarınız asla cihazınızdan çıkmadığı ve biz tarafından asla değiştirilmediğinden, orijinalleriniz her zaman sizin kontrolünüzde kalır.",
+        "Fikri mülkiyet. Site tasarımı, metinleri ve kodu ChooseTools'nın mülkiyetindedir. İşlediğiniz dosyalar tamamen size aittir; bunlar üzerinde hak iddia etmiyoruz.",
         "Değişiklikler. Bu şartları istediğimiz zaman değiştirebilir veya araçları durdurabiliriz. Değişikliklerden sonra devam eden kullanım kabul anlamına gelir."
       ]
     },
     "donate": {
       "title": "Bağış Yap",
       "intro": [
-        "ChooseTools herkes içindir ve her zaman öyle kalacaktır. Ama bize katılıp karşılığını verebilirsiniz: ağaç dikmek, topluluklara temiz su ulaştırmak ve dünya çapında yetimlere bakmak.",
-        "Aşağıdaki her neden güvenilir bir küresel kuruluştur. Bağışınız doğrudan onlara ulaşır — ChooseTools paranıza asla dokunmaz ve ondan hiçbir şey almaz."
+        "ChooseTools herkes içindir ve her zaman öyle kalacaktır. Aşağıda listelenen davaları destekleyebilirsiniz. Belirli rakamlar henüz doğrulanmadı."
       ],
-      "trustNote": "ChooseTools bir aracı değildir ve hiçbir ücret almaz. Bağışlar %100 doğrudan burada listelenen kuruluşlara gider.",
+      "trustNote": "ChooseTools aracı değildir ve hiçbir ücret almaz. Bağışlar burada listelenen kuruluşlara gider.",
       "causes": {
         "trees": {
-          "title": "Ağaç dikmek",
-          "desc": "Bir dolar bir ağaç diker. Yeniden ağaçlandırmayı desteklemek yaşam alanlarını onarır, iklimi serinletir ve biyoçeşitliliği korur."
+          "title": "Yeniden ormanlaşmayı destekle",
+          "desc": "Yeniden ormanlaşmayı desteklemek yaşam alanlarını onarmaya ve biyolojik çeşitliliği korumaya yardımcı olabilir. Belirli rakamlar henüz doğrulanmadı."
         },
         "water": {
-          "title": "Temiz su ve kuyular",
-          "desc": "Kuyu kazmak ve yoksun topluluklara temiz, güvenli içme suyu getirmek — sağlık ve günlük yaşamda dönüşüm."
+          "title": "Temiz suyu destekle",
+          "desc": "Temiz içme suyuna erişimi desteklemek sağlığı ve günlük yaşamı iyileştirebilir. Belirli rakamlar henüz doğrulanmadı."
         },
         "orphans": {
-          "title": "Yetimlerin bakımı",
-          "desc": "Ebeveyn bakımı olmayan çocuklara küresel çocuk bakım kuruluşları aracılığıyla sevgi dolu bir yuva, eğitim ve gelecek vermek."
+          "title": "Çocukları destekle",
+          "desc": "Ebeveyn bakımından yoksun çocukları desteklemek istikrar, eğitim ve gelecek sağlayabilir. Belirli rakamlar henüz doğrulanmadı."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "80'in üzerinde ülkede ortaklarıyla ağaç diken kar amacı gütmeyen bir ağaçlandırma kuruluşu."
+          "desc": "Yerel ortaklarla çalışan bir yeniden ormanlaşma kuruluşu."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Yerel köylüleri istihdam ederek bozulmuş alanları restore eder ve milyonlarca ağaç diker."
+          "desc": "Yerel peyzaj restorasyonunu ve ağaç dikimini destekler."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Gelişmekte olan ülkelerdeki topluluklara temiz ve güvenli içme suyu ulaştırır."
+          "desc": "İhtiyacı olan topluluklara temiz ve güvenli içme suyu getirir."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Sahra Altı Afrika'daki topluluklar için kuyular ve temiz su sistemleri kurar."
+          "desc": "İhtiyacı olan topluluklar için kuyu ve temiz su sistemi kurar."
         },
         "sos": {
           "name": "SOS Çocuk Köyleri",
-          "desc": "Ebeveyn bakımı olmayan çocuklara sıcak yuvalar ve bakım sağlar."
+          "desc": "Ebeveyn bakımından yoksun çocuklara bakım ve destek sağlar."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Dünya genelinde çocuklara sağlık, temiz su ve eğitim ulaştıran Birleşmiş Milletler kuruluşu."
+          "desc": "Çocuklara sağlık, temiz su ve eğitim sunan BM ajansı."
         }
       },
       "donateBtn": "Bağış Yap",
@@ -1374,10 +1381,58 @@
     "ctaTitle": "{name} kullanmaya hazır mısınız?",
     "openTool": "Aracı aç",
     "privacyNote": "Kayıt yok · dosyalarınız cihazınızdan asla çıkmaz",
-    "backToBlog": "Tüm yazılara dön"
+    "backToBlog": "Tüm yazılara dön",
+    "bylineBy": "Yazar: {author}",
+    "publishedOn": "Yayınlandı: {date}",
+    "updatedOn": "Güncellendi: {date}"
   },
   "common": {
     "skipToContent": "İçeriğe atla",
     "changeLanguage": "Dili değiştir"
+  },
+  "toolUi": {
+    "downloadImagePng": "Görseli indir (PNG)",
+    "codePlaceholder": "Kodunuzu buraya yapıştırın",
+    "typeTextPlaceholder": "Metninizi buraya yazın",
+    "paperLined": "Çizgili",
+    "paperPlain": "Düz",
+    "paperGrid": "Kareli",
+    "download": "İndir",
+    "reverse": "Ters çevir",
+    "deleteSelected": "Seçilenleri sil",
+    "crop": "Kırp",
+    "watermarkPlaceholder": "ör. GİZLİ TASLAK",
+    "filterGrayscale": "Gri tonlama",
+    "filterSepia": "Sepya",
+    "filterInvert": "Tersle",
+    "filterBright": "Parlaklık",
+    "filterContrast": "Kontrast",
+    "blur": "Bulanıklaştır",
+    "color": "Renk",
+    "logoOptionalCenter": "Logo isteğe bağlı, ortada",
+    "changeLogo": "Logoyu değiştir",
+    "uploadLogo": "Logo yükle",
+    "removeLogo": "Kaldır",
+    "caseUpper": "BÜYÜK HARFLER",
+    "caseLower": "küçük harfler",
+    "caseTitle": "Her Kelimenin İlk Harfi",
+    "caseSentence": "Cümlenin İlk Harfi",
+    "regex": "Düzenli ifade",
+    "javascript": "JavaScript",
+    "slug": "Slug",
+    "format": "Biçimlendir",
+    "minify": "Küçült",
+    "encode": "Kodla →",
+    "decode": "← Kodu çöz",
+    "binaryToText": "Metin → 01",
+    "textToBinary": "01 → Metin",
+    "parseError": "Girdi ayrıştırılamadı.",
+    "salesTax": "Satış Vergisi",
+    "taxNone": "Yok",
+    "term": "terim",
+    "redacted": "karartıldı",
+    "suggestedLanguage": "Bu sayfa {current} dilinde. {suggested} dilinde görüntüle?",
+    "switchLanguage": "Değiştir",
+    "dismissLanguage": "Dil önerisini kapat"
   }
 }

@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Como Aplainar Um PDF Online Grátis: Fundir Edições, Formulários e Camadas Numa Única Camada",
   "description": "Aplainar um PDF online grátis com o ChooseTools. Funda anotações, campos de formulário e camadas de transparência numa única camada simples para que fórmulas, campos e efeitos se apresentem de forma idêntica em todo o lado.",
-  "keywords": ["aplainar pdf", "aplainar pdf online grátis", "aplainar formulários pdf", "fundir edições pdf", "aplainar transparência pdf", "remover camadas de pdf", "ferramenta de aplainar pdf"],
+  "keywords": [
+    "aplainar pdf",
+    "aplainar pdf online grátis",
+    "aplainar formulários pdf",
+    "fundir edições pdf",
+    "aplainar transparência pdf",
+    "remover camadas de pdf",
+    "ferramenta de aplainar pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Quando Aplainar Num Fluxo de Trabalho PDF Mais Amplo",
       "paragraphs": [
-        "Os pipelines típicos aplainam no final: preencher um formulário, protegê-lo e depois aplainar a versão final para um arquivo trancado. Combine aqui com [protect-pdf:encriptação de PDF] para um ficheiro que é simultaneamente não editável e com controlo de acesso.",
+        "Os pipelines típicos aplainam no final: preencher um formulário, aplainar a versão final para um arquivo estável e desbloquear uma fonte protegida por palavra-passe com [unlock-pdf:Desbloquear PDF] quando precisar de a revisitar.",
         "Em alternativa, normalize o documento primeiro com [rotate-pdf:rotação] e [delete-pdf-pages:limpeza de páginas], aplaina por último e comprima o artefacto terminado com [compress-pdf:compressão de PDF].",
         "A suíte completa partilha o mesmo modelo de privacidade sem carregamento, permitindo-lhe encadear passos com confiança do início ao fim.",
         "Cada ferramenta subsequente trabalha no ficheiro já local, pelo que um pipeline longo ainda move zero bytes pela rede."

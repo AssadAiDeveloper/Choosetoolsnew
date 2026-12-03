@@ -1,4 +1,6 @@
-export const SITE_NAME = "ChooseTools";
+import { OPERATOR } from "./operator";
+
+export const SITE_NAME = OPERATOR.displayName;
 export const SITE_URL = "https://www.choosetools.com";
 
 export type Category = "pdf" | "image" | "text";
@@ -71,7 +73,7 @@ export const TOOLS: Tool[] = [
   { slug: "grayscale-pdf",      category: "pdf", subCategory: "optimize",  icon: "grayscale",   component: "GrayscalePdf" },
   { slug: "pdf-metadata",       category: "pdf", subCategory: "optimize",  icon: "info",      component: "PdfMetadata" },
 
-  { slug: "protect-pdf",        category: "pdf", subCategory: "security",  icon: "shield",    component: "ProtectPdf" },
+  { slug: "unlock-pdf",         category: "pdf", subCategory: "security",  icon: "shield",    component: "UnlockPdf" },
   { slug: "pdf-redaction",      category: "pdf", subCategory: "security",  icon: "redact",    component: "PdfRedaction" },
   { slug: "pdf-editor",         category: "pdf", subCategory: "security",  icon: "edit",      component: "PdfEditor" },
 

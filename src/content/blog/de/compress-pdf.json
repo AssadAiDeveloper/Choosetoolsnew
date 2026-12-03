@@ -2,7 +2,15 @@
   "slug": "compress-pdf",
   "title": "PDF kostenlos online komprimieren: Dateigröße reduzieren, ohne Qualität zu verlieren",
   "description": "Komprimieren Sie ein PDF kostenlos online mit ChooseTools. Verkleinern Sie die PDF-Dateigröße für E-Mail und Speicherung, während der Text gestochen scharf bleibt — direkt in Ihrem Browser, mit voller Privatsphäre und ohne Wasserzeichen.",
-  "keywords": ["pdf komprimieren", "pdf-größe reduzieren", "pdf kostenlos online komprimieren", "pdf-datei verkleinern", "pdf kleiner machen", "kleiner pdf-kompressor", "pdf ohne qualitätsverlust komprimieren"],
+  "keywords": [
+    "pdf komprimieren",
+    "pdf-größe reduzieren",
+    "pdf kostenlos online komprimieren",
+    "pdf-datei verkleinern",
+    "pdf kleiner machen",
+    "kleiner pdf-kompressor",
+    "pdf ohne qualitätsverlust komprimieren"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Komprimierung in einem vollständigen PDF-Workflow",
       "paragraphs": [
-        "Integrieren Sie die Komprimierung überall dort, wo die Größe zählt: nach dem [merge-pdf:Zusammenführen] mehrerer Dateien, vor dem [protect-pdf:Schützen] einer Datei für Kunden oder nach der [pdf-to-jpg:Bildkonvertierung], wenn Seiten aufquellen.",
+        "Integrieren Sie die Komprimierung überall dort, wo die Größe zählt: nach dem [merge-pdf:Zusammenführen] mehrerer Dateien, nach dem Entsperren einer passwortgeschützten Datei mit [unlock-pdf:PDF entsperren] oder nach der [pdf-to-jpg:Bildkonvertierung], wenn Seiten aufquellen.",
         "Erst komprimieren, dann versenden — das fertige Dokument bleibt ordentlich, schnell und professionell.",
         "Mit kostenloser, datenschutzorientierter Komprimierung, die jederzeit verfügbar ist, hören übergroße PDFs auf, ein Hindernis für die Erledigung der Arbeit zu sein.",
         "In Kombination mit dem Rest der Suite bleibt die Pipeline vom Bearbeiten bis zur Auslieferung lokal, vorhersehbar und kostenlos."

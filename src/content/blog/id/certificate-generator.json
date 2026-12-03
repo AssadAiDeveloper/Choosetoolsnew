@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Certificate Generator: Buat Sertifikat Kustom Online Gratis",
   "description": "Pembuat sertifikat gratis untuk membuat sertifikat penyelesaian, pencapaian, atau kehadiran yang indah dan personal, diekspor sebagai PDF. Privat, di browser Anda, tanpa pendaftaran.",
-  "keywords": ["pembuat sertifikat", "buat sertifikat online", "pembuat piagam", "sertifikat penyelesaian", "buat sertifikat gratis", "sertifikat penghargaan", "template sertifikat"],
+  "keywords": [
+    "pembuat sertifikat",
+    "buat sertifikat online",
+    "pembuat piagam",
+    "sertifikat penyelesaian",
+    "buat sertifikat gratis",
+    "sertifikat penghargaan",
+    "template sertifikat"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Sertifikat dalam Rangkaian Kantor",
       "paragraphs": [
-        "Arsipkan dengan [pdf-to-text:rekaman yang diekstrak], lindungi dengan [protect-pdf:enkripsi], dan kompres dengan [compress-pdf:kompresi] untuk email.",
+        "Arsipkan dengan [pdf-to-text:rekaman yang diekstrak], buka kunci sertifikat yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] jika perlu, dan kompres dengan [compress-pdf:kompresi] untuk email.",
         "Rangkaian lengkap gratis dan berbasis browser, menyelesaikan siklus sertifikat dari pembuatan hingga pengiriman.",
         "Dari momen pencapaian hingga catatan yang dibagikan, dengan bersih dan privat."
       ]

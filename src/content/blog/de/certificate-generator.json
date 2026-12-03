@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Zertifikatsgenerator: Individuelle Zertifikate Online Kostenlos Erstellen",
   "description": "Kostenloser Zertifikatsgenerator zum Erstellen schöner personalisierter Zertifikate für Abschluss, Leistung oder Teilnahme, als PDF exportiert. Privat, in deinem Browser, ohne Anmeldung.",
-  "keywords": ["Zertifikatsgenerator", "Zertifikat online erstellen", "Zertifikats-Maker", "Abschlusszertifikat", "Zertifikat kostenlos erstellen", "Auszeichnungszertifikat", "Zertifikatsvorlage"],
+  "keywords": [
+    "Zertifikatsgenerator",
+    "Zertifikat online erstellen",
+    "Zertifikats-Maker",
+    "Abschlusszertifikat",
+    "Zertifikat kostenlos erstellen",
+    "Auszeichnungszertifikat",
+    "Zertifikatsvorlage"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Zertifikate in der Office-Suite",
       "paragraphs": [
-        "Archiviere mit [pdf-to-text:extrahierten Datensätzen], schütze mit [protect-pdf:Verschlüsselung] und komprimiere mit [compress-pdf:Komprimierung] für E-Mails.",
+        "Archiviere mit [pdf-to-text:extrahierten Datensätzen], entsperre eine passwortgeschützte Urkunde bei Bedarf mit [unlock-pdf:PDF entsperren] und komprimiere mit [compress-pdf:Komprimierung] für E-Mails.",
         "Die gesamte Suite ist kostenlos und browserbasiert und vervollständigt den Zertifikats-Lebenszyklus von der Erstellung bis zur Zustellung.",
         "Vom Leistungsmoment zum geteilten Datensatz, sauber und privat."
       ]

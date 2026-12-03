@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Cómo Aplanar un PDF Online Gratis: Fija Ediciones, Formularios y Capas en Una Sola Capa",
   "description": "Aplana un PDF online gratis con ChooseTools. Fusiona anotaciones, campos de formulario y capas de transparencia en una sola capa simple para que fórmulas, campos y efectos se muestren de forma idéntica en todas partes.",
-  "keywords": ["aplanar pdf", "aplanar pdf online gratis", "aplanar formularios pdf", "fijar ediciones pdf", "aplanar transparencia pdf", "eliminar capas de pdf", "herramienta para aplanar pdf"],
+  "keywords": [
+    "aplanar pdf",
+    "aplanar pdf online gratis",
+    "aplanar formularios pdf",
+    "fijar ediciones pdf",
+    "aplanar transparencia pdf",
+    "eliminar capas de pdf",
+    "herramienta para aplanar pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Cuándo Aplanar Dentro de un Flujo de Trabajo PDF Mayor",
       "paragraphs": [
-        "Los flujos de trabajo típicos aplanan al final: completa un formulario, protégelo, luego aplana la versión final para un archivo bloqueado. Combina aquí con [protect-pdf:cifrado de PDF] para un archivo que sea tanto ineditable como controlado por acceso.",
+        "Los flujos de trabajo típicos aplanan al final: completa un formulario, aplana la versión final para un archivo estable y desbloquea una fuente protegida con contraseña con [unlock-pdf:Desbloquear PDF] cuando necesites volver a ella.",
         "Alternativamente, normaliza el documento primero con [rotate-pdf:rotación] y [delete-pdf-pages:limpieza de páginas], aplana al final, y comprime el artefacto terminado con [compress-pdf:compresión de PDF].",
         "El conjunto completo comparte el mismo modelo de privacidad sin subida, permitiéndote encadenar pasos con confianza de principio a fin.",
         "Cada herramienta subsiguiente trabaja sobre el archivo que ya está local, por lo que una cadena larga aún mueve cero bytes a través de la red."

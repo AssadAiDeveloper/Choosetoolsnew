@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "Buka Kunci PDF Online Gratis: Hapus Kata Sandi PDF",
+  "description": "Hapus kata sandi PDF gratis online dengan ChooseTools: masukkan kata sandi yang Anda tahu, buka kunci berkas secara lokal di browser dan unduh salinan yang bisa dipakai tanpa mengunggahnya.",
+  "keywords": [
+    "buka kunci pdf",
+    "hapus kata sandi pdf",
+    "menghapus kata sandi dari pdf",
+    "buka kunci pdf online gratis",
+    "buka pdf yang dilindungi kata sandi",
+    "dekripsi pdf online",
+    "pdf tanpa kata sandi"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Mengapa PDF perlu dibuka kuncinya",
+      "paragraphs": [
+        "Laporan bank, kontrak yang ditandatangani dan arsip laporan sering kali datang dengan kata sandi. [unlock-pdf:Buka Kunci PDF] menghilangkan hambatan itu bila Anda mengetahui kata sandinya, sehingga dokumen bisa dibaca, dicetak atau disunting kembali.",
+        "Alat ini tidak menembus keamanan: Anda harus memasukkan kata sandi pengguna yang sudah ada. Alat ini hanya membuka berkas secara lokal dan memberi Anda salinan tanpa perlindungan untuk dikerjakan."
+      ]
+    },
+    {
+      "heading": "Cara menghapus kata sandi PDF",
+      "paragraphs": [
+        "Buka alatnya, pilih PDF Anda dan masukkan kata sandi yang sudah Anda ketahui.",
+        "Berkas didekripsi di browser dan setiap halaman dirender menjadi PDF yang bersih dan terbuka, siap diunduh. Karena salinan yang terbuka dibuat dari gambar halaman, teks yang bisa dipilih dan kolom formulir tidak dipertahankan—simpan berkas asli jika Anda perlu menyunting teks."
+      ]
+    },
+    {
+      "heading": "Yang Anda butuhkan sebelum mulai",
+      "paragraphs": [
+        "Anda memerlukan kata sandi pengguna yang benar. Pembatasan pemilik kadang mengizinkan pembukaan tanpa kata sandi, tetapi berkas yang terkunci tetap memerlukan kredensial yang dibagikan pengirim.",
+        "Jika kata sandi hilang, alat ini tidak dapat menebak atau memulihkannya; minta kata sandi atau berkas asli tanpa perlindungan kepada pengirim. Untuk frasa baru yang ingin dibagikan, [password-generator:pembuat kata sandi] menghasilkan kunci acak yang kuat dalam sekejap."
+      ]
+    },
+    {
+      "heading": "Privasi pembukaan kunci secara lokal",
+      "paragraphs": [
+        "Mengirim dokumen rahasia ke layanan jarak jauh hanya untuk menghapus kata sandi bertentangan dengan tujuan menjaga privasi.",
+        "Di sini dekripsi berjalan di perangkat Anda: tanpa akun, tanpa unggahan, tanpa tanda air, dan perilaku yang sama di Windows, macOS, Linux serta browser seluler. Tutup tab dan tidak ada data dokumen Anda yang tersimpan di server kami."
+      ]
+    },
+    {
+      "heading": "Kapan pembukaan kunci cocok dengan alur kerja",
+      "paragraphs": [
+        "Gabungan berkas yang dilindungi kata sandi dapat dibuka kembali dengan [unlock-pdf:Buka Kunci PDF] sebelum [pdf-editor:menyuntingnya] atau menghapus detail sensitif dengan [pdf-redaction:penghitaman]. Setelah itu bersihkan berkas dengan [pdf-metadata:membersihkan metadata] atau perkecil dengan [compress-pdf:kompresi] untuk email.",
+        "Salinan yang terbuka mempertahankan tata letak dan tampilan halaman, sehingga mudah dicetak, dibagikan atau diarsipkan."
+      ]
+    },
+    {
+      "heading": "Simpan hanya salinan yang Anda perlukan",
+      "paragraphs": [
+        "PDF yang terbuka lebih mudah dikerjakan, tetapi juga lebih mudah diteruskan. Simpan dengan hati-hati dan hapus salinan lama bila sudah tidak diperlukan.",
+        "Bagikan dokumen sensitif melalui kanal yang berbeda dari kanal kata sandi atau kredensial, dan simpan berkas asli yang dilindungi sebagai catatan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Apakah saya memerlukan kata sandi PDF?",
+      "a": "Ya. Masukkan kata sandi pengguna yang ada untuk mendekripsi berkas; alat ini tidak menembus atau menebak kata sandi."
+    },
+    {
+      "q": "Apakah salinan yang terbuka mempertahankan teks yang bisa dipilih?",
+      "a": "Tidak. Salinan itu dibuat dari gambar halaman, jadi teks dan kolom formulir tidak bisa dipilih. Simpan berkas asli jika Anda perlu menyunting teks."
+    },
+    {
+      "q": "Apakah berkas saya diunggah?",
+      "a": "Tidak. Dekripsi dan rendering terjadi secara lokal di browser Anda; berkas dan kata sandi tidak pernah meninggalkan perangkat."
+    },
+    {
+      "q": "Apakah pembukaan kunci gratis?",
+      "a": "Ya. Tanpa akun, tanda air atau unggahan—alat ini berjalan di browser modern apa pun, di desktop maupun seluler."
+    },
+    {
+      "q": "Bisakah saya membuka PDF jika kata sandinya terlupa?",
+      "a": "Tidak. Pemulihan kata sandi tidak mungkin di sini; minta kata sandi atau salinan tanpa perlindungan kepada pengirim dokumen."
+    }
+  ]
+}

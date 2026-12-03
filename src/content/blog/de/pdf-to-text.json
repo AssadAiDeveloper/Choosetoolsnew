@@ -2,7 +2,15 @@
   "slug": "pdf-to-text",
   "title": "So extrahieren Sie online kostenlos Text aus PDF: PDF in bearbeitbaren Text umwandeln",
   "description": "Extrahieren Sie online kostenlos Text aus einem PDF mit ChooseTools. Verwandeln Sie PDF-Seiten direkt in Ihrem Browser in einfachen, bearbeitbaren Text – mit OCR-fähiger Unterstützung und vollständiger Privatsphäre.",
-  "keywords": ["PDF zu Text", "Text online kostenlos aus PDF extrahieren", "PDF in Text umwandeln", "PDF-Text extrahieren", "Text aus PDF kopieren", "PDF zu TXT Konverter", "Text aus gescanntem PDF extrahieren"],
+  "keywords": [
+    "PDF zu Text",
+    "Text online kostenlos aus PDF extrahieren",
+    "PDF in Text umwandeln",
+    "PDF-Text extrahieren",
+    "Text aus PDF kopieren",
+    "PDF zu TXT Konverter",
+    "Text aus gescanntem PDF extrahieren"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Von Textextraktion zurück zu PDF: ein geschlossener Kreislauf",
       "paragraphs": [
-        "Nach dem Extrahieren und Bearbeiten erstellen Sie mit Werkzeugen aus der gesamten Suite ein aktualisiertes PDF neu und [merge-pdf:fügen], [protect-pdf:schützen] und [compress-pdf:komprimieren] das Endprodukt.",
+        "Nach dem Extrahieren und Bearbeiten erstellen Sie mit Werkzeugen aus der gesamten Suite ein aktualisiertes PDF neu und [merge-pdf:fügen] und [compress-pdf:komprimieren] das Endprodukt; nutzen Sie [unlock-pdf:PDF entsperren], wenn Sie eine geschützte Quelle erneut öffnen müssen.",
         "Kostenlose Textextraktion plus kostenloses Dokumentenerstellen gibt Ihnen eine komplett lokale Büro-Pipeline.",
         "Die Quintessenz: PDFs hören auf, Käfige für Ihren Text zu sein – mit einem kostenlosen In-Browser-Extraktor sind Ihre Wörter immer wiederverwendbar.",
         "Jede Phase bleibt auf Ihrer Maschine, sodass der gesamte Kreislauf von gesperrtem PDF zu aufgefrischtem Dokument privat, schnell und völlig kostenlos bleibt."

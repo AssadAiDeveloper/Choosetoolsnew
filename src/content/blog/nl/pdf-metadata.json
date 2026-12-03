@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "Hoe PDF-Metadata Gratis Online Bewerken: Bekijk en Wijzig PDF-Eigenschappen",
   "description": "Bewerk PDF-metadata gratis online met ChooseTools. Bekijk, bewerk en reinig documenteigenschappen zoals titel, auteur en verborgen gegevens, direct in je browser met totale privacy.",
-  "keywords": ["pdf metadata", "pdf metadata online bewerken", "pdf eigenschappen bekijken", "metadata verwijderen uit pdf", "pdf titel auteur wijzigen", "pdf metadata editor gratis", "pdf metadata reinigen"],
+  "keywords": [
+    "pdf metadata",
+    "pdf metadata online bewerken",
+    "pdf eigenschappen bekijken",
+    "metadata verwijderen uit pdf",
+    "pdf titel auteur wijzigen",
+    "pdf metadata editor gratis",
+    "pdf metadata reinigen"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -26,7 +34,7 @@
       "paragraphs": [
         "Geproduceerd in bedrijfssoftware bevatten PDF's vaak namen van makers, organisaties, serverpaden en bewerkingsgeschiedenis die je liever niet deelt.",
         "Metadata reinigen is een erkende privacy-stap voordat je bestanden extern deelt; het tool laat je die velden wissen of vervangen met een paar toetsaanslagen.",
-        "Gecombineerd met [pdf-redaction:bewerken] van zichtbare vertrouwelijke tekst, voltooit metadata reinigen een zorgvuldige voorlevering beoordeling."
+        "Gecombineerd met [pdf-redaction:zwart maken] van zichtbare vertrouwelijke tekst, voltooit metadata reinigen een zorgvuldige voorlevering beoordeling."
       ]
     },
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadata als Onderdeel van Je Aflakchecklijst",
       "paragraphs": [
-        "Een professionele overdracht is vaak: [compress-pdf:comprimeren], [watermark-pdf:merkteken markeren], metadata invullen, beveiligen met [protect-pdf:encryptie].",
+        "Een professionele overdracht is vaak: [compress-pdf:comprimeren], [watermark-pdf:merkteken markeren], metadata invullen en een beveiligd bestand ontgrendelen met [unlock-pdf:PDF ontgrendelen] als u het wilt herzien.",
         "Elke stap draait gratis en privé in de browser, en geeft teams een complete finalisatiestraat.",
         "Van onzichtbaar tot onberispelijk — metadata controle is nu een klus van één minuut."
       ]

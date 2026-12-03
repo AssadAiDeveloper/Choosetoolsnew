@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Gerador de Certificados: Crie Certificados Personalizados Online Grátis",
   "description": "Gerador de certificados gratuito para criar certificados de conclusão, realização ou presença, bonitos e personalizados, exportados como PDF. Privado, no seu navegador, sem registo.",
-  "keywords": ["gerador de certificados", "criar certificado online", "criador de certificados", "certificado de conclusão", "criar certificado grátis", "certificado de prémio", "modelo de certificado"],
+  "keywords": [
+    "gerador de certificados",
+    "criar certificado online",
+    "criador de certificados",
+    "certificado de conclusão",
+    "criar certificado grátis",
+    "certificado de prémio",
+    "modelo de certificado"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Certificados no Conjunto de Ferramentas de Escritório",
       "paragraphs": [
-        "Arquive com [pdf-to-text:registos extraídos], proteja com [protect-pdf:encriptação] e comprima com [compress-pdf:compressão] para e-mail.",
+        "Arquive com [pdf-to-text:registos extraídos], desbloqueie um certificado protegido por palavra-passe com [unlock-pdf:Desbloquear PDF] se necessário e comprima com [compress-pdf:compressão] para e-mail.",
         "O conjunto completo é gratuito e baseado no navegador, completando o ciclo de vida do certificado, da criação à entrega.",
         "Do momento da realização ao registo partilhado, de forma limpa e privada."
       ]

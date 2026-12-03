@@ -164,13 +164,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## ar (206 pages)
 
-- descriptions < 70 chars: **102**
+- descriptions < 70 chars: **101**
 - descriptions > 160 chars: **22**
 - titles > 60 chars: **98**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (102)
+### Descriptions shorter than 70 chars (101)
 - `/ar/pdf` (67) دمج وتقسيم وتدوير وضغط وتحويل ملفات PDF — بخصوصية تامة داخل متصفحك.
 - `/ar/image` (53) اضغط وغيّر حجم وحوّل صيغ الصور دون رفعها إلى أي مكان.
 - `/ar/text` (47) عدّادات ومحوّلات ومولّدات تعمل حتى بدون إنترنت.
@@ -211,7 +211,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/ar/text/uuid-generator` (49) ولّد معرّفات UUID عشوائية (الإصدار 4) دفعة واحدة.
 - `/ar/text/hash-generator` (51) احسب بصمات SHA-1 وSHA-256 وSHA-384 وSHA-512 للنصوص.
 - `/ar/text/remove-duplicate-lines` (55) احذف الأسطر المتكررة من أي قائمة مع الحفاظ على الترتيب.
-- …and 62 more
+- …and 61 more
 
 ### Descriptions longer than 160 chars (22)
 - `/ar/blog/compress-image` (164)
@@ -339,13 +339,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## de (206 pages)
 
-- descriptions < 70 chars: **75**
+- descriptions < 70 chars: **74**
 - descriptions > 160 chars: **91**
 - titles > 60 chars: **101**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (75)
+### Descriptions shorter than 70 chars (74)
 - `/de/pdf/merge-pdf` (67) Führen Sie mehrere PDF-Dateien in einem Dokument zusammen – online.
 - `/de/pdf/split-pdf` (65) Einen Seitenbereich aus einer PDF in eine neue Datei extrahieren.
 - `/de/pdf/rotate-pdf` (52) Alle Seiten einer PDF um 90°, 180° oder 270° drehen.
@@ -386,7 +386,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/de/image/webp-to-jpg` (65) WebP-Bilder in das universell kompatible JPG-Format konvertieren.
 - `/de/image/jpg-to-webp` (59) JPG-/PNG-Bilder in das moderne, kleinere WebP konvertieren.
 - `/de/image/add-text-to-image` (63) Text auf ein Foto schreiben — Arabisch vollständig unterstützt.
-- …and 35 more
+- …and 34 more
 
 ### Descriptions longer than 160 chars (91)
 - `/de/` (169)
@@ -586,13 +586,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## es (206 pages)
 
-- descriptions < 70 chars: **87**
+- descriptions < 70 chars: **86**
 - descriptions > 160 chars: **89**
 - titles > 60 chars: **101**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (87)
+### Descriptions shorter than 70 chars (86)
 - `/es/arabic` (66) Herramientas creadas específicamente para texto y fechas en árabe.
 - `/es/pdf/merge-pdf` (59) Combina varios archivos PDF en uno, en el orden que elijas.
 - `/es/pdf/split-pdf` (57) Extrae un rango de páginas de un PDF en un archivo nuevo.
@@ -633,7 +633,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/es/text/csv-json` (61) Convierte entre datos CSV y arrays JSON en ambas direcciones.
 - `/es/text/tafqit` (69) Convierte cifras en palabras árabes escritas para facturas y cheques.
 - `/es/pdf/extract-pdf-pages` (63) Extrae páginas o rangos concretos de un PDF a un archivo nuevo.
-- …and 47 more
+- …and 46 more
 
 ### Descriptions longer than 160 chars (89)
 - `/es/blog/add-text-to-image` (186)
@@ -831,13 +831,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## fr (206 pages)
 
-- descriptions < 70 chars: **62**
+- descriptions < 70 chars: **61**
 - descriptions > 160 chars: **99**
 - titles > 60 chars: **101**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (62)
+### Descriptions shorter than 70 chars (61)
 - `/fr/pdf/split-pdf` (61) Extrayez une plage de pages d'un PDF vers un nouveau fichier.
 - `/fr/pdf/rotate-pdf` (62) Faites pivoter toutes les pages d'un PDF de 90°, 180° ou 270°.
 - `/fr/pdf/delete-pdf-pages` (46) Supprimez des pages précises d'un fichier PDF.
@@ -878,7 +878,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/fr/text/random-number` (64) Générez de vrais nombres aléatoires dans n'importe quelle plage.
 - `/fr/text/color-converter` (58) Convertissez des couleurs entre HEX, RGB et HSL en direct.
 - `/fr/text/css-minifier` (64) Compressez le CSS en supprimant les commentaires et les espaces.
-- …and 22 more
+- …and 21 more
 
 ### Descriptions longer than 160 chars (99)
 - `/fr/` (190)
@@ -1086,13 +1086,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## hi (206 pages)
 
-- descriptions < 70 chars: **93**
+- descriptions < 70 chars: **92**
 - descriptions > 160 chars: **67**
 - titles > 60 chars: **99**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (93)
+### Descriptions shorter than 70 chars (92)
 - `/hi/text` (62) काउंटर, कन्वर्टर, जनरेटर और फ़ॉर्मैटर जो ऑफ़लाइन काम करते हैं।
 - `/hi/pdf/merge-pdf` (44) कई PDF फ़ाइलों को एक साथ मर्ज करें — ऑनलाइन।
 - `/hi/pdf/split-pdf` (52) PDF से पृष्ठों की एक श्रेणी को नई फ़ाइल में निकालें।
@@ -1133,7 +1133,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/hi/text/markdown-to-html` (52) मार्कडाउन सिंटैक्स को स्वच्छ HTML मार्कअप में बदलें।
 - `/hi/text/csv-json` (51) CSV डेटा और JSON ऐरे के बीच दोनों दिशाओं में बदलें।
 - `/hi/text/tafqit` (64) चालानों और चेकों के लिए संख्याओं को लिखित अरबी शब्दों में बदलें।
-- …and 53 more
+- …and 52 more
 
 ### Descriptions longer than 160 chars (67)
 - `/hi/` (167)
@@ -1307,13 +1307,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## id (206 pages)
 
-- descriptions < 70 chars: **86**
+- descriptions < 70 chars: **85**
 - descriptions > 160 chars: **85**
 - titles > 60 chars: **100**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (86)
+### Descriptions shorter than 70 chars (85)
 - `/id/pdf/rotate-pdf` (53) Putar semua halaman PDF sebesar 90°, 180°, atau 270°.
 - `/id/pdf/delete-pdf-pages` (46) Hapus halaman tertentu dari sebuah berkas PDF.
 - `/id/pdf/jpg-to-pdf` (56) Konversi gambar JPG menjadi satu file PDF secara online.
@@ -1354,7 +1354,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/id/pdf/pdf-to-text` (55) Ekstrak teks dari file PDF dan ubah menjadi teks biasa.
 - `/id/pdf/pdf-to-excel` (51) Ubah tabel di dalam PDF menjadi lembar kerja Excel.
 - `/id/pdf/pdf-to-word` (53) Ubah PDF Anda menjadi dokumen Word yang dapat diedit.
-- …and 46 more
+- …and 45 more
 
 ### Descriptions longer than 160 chars (85)
 - `/id/` (161)
@@ -1547,13 +1547,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## nl (206 pages)
 
-- descriptions < 70 chars: **75**
+- descriptions < 70 chars: **74**
 - descriptions > 160 chars: **82**
 - titles > 60 chars: **101**
-- duplicate titles: **1**
+- duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (75)
+### Descriptions shorter than 70 chars (74)
 - `/nl/text` (66) Tellers, converters, generatoren en formatters die offline werken.
 - `/nl/pdf/merge-pdf` (59) Voeg meerdere PDF-bestanden samen tot één document, online.
 - `/nl/pdf/split-pdf` (66) Haal een paginabereik uit een PDF en bewaar dit als nieuw bestand.
@@ -1594,7 +1594,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/nl/image/jpg-to-webp` (58) Converteer JPG/PNG-afbeeldingen naar modern, kleiner WebP.
 - `/nl/image/add-text-to-image` (58) Schrijf tekst op een foto — Arabisch volledig ondersteund.
 - `/nl/image/pixelate-image` (55) Pas een retro-pixelblokeffect toe of censureer details.
-- …and 35 more
+- …and 34 more
 
 ### Descriptions longer than 160 chars (82)
 - `/nl/` (163)
@@ -1783,18 +1783,15 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/nl/blog/word-counter` (81) Woordenteller Tool: Woorden, Tekens en Dichtheid in Realtime Tellen — ChooseTools
 - `/nl/blog/zakat-calculator` (61) Zakatcalculator: bereken gratis online uw zakat — ChooseTools
 
-### Duplicate titles (1)
-- (2×) Afbeelding verkleinen — ChooseTools
-
 ## pt (206 pages)
 
-- descriptions < 70 chars: **78**
+- descriptions < 70 chars: **77**
 - descriptions > 160 chars: **93**
 - titles > 60 chars: **101**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (78)
+### Descriptions shorter than 70 chars (77)
 - `/pt/pdf/merge-pdf` (55) Junte vários ficheiros PDF num único documento, online.
 - `/pt/pdf/split-pdf` (64) Extraia um intervalo de páginas de um PDF para um novo ficheiro.
 - `/pt/pdf/rotate-pdf` (53) Rode todas as páginas de um PDF em 90°, 180° ou 270°.
@@ -1835,7 +1832,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/pt/pdf/grayscale-pdf` (44) Converta um PDF a cores para preto e branco.
 - `/pt/image/flip-image` (48) Espelhe uma imagem na horizontal ou na vertical.
 - `/pt/image/png-to-jpg` (62) Converta imagens PNG em JPG com fundo branco de preenchimento.
-- …and 38 more
+- …and 37 more
 
 ### Descriptions longer than 160 chars (93)
 - `/pt/blog/add-text-to-image` (198)
@@ -2037,13 +2034,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## ru (206 pages)
 
-- descriptions < 70 chars: **80**
+- descriptions < 70 chars: **79**
 - descriptions > 160 chars: **90**
 - titles > 60 chars: **102**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (80)
+### Descriptions shorter than 70 chars (79)
 - `/ru/text` (69) Счётчики, конвертеры, генераторы и форматировщики, работающие офлайн.
 - `/ru/pdf/merge-pdf` (57) Объедините несколько PDF-файлов в один документ — онлайн.
 - `/ru/pdf/split-pdf` (47) Извлеките диапазон страниц из PDF в новый файл.
@@ -2084,7 +2081,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/ru/pdf/pdf-to-word` (45) Превратите PDF в редактируемый документ Word.
 - `/ru/pdf/png-to-pdf` (60) Объединяйте одно или несколько изображений PNG в единый PDF.
 - `/ru/pdf/grayscale-pdf` (39) Преобразуйте цветной PDF в чёрно-белый.
-- …and 40 more
+- …and 39 more
 
 ### Descriptions longer than 160 chars (90)
 - `/ru/` (166)
@@ -2284,13 +2281,13 @@ English descriptions were enriched in this pass; other locales are reported only
 
 ## tr (206 pages)
 
-- descriptions < 70 chars: **77**
+- descriptions < 70 chars: **76**
 - descriptions > 160 chars: **72**
 - titles > 60 chars: **101**
 - duplicate titles: **0**
 - titles identical to English: **0**
 
-### Descriptions shorter than 70 chars (77)
+### Descriptions shorter than 70 chars (76)
 - `/tr/pdf/split-pdf` (65) Bir PDF'ten belirli bir sayfa aralığını yeni bir dosyaya çıkarın.
 - `/tr/pdf/rotate-pdf` (56) Bir PDF'in tüm sayfalarını 90°, 180° veya 270° döndürün.
 - `/tr/pdf/delete-pdf-pages` (47) Bir PDF dosyasından belirli sayfaları kaldırın.
@@ -2331,7 +2328,7 @@ English descriptions were enriched in this pass; other locales are reported only
 - `/tr/image/png-to-jpg` (62) PNG görsellerini beyaz arka plan dolgusuyla JPG'ye dönüştürün.
 - `/tr/image/webp-to-jpg` (59) WebP görsellerini evrensel olarak uyumlu JPG'ye dönüştürün.
 - `/tr/image/jpg-to-webp` (59) JPG/PNG görsellerini modern, daha küçük WebP'ye dönüştürün.
-- …and 37 more
+- …and 36 more
 
 ### Descriptions longer than 160 chars (72)
 - `/tr/blog/add-text-to-image` (177)
@@ -2515,13 +2512,13 @@ English descriptions were enriched in this pass; other locales are reported only
 | Locale | Pages | Desc<70 | Desc>160 | Title>60 | Dup titles | =English |
 | --- | --- | --- | --- | --- | --- | --- |
 | en | 206 | 0 | 50 | 98 | 0 | 0 |
-| ar | 206 | 102 | 22 | 98 | 0 | 0 |
-| de | 206 | 75 | 91 | 101 | 0 | 0 |
-| es | 206 | 87 | 89 | 101 | 0 | 0 |
-| fr | 206 | 62 | 99 | 101 | 0 | 0 |
-| hi | 206 | 93 | 67 | 99 | 0 | 0 |
-| id | 206 | 86 | 85 | 100 | 0 | 0 |
-| nl | 206 | 75 | 82 | 101 | 1 | 0 |
-| pt | 206 | 78 | 93 | 101 | 0 | 0 |
-| ru | 206 | 80 | 90 | 102 | 0 | 0 |
-| tr | 206 | 77 | 72 | 101 | 0 | 0 |
+| ar | 206 | 101 | 22 | 98 | 0 | 0 |
+| de | 206 | 74 | 91 | 101 | 0 | 0 |
+| es | 206 | 86 | 89 | 101 | 0 | 0 |
+| fr | 206 | 61 | 99 | 101 | 0 | 0 |
+| hi | 206 | 92 | 67 | 99 | 0 | 0 |
+| id | 206 | 85 | 85 | 100 | 0 | 0 |
+| nl | 206 | 74 | 82 | 101 | 0 | 0 |
+| pt | 206 | 77 | 93 | 101 | 0 | 0 |
+| ru | 206 | 79 | 90 | 102 | 0 | 0 |
+| tr | 206 | 76 | 72 | 101 | 0 | 0 |

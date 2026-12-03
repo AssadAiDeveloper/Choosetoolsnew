@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "PDF-Seiten kostenlos online aufteilen: Seiten aus einem PDF extrahieren, ohne es hochzuladen",
   "description": "Teilen Sie PDF-Seiten kostenlos online mit ChooseTools. Teilen Sie eine große PDF-Datei in mehrere kleinere Dateien, extrahieren Sie einzelne Seiten oder Seitenbereiche — direkt in Ihrem Browser mit vollständiger Privatsphäre.",
-  "keywords": ["pdf kostenlos online aufteilen", "pdf in seiten teilen", "seiten aus pdf extrahieren", "pdf-datei aufteilen", "pdf-seiten trennen", "pdf-splitter-tool", "pdf ohne hochladen aufteilen"],
+  "keywords": [
+    "pdf kostenlos online aufteilen",
+    "pdf in seiten teilen",
+    "seiten aus pdf extrahieren",
+    "pdf-datei aufteilen",
+    "pdf-seiten trennen",
+    "pdf-splitter-tool",
+    "pdf ohne hochladen aufteilen"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Häufige Fragen zum Aufteilen von PDFs",
       "paragraphs": [
-        "Kann ich ein PDF ohne Softwareinstallation aufteilen? Ja — alles läuft im Browser, sodass nie eine Installation erforderlich ist. Verschlechtert das Aufteilen die Druckqualität? Nein; extrahierte Seiten behalten ihre ursprünglichen Vektoren, eingebetteten Schriften und ihre Auflösung. Welche Formate kann ich aufteilen? Jedes PDF, einschließlich gescannter und passwortgeschützter Dateien, sobald das Passwort mit [protect-pdf:PDF-Sicherheits]-Tools entfernt wurde. Gibt es eine Seitenbegrenzung? Es gibt keine künstliche Obergrenze; die einzige Grenze ist der Arbeitsspeicher Ihres Geräts.",
+        "Kann ich ein PDF ohne Softwareinstallation aufteilen? Ja — alles läuft im Browser, sodass nie eine Installation erforderlich ist. Verschlechtert das Aufteilen die Druckqualität? Nein; extrahierte Seiten behalten ihre ursprünglichen Vektoren, eingebetteten Schriften und ihre Auflösung. Welche Formate kann ich aufteilen? Jedes PDF, einschließlich gescannter und passwortgeschützter Dateien, sobald das Passwort mit [unlock-pdf:PDF entsperren] entfernt wurde. Gibt es eine Seitenbegrenzung? Es gibt keine künstliche Obergrenze; die einzige Grenze ist der Arbeitsspeicher Ihres Geräts.",
         "Brauche ich ein Konto? Überhaupt keine Registrierung nötig, und ein Konto bedeutet auch keine Cookies, die Ihre Dokumente verfolgen. Was, wenn meine Datei sehr groß ist? Die lokale Verarbeitung bewältigt selbst extrem große PDFs schneller als jeder Cloud-Dienst, weil Sie die Upload- und Download-Schritte vollständig überspringen."
       ]
     }

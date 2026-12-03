@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Factuurgenerator: Maak Gratis Professionele Facturen Online",
   "description": "Gratis factuurgenerator om professionele facturen te maken met regels, belasting en totalen, downloadbaar als PDF, direct in je browser. Geen aanmelding, geen uploads, volledig privé.",
-  "keywords": ["factuurgenerator", "gratis factuur online maken", "factuur maker", "gratis factuursjabloon", "factuur maken", "factuur generator pdf", "freelance factuur"],
+  "keywords": [
+    "factuurgenerator",
+    "gratis factuur online maken",
+    "factuur maker",
+    "gratis factuursjabloon",
+    "factuur maken",
+    "factuur generator pdf",
+    "freelance factuur"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Factuurwerk Binnen de Documentsuite",
       "paragraphs": [
-        "Exporteer, en dan [compress-pdf:comprimeren] voor e-mail, [protect-pdf:versleutelen] voor vertrouwelijkheid, of [pdf-to-text:tekst extraheren] voor de boekhouding.",
+        "Exporteer, en dan [compress-pdf:comprimeren] voor e-mail, ontgrendel een beveiligde factuur met [unlock-pdf:PDF ontgrendelen] wanneer u die wilt bewerken, of [pdf-to-text:tekst extraheren] voor de boekhouding.",
         "De volledige suite is gratis en browsergebaseerd, en bestrijkt de gehele facturerings- en archiveringscyclus.",
         "Van geleverd werk tot betaalde factuur, soepel en privé."
       ]

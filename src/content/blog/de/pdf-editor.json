@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "PDF online kostenlos bearbeiten: Text, Bilder und Layout im Browser ändern",
   "description": "Bearbeiten Sie eine PDF online kostenlos mit ChooseTools. Ändern Sie Text, ersetzen Sie Bilder und passen Sie das Layout in Ihrem Browser an — mit Live-Vorschau und vollständiger Privatsphäre. Ohne Installation, ohne Upload, ohne Wasserzeichen.",
-  "keywords": ["pdf bearbeiten", "pdf online kostenlos bearbeiten", "text in pdf bearbeiten", "pdf editor kostenlos", "pdf dokument ändern", "pdf ohne upload bearbeiten", "pdf inhalt ändern"],
+  "keywords": [
+    "pdf bearbeiten",
+    "pdf online kostenlos bearbeiten",
+    "text in pdf bearbeiten",
+    "pdf editor kostenlos",
+    "pdf dokument ändern",
+    "pdf ohne upload bearbeiten",
+    "pdf inhalt ändern"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "Bearbeiten als Teil des finalen Feinschliffs",
       "paragraphs": [
-        "Der übliche letzte Durchgang kombiniert Bearbeitungen mit [compress-pdf:Komprimierung], [watermark-pdf:Wasserzeichen] und [protect-pdf:Verschlüsselung] vor dem Versand.",
+        "Der übliche letzte Durchgang kombiniert Textkorrekturen mit [compress-pdf:Komprimierung] und [watermark-pdf:Wasserzeichen]; ist die Quelle passwortgeschützt, öffnen Sie sie vor dem Versand mit [unlock-pdf:PDF entsperren].",
         "Eine Ein-Seiten-Korrektur kostet nicht länger das Öffnen einer ganzen Desktop-Suite.",
         "Kostenloses browserbasiertes Bearbeiten schließt die Lücke zwischen „fast fertig“ und „gesendet“."
       ]

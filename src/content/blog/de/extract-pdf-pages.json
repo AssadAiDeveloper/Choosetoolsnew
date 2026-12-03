@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Seiten kostenlos online aus einem PDF extrahieren: Einen Seitenbereich als neues PDF speichern",
   "description": "Extrahieren Sie Seiten kostenlos online aus einem PDF mit ChooseTools. Ziehen Sie einzelne Seiten oder Bereiche aus einem beliebigen Dokument heraus und speichern Sie sie als neues PDF, ohne ein einziges Byte hochzuladen.",
-  "keywords": ["seiten aus pdf extrahieren", "seite kostenlos online aus pdf extrahieren", "pdf-seiten speichern", "seiten aus pdf herausziehen", "pdf-seiten in neue datei extrahieren", "pdf-seiten-extraktor", "einen seitenbereich aus pdf extrahieren"],
+  "keywords": [
+    "seiten aus pdf extrahieren",
+    "seite kostenlos online aus pdf extrahieren",
+    "pdf-seiten speichern",
+    "seiten aus pdf herausziehen",
+    "pdf-seiten in neue datei extrahieren",
+    "pdf-seiten-extraktor",
+    "einen seitenbereich aus pdf extrahieren"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Einzelne Seiten extrahieren für Unterschriften, Cover und Nachweise",
       "paragraphs": [
         "Die Einzelseiten-Extraktion ist das Brot-und-Butter-Geschäft in Rechts- und Verwaltungsarbeit: eine Unterschriftenseite, eine Beglaubigung, eine Zertifikatsseite oder ein Barcode-Blatt aus einem längeren Dokument isolieren.",
-        "Diese Einseiten-PDFs sind ideale Kandidaten für geschützte Zustellung. Nach der Extraktion können Sie die Seite mit [protect-pdf:PDF-Verschlüsselung] sperren, sodass nur vorgesehene Empfänger das isolierte Zertifikat oder Formular lesen können.",
+        "Diese Einseiten-PDFs lassen sich nach der Extraktion bequem teilen. Ist die Ausgangsdatei passwortgeschützt, öffnen Sie sie zuerst mit [unlock-pdf:PDF entsperren], damit das isolierte Zertifikat oder Formular lesbar ist.",
         "Die extrahierte Seite sieht exakt so aus wie in der Quelle — gleiches Layout, gleiche Schriften —, weil es das ursprüngliche Seitenobjekt ist, das allein gespeichert wird, und kein Screenshot.",
         "Die isolierten Seiten lassen sich außerdem sauber auf einem einzelnen Blatt drucken, weshalb Verifikations- und Compliance-Teams sie so häufig anfordern."
       ]

@@ -2,7 +2,15 @@
   "slug": "compress-pdf",
   "title": "PDF'i Çevrimiçi Ücretsiz Sıkıştırma: Kalite Kaybı Olmadan PDF Boyutunu Azaltın",
   "description": "ChooseTools ile PDF'i çevrimiçi ücretsiz sıkıştırın. E-posta ve depolama için PDF dosya boyutunu metin net kalarak tarayıcınızda küçültün; tam gizlilik ve filigran yok.",
-  "keywords": ["pdf sıkıştırma", "pdf boyutunu küçültme", "pdf'i çevrimiçi ücretsiz sıkıştırma", "pdf dosyasını küçültme", "pdf'i daha küçük yapma", "küçük pdf sıkıştırıcı", "kalite kaybı olmadan pdf sıkıştırma"],
+  "keywords": [
+    "pdf sıkıştırma",
+    "pdf boyutunu küçültme",
+    "pdf'i çevrimiçi ücretsiz sıkıştırma",
+    "pdf dosyasını küçültme",
+    "pdf'i daha küçük yapma",
+    "küçük pdf sıkıştırıcı",
+    "kalite kaybı olmadan pdf sıkıştırma"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Tam Bir PDF İş Akışında Sıkıştırma",
       "paragraphs": [
-        "Sıkıştırmayı boyutun önemli olduğu her yere entegre edin: birkaç dosyayı [merge-pdf:birleştirdikten] sonra, müşteriler için bir dosyayı [protect-pdf:korumadan] önce veya sayfalar büyüyünce [pdf-to-jpg:görüntü dönüştürmenin] ardından.",
+        "Sıkıştırmayı boyutun önemli olduğu her yere entegre edin: birkaç dosyayı [merge-pdf:birleştirdikten] sonra, parola korumalı bir dosyayı [unlock-pdf:PDF kilidini aç] ile açtıktan sonra veya sayfalar büyüyünce [pdf-to-jpg:görüntü dönüştürmenin] ardından.",
         "Önce sıkıştırın, sonra gönderin — bitmiş belge derli toplu, hızlı ve profesyonel kalır.",
         "İstediğiniz zaman kullanılabilen ücretsiz, gizlilik öncelikli sıkıştırma ile aşırı büyük PDF'ler, işin tamamlanmasının önünde engel olmaktan çıkar.",
         "Paketin geri kalanıyla birleştiğinde, düzenlemeden teslimata kadar olan hat yerel, öngörülebilir ve ücretsiz kalır."

@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Letter Generator: Tulis Surat Profesional Online Gratis",
   "description": "Pembuat surat gratis untuk membuat surat formal dan profesional dengan struktur yang tepat, diekspor sebagai PDF. Privat, di browser Anda, tanpa pendaftaran, tanpa unggahan.",
-  "keywords": ["pembuat surat", "menulis surat formal", "surat profesional", "penulis surat online", "buat surat online gratis", "template surat formal", "pembuat surat"],
+  "keywords": [
+    "pembuat surat",
+    "menulis surat formal",
+    "surat profesional",
+    "penulis surat online",
+    "buat surat online gratis",
+    "template surat formal",
+    "pembuat surat"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Surat dalam Rangkaian Dokumen",
       "paragraphs": [
-        "Lampirkan [cv-builder:CV] untuk lamaran, [merge-pdf:gabungkan] halaman pendukung, dan [protect-pdf:enkripsi] korespondensi sensitif.",
+        "Lampirkan [cv-builder:CV] untuk lamaran, [merge-pdf:gabungkan] halaman pendukung, dan buka korespondensi yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] saat Anda perlu mengerjakannya.",
         "Rangkaian ini gratis dan berbasis browser, membentuk alur kerja dokumen yang lengkap.",
         "Dari halaman kosong hingga surat terkirim, dengan lancar dan privat."
       ]

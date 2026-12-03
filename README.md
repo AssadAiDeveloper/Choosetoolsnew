@@ -44,7 +44,7 @@ messages/{lang}.json           all UI text, tool copy, FAQs, legal pages (11 fil
 1. Set the real domain in `src/lib/tools.ts` → `SITE_URL`
 2. Update the contact email in `messages/{lang}.json` → `pages.contact`
 3. Set the donation URL in `src/lib/donate.ts` → `SUPPORT_URL` (Stripe link)
-4. Replace `public/ads.txt` with your AdSense publisher line
+4. Do not add analytics or ad scripts without consent gating and a matching privacy-policy update
 5. Swap the logo if desired: edit `src/components/Logo.tsx` (self-contained)
 
-© hoursmedia
+© ChooseTools

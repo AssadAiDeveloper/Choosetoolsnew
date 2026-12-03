@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "How to Organize PDF Pages Online Free: Sort, Rotate and Clean a PDF in One Tool",
   "description": "Organize PDF pages online free with ChooseTools. Sort, rotate, delete and rearrange pages from one dashboard-like tool, all in your browser with total privacy.",
-  "keywords": ["organize pdf pages", "organize pdf online free", "manage pdf pages", "sort pdf pages online", "pdf page manager", "organize pdf file", "rearrange and delete pdf pages"],
+  "keywords": [
+    "organize pdf pages",
+    "organize pdf online free",
+    "manage pdf pages",
+    "sort pdf pages online",
+    "pdf page manager",
+    "organize pdf file",
+    "rearrange and delete pdf pages"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Build the Final Product: From Organized Pages to Delivered File",
       "paragraphs": [
-        "Once pages are in place, you own the final assembly step. Merge additional material with [merge-pdf:Merge PDF], secure the result with [protect-pdf:Remove PDF Password], and strip embedded private data with [pdf-metadata:clean metadata].",
+        "Once pages are in place, you own the final assembly step. Merge additional material with [merge-pdf:Merge PDF], unlock a password-protected source with [unlock-pdf:Unlock PDF] if you need to revise it, and strip embedded private data with [pdf-metadata:clean metadata].",
         "Every stage of that pipeline runs locally too, preserving the privacy guarantee from start to finish.",
         "The takeaway: with free, in-browser page organization, turning an unruly stack of pages into a professional, share-ready PDF is now a minutes-long routine rather than a multi-tool chore.",
         "Whatever the document — tender, thesis, dossier or annual report — the organized result is ready to represent the work behind it."

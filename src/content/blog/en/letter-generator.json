@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Letter Generator: Write Professional Letters Online Free",
   "description": "Free letter generator to create formal and professional letters with proper structure, exported as PDF. Private, in your browser, no sign-up, no uploads.",
-  "keywords": ["letter generator", "write formal letter", "professional letter", "letter writer online", "create letter online free", "formal letter template", "letter maker"],
+  "keywords": [
+    "letter generator",
+    "write formal letter",
+    "professional letter",
+    "letter writer online",
+    "create letter online free",
+    "formal letter template",
+    "letter maker"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Letters Within the Document Suite",
       "paragraphs": [
-        "Attach a [cv-builder:CV] for applications, [merge-pdf:merge] supporting pages and [protect-pdf:encrypt] sensitive correspondence.",
+        "Attach a [cv-builder:CV] for applications, [merge-pdf:merge] supporting pages and open password-protected correspondence with [unlock-pdf:Unlock PDF] when you need to work on it.",
         "The suite is free and browser-native, forming a complete document workflow.",
         "From blank page to posted letter, smoothly and privately."
       ]

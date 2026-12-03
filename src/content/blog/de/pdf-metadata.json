@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "PDF-Metadaten kostenlos online bearbeiten: PDF-Eigenschaften anzeigen und ändern",
   "description": "Bearbeiten Sie PDF-Metadaten kostenlos online mit ChooseTools. Sehen Sie Dokumenteigenschaften wie Titel, Autor und versteckte Daten ein, bearbeiten und bereinigen Sie sie — direkt in Ihrem Browser mit totaler Privatsphäre.",
-  "keywords": ["pdf-metadaten", "pdf-metadaten online bearbeiten", "pdf-eigenschaften anzeigen", "metadaten aus pdf entfernen", "pdf titel autor ändern", "pdf-metadaten-editor kostenlos", "pdf-metadaten bereinigen"],
+  "keywords": [
+    "pdf-metadaten",
+    "pdf-metadaten online bearbeiten",
+    "pdf-eigenschaften anzeigen",
+    "metadaten aus pdf entfernen",
+    "pdf titel autor ändern",
+    "pdf-metadaten-editor kostenlos",
+    "pdf-metadaten bereinigen"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadaten als Teil Ihrer Final-Touch-Checkliste",
       "paragraphs": [
-        "Eine professionelle Übergabe sieht oft so aus: [compress-pdf:komprimieren], [watermark-pdf:Identität markieren], Metadaten ausfüllen, mit [protect-pdf:Verschlüsselung] schützen.",
+        "Eine professionelle Übergabe sieht oft so aus: [compress-pdf:komprimieren], [watermark-pdf:Identität markieren], Metadaten ausfüllen und eine passwortgeschützte Datei mit [unlock-pdf:PDF entsperren] öffnen, wenn Sie sie überarbeiten müssen.",
         "Jeder Schritt läuft kostenlos und privat im Browser und gibt den Teams eine vollständige Finalisierungs-Spur.",
         "Vom Unsichtbaren zum Makellosen — die Metadatenkontrolle ist jetzt eine Ein-Minuten-Aufgabe."
       ]

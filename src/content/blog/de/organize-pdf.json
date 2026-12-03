@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "PDF-Seiten kostenlos online organisieren: Sortieren, Drehen und Bereinigen in einem Tool",
   "description": "Organisieren Sie PDF-Seiten kostenlos online mit ChooseTools. Sortieren, drehen, löschen und neu ordnen Sie Seiten aus einem übersichtlichen Dashboard-Tool — alles in Ihrem Browser mit totaler Privatsphäre.",
-  "keywords": ["pdf-seiten organisieren", "pdf online kostenlos organisieren", "pdf-seiten verwalten", "pdf-seiten online sortieren", "pdf-seiten-manager", "pdf-datei organisieren", "pdf-seiten neu ordnen und löschen"],
+  "keywords": [
+    "pdf-seiten organisieren",
+    "pdf online kostenlos organisieren",
+    "pdf-seiten verwalten",
+    "pdf-seiten online sortieren",
+    "pdf-seiten-manager",
+    "pdf-datei organisieren",
+    "pdf-seiten neu ordnen und löschen"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Das Endergebnis aufbauen: Von organisierten Seiten zur ausgelieferten Datei",
       "paragraphs": [
-        "Sobald die Seiten an ihrem Platz sind, gehört Ihnen der finale Zusammenbauschritt. Fügen Sie zusätzliches Material mit [merge-pdf:PDF zusammenfügen] hinzu, sichern Sie das Ergebnis mit [protect-pdf:PDF-Verschlüsselung] und entfernen Sie eingebettete private Daten mit [pdf-metadata:Metadaten bereinigen].",
+        "Sobald die Seiten an ihrem Platz sind, gehört Ihnen der finale Zusammenbauschritt. Fügen Sie zusätzliches Material mit [merge-pdf:PDF zusammenfügen] hinzu, entsperren Sie eine passwortgeschützte Quelle mit [unlock-pdf:PDF entsperren], wenn Sie sie überarbeiten müssen, und entfernen Sie eingebettete private Daten mit [pdf-metadata:Metadaten bereinigen].",
         "Jede Stufe dieser Pipeline läuft ebenfalls lokal und bewahrt die Datenschutzgarantie von Anfang bis Ende.",
         "Die Kernaussage: Mit kostenloser, browserbasierter Seitenorganisation wird das Verwandeln eines unordentlichen Stapels von Seiten in ein professionelles, teilbares PDF jetzt zu einer Minutenroutine statt zu einem Mehrtool-Aufwand.",
         "Egal, welches Dokument — Ausschreibung, Abschlussarbeit, Dossier oder Jahresbericht — das organisierte Ergebnis ist bereit, die dahinterstehende Arbeit zu repräsentieren."

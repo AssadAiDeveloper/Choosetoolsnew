@@ -279,3 +279,98 @@ Sections appended: T2 (4 keys × 11), T5 (47 rows + blog follow-up), T6 (4 keys 
 - Validation: scripts/validate-guides.mjs (schema + content guard, fails on TODO/[SCREENSHOT/VERIFY/lorem/empty alt/missing image in non-draft). Wired into npm test.
 - Not verified: browser render (draft renders in preview; QA to check). Sitemap count unchanged (440).
 - All 12 checks green.
+
+## Phase 6 — remaining audit items implemented (current working tree, uncommitted)
+
+### R1 — PDF redaction: real removal + honest naming — Done
+- `src/lib/redaction.mjs`: shared `findRedactionRects()` (pdf.js text item → canvas rectangles) and `buildRedactedPdf()` (each page embedded as a JPEG). `src/components/tools/PdfRedaction.tsx` now renders pages at 2x, blacks out matches on the canvas, then rebuilds the PDF from images. A rectangle on top of a text operator only hid the word visually; the new output has no text layer at all (`pdftotext` returns nothing in the test).
+- `scripts/test-redaction.mjs` (wired into `npm test`) checks geometry, false-friend names in all 11 locales, the warning key in all 11 locales, and zero extractable text in the output.
+- False-friend tool names corrected in es/pt/fr/id/nl/ru/hi/tr (8 locales); descriptions, long text and FAQ updated in all 11; 20 blog anchors changed from "editing" wording to the redaction name.
+- New `tool.redaction*` keys (search label, placeholder, count, raster warning) in all 11 locales. Registered in `TRANSLATION_REVIEW.md` (machine-drafted, native review pending).
+
+### R2 — Claims that contradicted the product — Done
+- `pages.about.body[5]`: "all explanations are written by people, not machine-translated" replaced in all 11 locales with an accurate statement (English source written by the team, other languages machine-translated and improved as native reviews complete; some pages unreviewed).
+- `pages.privacy.body[2..4]`: replaced the Google Analytics / AdSense / consent-banner claims with what the code actually does (no GA, no ads, no third-party scripts, no tracking cookies; language/theme stored in localStorage). A future update clause was added. The owner must confirm this policy wording before publishing.
+- Donation and impact numbers: no numeric contradiction found in the current messages; left as an owner decision (see report).
+
+### R3 — Tool content block — Done (partial)
+- `app/[locale]/[category]/[slug]/page.tsx`: section headings now use message keys (`tool.howToTitle`, `tool.faqTitle`, `tool.limitsLabel`, `tool.privacyLabel`, `tool.relatedTitle`) instead of hardcoded English; related-tool slugs are resolved through `TOOLS` and render translated names.
+- Content still exists for 20/101 tools and its body text is English-only (draft-gated outside EN). Rollout to the remaining 81 tools and native translations remain open.
+
+### R4 — PDF to Audio honesty — Done (partial)
+- The English article no longer promises a downloadable audio file; headings, FAQ and file-size questions corrected. Every locale now has a factual note at the top of the article: speech plays live via the browser, only the extracted `.txt` can be downloaded.
+- The tool and URL names are unchanged; renaming to "Read PDF aloud" or adding a real audio download is still an owner/product decision.
+
+### R5 — Lorem Ipsum — Done
+- `src/components/tools/LoremIpsum.tsx`: locale-aware mode selector (Arabic placeholder text / Latin lorem ipsum). Arabic defaults to the Arabic corpus and `dir="rtl"` output. Three new `tool.lorem*` keys × 11 locales, registered in `TRANSLATION_REVIEW.md`.
+
+### Verification (Phase 6)
+- `npm run typecheck`: exit 0. `npm test`: 16/16 checks pass when run after a build (the stale pre-build `.next` made `check-links.mjs` hang; see below). `check-sitemap.mjs` skips when no server is running.
+- `npm run build`: exit 0, 2331 static pages. Three pages hit the 60 s retry and succeeded on retry (`/fr/blog`, `/de/blog`, `/de/text/arabic-transliteration`).
+- `node scripts/check-links.mjs` (post-build): 2322 pages, 117,656 links, 440 sitemap locs, all resolve.
+- `npm run check:mojibake`: 1112 JSON files pass. `npm run check:translations`: 1063 keys × 10 locales pass (`tool.privacyLabel` added to the same-by-design allowlist — Dutch "Privacy").
+
+### Still open from the audit (not implemented here)
+- Hardcoded English tool UI strings listed in the Arabic section (Organize PDF, Watermark, Image Filters, Case Converter, JSON/Base64/URL/Binary/CSV controls, QR with Logo, invoice tax labels, etc.). They need a shared keyed namespace and translations; `AUDIT_FIX_REPORT.md` T7 recorded this residual risk.
+- Tool-content template for the remaining 81 tools (English) and native translations for the top languages.
+- GA/AdSense consent gating: no analytics/ad scripts exist in this repo (see Phase 7 / B1). The new "no third-party scripts" privacy wording was **reverted** to the `HEAD` wording pending the owner's answer on GA/AdSense; adding scripts with default-denied consent and updating the policy is an owner decision (IDs, CSP, wording).
+- Operator identity/legal pages, donation impact figures, native-speaker review, Search Console/Bing, Core Web Vitals, competitor comparison: owner/external work.
+- `check-links.mjs` is slow on a stale `.next` directory (1.4 GB of prerendered HTML). Run `npm run build` before `npm test`.
+## Final Round 3 Evidence (branch ix/audit-phase-1, uncommitted)
+
+All work remains uncommitted on ix/audit-phase-1. No commit, PR, or deploy was made.
+
+| Item | Status | Files changed | Evidence / command output | Needs a human |
+|---|---|---|---|---|
+| A1 | **Fixed (code)** / policy text needs owner legal review | messages/*.json (all 11, pages.privacy.body now 6 paragraphs; removed GA/AdSense/consent-banner claims; kept only NEXT_LOCALE cookie), src/components/StaticPage.tsx (non-rendered consent note comment before future analytics/ads), middleware.ts B4 comment references NEXT_LOCALE | 
+ode -e ... privacy body audit: all 11 locales have 6 paragraphs, none contain gtag/analytics/adsense/consent/banner; git grep -n -F 'NEXT_LOCALE' shows only locale-preference cookie in messages and middleware comment. No third-party script/GA/AdSense code added. | Legal review of the final no-third-party-scripts/privacy wording before publishing; add consent mechanism + policy update before any future analytics/ads. |
+| A2 | **Fixed** | src/components/tools/UnlockPdf.tsx (renamed from ProtectPdf), src/components/tools/index.tsx, src/lib/tools.ts (unlock-pdf), messages/*.json (unlock-pdf name/desc/long/faq, no protect claims), src/lib/toolContent.ts, src/lib/pdfEncrypt.mjs doc comment, scripts/test-unlock-pdf.mjs (renamed/updated), scripts/check-blog-links.mjs (new guard), src/content/blog/*/unlock-pdf.json (11 locales, rewritten as password-removal guides), 165 cross-links retargeted across blog families, src/content/guides/en/check-file-tool-does-not-upload.json, pp/[locale]/[category]/[slug]/page.tsx (removed GUIDE_LINK_EXCLUDED), middleware.ts + src/lib/routingRedirects.ts (301), 
+ext.config.ts | 
+ode scripts/check-blog-links.mjs → 1101 blog/guide JSON files parsed, 3988 tool tokens resolve, 11 unlock-pdf articles verified / Blog/guide link check passed.; 
+ode scripts/test-unlock-pdf.mjs → AES-256/AES-128 fixtures, wrong-password/owner-only cases, stripPdfPassword refuses AES-256 / AES-128, pdf.js decrypt path, UI guards, unlock-pdf tests passed.; 
+ode scripts/test-middleware.mjs → 301 for /pdf/protect-pdf, /blog/protect-pdf, all explicit locales /en|ar|.../(pdf|blog)/protect-pdf, middleware tests passed.; live 
+ext start + curl: /pdf/protect-pdf and /en/blog/protect-pdf returned 301 to /pdf/unlock-pdf and /en/blog/unlock-pdf. | Product/SEO owner should confirm 301 coverage is sufficient for external backlinks/Search Console; native review of rewritten unlock-pdf blog copy in all locales. |
+| A3 | **Fixed (display name/config)** / legal details pending owner | src/lib/operator.ts (single config: displayName: "ChooseTools", blank legalName/address/registrationNumber/contactEmail, ARTICLE_AUTHOR, missingOperatorDetails()), 
+ext.config.ts build warning, src/lib/tools.ts (SITE_NAME from operator), src/lib/blog.ts, src/lib/guides.ts, pp/[locale]/blog/[slug]/page.tsx Article JSON-LD/byline uses operator, pp/[locale]/guides/[slug]/page.tsx Organization uses operator, src/components/Footer.tsx, src/components/StaticPage.tsx (about/contact/privacy/terms render OPERATOR.displayName), src/components/ContactPage.tsx (operatorDesc uses {name}), messages/*.json contact operator copy, README.md, SEO.md | 
+ode scripts/test-author.mjs → displayName is ChooseTools, legal fields empty placeholders, build warns on empty fields, blog/guide author uses operator config, no hoursmedia in messages/components, uthor tests passed. Build emits [operator] Build warning: legalName, address, registrationNumber, contactEmail are empty in src/lib/operator.ts... (also seen in 
+pm run build). Exact operator-consuming pages/components: src/components/Footer.tsx, src/components/StaticPage.tsx (about/contact/privacy/terms), src/components/ContactPage.tsx, pp/[locale]/blog/[slug]/page.tsx, pp/[locale]/guides/[slug]/page.tsx, src/lib/blog.ts, src/lib/guides.ts, src/lib/tools.ts/metadata. | Owner must supply real legal name/address/registration/contact before publishing legal/contact details; Dutch online-business rules / legal review needed. |
+| A4 | **Fixed (code)** / numbers remain owner-supplied | src/lib/impact.json (canonical: 	reesPlanted, wellsFunded, orphansSupported all 
+ull, status: "unverified"), scripts/check-impact-claims.mjs, pp/[locale]/page.tsx (home impact renders only verified non-null values), pp/[locale]/donate/page.tsx + donate copy/messages softened, about copy softened in messages/*.json, scripts/test.mjs includes guard | 
+ode scripts/check-impact-claims.mjs → All locales carry the softened copy / impact claim checks passed.; grep confirms no 15,000+ trees/500+ wells/5,000+ orphans in source/messages. | Confirm real trees/wells/orphans numbers and partner evidence before rendering any impact figures. |
+| B1 | **Fixed** | src/lib/canvasText.mjs (explicit direction, left/right/center, measureText, wrap/shrink, mixed-direction idiParts), src/components/tools/PdfEditor.tsx preview routed through drawTextRun, src/components/tools/IdCardGenerator.tsx RTL mirror, two-line long-name preview, <bdi dir="ltr">85.6 x 54 mm</bdi>, scripts/test-canvas-text.mjs updated with literal edge-pixel export test | 
+ode scripts/test-canvas-text.mjs → helper shrink/wrap/RTL/right-align checks; ar/en/hi ID card bounds + no edge ink; certificate bounds; C3 shared-helper coverage for CodeSnippet/AddTextToImage/Handwriting/WatermarkPdf/PageNumbersPdf; B1 — literal ID-card export has no edge ink for ar/en four-part names; canvas text tests passed. | Native visual review of RTL canvas typography in real browsers/fonts; edge-pixel test covers exported PNG pixels, not full browser font fallback matrix. |
+| B2 | **Fixed** | src/lib/cvPdf.mjs (real visible selectable text, embedded public/fonts/Amiri-Regular.ttf, Arabic shaping/bidi, single-column multi-page), src/lib/cvRecorder.mjs (suppresses canvas text capture), src/components/tools/CvBuilder.tsx always uses linear PDF export, src/lib/toolContent.ts cv-builder FAQ/limits updated, messages/*.json cv-builder long/faq rewritten (all 11), src/content/blog/*/cv-builder.json rewritten (all 11), scripts/check-ats-claims.mjs added, scripts/test.mjs includes it | 
+ode scripts/test-cv-pdf.mjs → ar/en A4 page size, whole-string extraction for name/title/email/phone/skills/section/date, pdftotext order matches input order, 
+o "?" substitution characters, 
+o 3 Tr invisible mode, multi-page PDF has 2 pages and selectable text; cv-pdf tests passed. 
+ode scripts/check-ats-claims.mjs → ATS claim check passed (23 files scanned). | Manual visual QA in Acrobat/browser viewers for Arabic shaping/line breaks across long real CVs; ATS parsing itself is not claimed/proven beyond selectable-text checks. |
+| B3 | **Fixed** | src/lib/imagePdfLayout.mjs (A4 default, Letter, Fit to image, orientation, margin), shared UI in image-to-PDF tools, scripts/test-image-pdf.mjs explicit 4000×3000 A4 case added | 
+ode scripts/test-image-pdf.mjs → page-size/orientation/margin/fit/A4/Letter cases, 4000x3000: page stays A4 portrait, starts inside margin, fills A4 width without cropping, aspect ratio preserved, centred on A4, converter wiring/default-A4 checks, all 6 labels in 11 locales, image-to-PDF tests passed. | Manual browser smoke test for very large images/memory behavior on low-end devices. |
+| B4 | **Fixed** | middleware.ts (explicit locale uses localePrefix: "always"; legacy 301s), src/lib/routingRedirects.ts, scripts/test-middleware.mjs, src/components/LanguageSuggestionBanner.tsx uses 	oolUi keys and dismissible storage, messages/*.json 	oolUi keys | 
+ode scripts/test-middleware.mjs → legacy 301 targets for all locales, explicit locale detection, middleware wiring, no 308, 301 redirect call, dismissible banner, middleware tests passed. Live 
+ext start + curl: GET /en/text/cv-builder with Cookie: NEXT_LOCALE=ar and --max-redirs 0 returned HTTP/1.1 200 OK (no redirect). | None for the explicit-locale routing rule; monitor real-user locale-cookie behavior after deploy. |
+| C | **Fixed (rename + listed UI strings)** / native review pending | messages/*.json tool name pdf-to-audio is “Read PDF aloud”/localized equivalents in all 11 locales; src/content/blog/*/pdf-to-audio.json titles/descriptions/keywords/faq adjusted to read-aloud, no audio-download claim; listed tool-screen strings keyed: src/components/LanguageSuggestionBanner.tsx, OrganizePdf.tsx, CaseConverter.tsx, ImageFilters.tsx, WatermarkPdf.tsx, QrWithLogo.tsx, InvoiceGenerator.tsx tax labels, JsonFormatter.tsx, Base64Tool.tsx, UrlEncode.tsx, BinaryText.tsx; 	oolUi keys added in all 11 locales including uploadLogo | 
+ode scripts/check-translations.mjs → 1109 keys, placeholders intact, no English fallbacks for 10 locales, page-title guards, file-button/guide-link strings present, 	ranslation checks passed. 
+ode scripts/check-blog-links.mjs still passes after pdf-to-audio blog title updates. git grep for old hardcoded strings in those listed components returns only type/key definitions and invoice tax-label constants mapped through 	oolUi. | Native-speaker review for newly added 	oolUi/read-aloud copy in all locales; broader non-listed tool UI strings remain outside this C scope. |
+
+### Final verification
+
+- 
+pm run typecheck: exit 0.
+- 
+pm run build: exit 0 on final rerun, Compiled successfully, Generating static pages (2331/2331), Finalizing page optimization ...; build warning emitted as expected: [operator] Build warning: legalName, address, registrationNumber, contactEmail are empty in src/lib/operator.ts. Fill them in before publishing legal/contact details; blank fields are never rendered. Log: %TEMP%\ct-final-build2.log.
+- 
+pm test: exit 0, **All 21 check(s) passed**. Log: %TEMP%\ct-final-test2.log. Includes check-mojibake, check-translations, check-impact-claims, check-seo-lengths, check-ats-claims, 	est-unlock-pdf, 	est-middleware, check-blog-links, 	est-redaction, 	est-canvas-text, 	est-canvas-font, 	est-cv-pdf, 	est-invoice, 	est-image-pdf, 	est-blog-indexing, alidate-guides, 	est-author, 	est-social-links, 	est-inline-text, check-sitemap (skipped, server not reachable), check-links.
+- Live B4 check (fresh 
+ext start, stopped after): GET /en/text/cv-builder with Cookie: NEXT_LOCALE=ar and --max-redirs 0 returned HTTP/1.1 200 OK.
+- Live A2 check (fresh 
+ext start, stopped after): /pdf/protect-pdf → 301 /pdf/unlock-pdf; /en/blog/protect-pdf → 301 /en/blog/unlock-pdf.
+
+### Remaining human work
+
+- Native-speaker review for all 11 locales, especially rewritten CV/read-aloud/unlock-pdf/privacy/contact copy and newly keyed 	oolUi strings.
+- Fill real operator legal details in src/lib/operator.ts (legalName, ddress, egistrationNumber, contactEmail) and re-review legal/contact pages under Dutch/EU rules.
+- Confirm real donation/impact figures and partner evidence before putting any numbers in src/lib/impact.json.
+- Search Console/Bing verification, Core Web Vitals field data, competitor/keyword research.
+- If analytics/ads are ever added, implement consent gating and update privacy/cookie wording before enabling them.
+- Map live Vercel build D6H5CyrMjY3r8AJAxXjMG / deployment dpl_4w4MesXz1wLzjvBpcutGCytz2Tzd to a commit with Vercel access (outside repo).

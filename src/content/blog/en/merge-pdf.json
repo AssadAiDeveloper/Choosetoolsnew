@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "How to Merge PDF Files Online Free: Combine PDF Documents Without Uploading",
   "description": "Learn how to merge PDF files online free with ChooseTools. Combine two or more PDF documents into one file in your browser with no uploads, no watermarks and no sign-up required.",
-  "keywords": ["merge pdf online free", "combine pdf files", "merge multiple pdfs", "join pdf pages", "pdf merger", "how to merge pdf", "combine pdf documents"],
+  "keywords": [
+    "merge pdf online free",
+    "combine pdf files",
+    "merge multiple pdfs",
+    "join pdf pages",
+    "pdf merger",
+    "how to merge pdf",
+    "combine pdf documents"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "When to Pair the Merger with Other PDF Tools",
       "paragraphs": [
         "A merge is rarely the last step in a document workflow. Pairs well with the rest of the suite to produce a polished final file.",
-        "Compress the merged output before emailing it if your combined file is large, or if you are attaching it to a client portal that limits size — the [compress-pdf:PDF compression] tool keeps quality high while shrinking size. Protect confidential merges with [protect-pdf:Remove PDF Password] so that only intended recipients can open them, and remove private metadata with the [pdf-metadata:PDF metadata] editor before distribution.",
+        "Compress the merged output before emailing it if your combined file is large, or if you are attaching it to a client portal that limits size — the [compress-pdf:PDF compression] tool keeps quality high while shrinking size. If a merged file is password-protected, open it again with [unlock-pdf:Unlock PDF] before sharing, and remove private metadata with the [pdf-metadata:PDF metadata] editor before distribution.",
         "For presentations, merging several slide decks then converting the result with [pdf-to-jpg:PDF to JPG] gives you a rapid way to turn slides into sharable images. The full suite is designed around these combinations, so all tools share the same privacy-first, upload-free architecture."
       ]
     },

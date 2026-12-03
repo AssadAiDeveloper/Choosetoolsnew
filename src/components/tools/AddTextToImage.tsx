@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale } from "next-intl";
 import { SingleImageShell } from "./SingleImageShell";
 import { loadImage, canvasToBlob } from "@/lib/canvas";
+import { directionForLocale, drawTextRun } from "@/lib/canvasText.mjs";
 
 const POSITIONS = ["top", "center", "bottom"] as const;
 type Position = (typeof POSITIONS)[number];
@@ -63,16 +64,20 @@ export default function AddTextToImage() {
         ctx.drawImage(img, 0, 0);
         if (text.trim()) {
           const px = Math.round((img.height * size) / 100);
-          // canvas text uses system fonts — Arabic shaping works natively
-          ctx.font = `bold ${px}px "IBM Plex Sans Arabic", system-ui, sans-serif`;
-          ctx.textAlign = "center";
-          ctx.fillStyle = color;
-          ctx.strokeStyle = "rgba(0,0,0,0.55)";
-          ctx.lineWidth = Math.max(2, px / 14);
+          // Explicit direction/alignment: an Arabic page must not flip the
+          // centred caption off the image. Arabic shaping still works natively.
           const x = img.width / 2;
           const y = position === "top" ? px * 1.3 : position === "center" ? img.height / 2 + px / 3 : img.height - px * 0.6;
-          ctx.strokeText(text, x, y, img.width * 0.94);
-          ctx.fillText(text, x, y, img.width * 0.94);
+          drawTextRun(ctx, text, x, y, {
+            direction: directionForLocale(locale),
+            align: "center",
+            font: `bold ${px}px "IBM Plex Sans Arabic", system-ui, sans-serif`,
+            color,
+            strokeStyle: "rgba(0,0,0,0.55)",
+            lineWidth: Math.max(2, px / 14),
+            maxWidth: img.width * 0.94,
+            stroke: true,
+          });
         }
         const type = file.type === "image/png" ? "image/png" : file.type;
         return canvasToBlob(canvas, type, 0.93);

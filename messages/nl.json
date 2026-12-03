@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Doe je taken met privacy.. en laat een indruk in de wereld achter.",
     "heroSub": [
-      "Een volledig veilig, gratis platform om je bestanden in je browser te verwerken. Jouw gebruik van de tools draagt direct bij aan het planten van bomen, het graven van putten en de zorg voor wezen."
+      "Een veilig, gratis platform om je bestanden in de browser te verwerken. Specifieke cijfers voor de doelen moeten nog worden bevestigd."
     ],
     "search": "Zoek tools… (bijv. PDF samenvoegen)",
     "noResults": "Geen tool komt overeen met je zoekopdracht.",
@@ -33,23 +33,23 @@
     "why3t": "Onmiddellijk door ontwerp",
     "why3d": "Geen uploadtijd, geen wachtrij, geen downloadwachttijd. Een bestand van 100 MB begint met verwerken op het moment dat je het neerzet.",
     "impactTitle": "Tools die teruggeven",
-    "impact1t": "Plant een boom",
-    "impact1n": "1$",
-    "impact1u": "per dollar",
-    "impact1d": "Elke dollar plant een echte boom via onze partners.",
-    "impact2t": "Graaf een put",
-    "impact2n": "1",
-    "impact2u": "put = dorp",
-    "impact2d": "Eén put brengt schoon water naar een hele gemeenschap.",
-    "impact3t": "Steun een wees",
-    "impact3n": "1",
-    "impact3u": "sponsoring = toekomst",
-    "impact3d": "Eén sponsoring geeft een kind een thuis, onderwijs en een toekomst.",
+    "impact1t": "Herbebossing steunen",
+    "impact1n": "—",
+    "impact1u": "nog te bevestigen",
+    "impact1d": "Specifieke cijfers moeten nog worden bevestigd.",
+    "impact2t": "Schoon water steunen",
+    "impact2n": "—",
+    "impact2u": "nog te bevestigen",
+    "impact2d": "Specifieke cijfers moeten nog worden bevestigd.",
+    "impact3t": "Kinderen steunen",
+    "impact3n": "—",
+    "impact3u": "nog te bevestigen",
+    "impact3d": "Specifieke cijfers moeten nog worden bevestigd.",
     "impactCta": "Doneer nu"
   },
   "privacy": {
     "badge": "Geüpload naar onze servers: 0 bytes",
-    "note": "Deze tool draait volledig in je browser. Je bestand wordt nooit ergens heen gestuurd."
+    "note": "Deze tool werkt volledig in je browser. Geen scripts van derden; het enige cookie bewaart je taalvoorkeur (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -172,7 +172,17 @@
     "result": "Resultaat",
     "savings": "kleiner",
     "preview": "Voorbeeld",
-    "morePages": "meer pagina's"
+    "morePages": "meer pagina's",
+    "redactionSearchLabel": "Woorden die je wilt verbergen",
+    "redactionPlaceholder": "naam, kaartnummer, telefoon\nscheid met komma's of nieuwe regels",
+    "redactionCount": "{count} termen zwart gemaakt · {size}",
+    "redactionRasterNote": "Zwart gemaakte pagina's worden als afbeeldingen geëxporteerd: de verborgen tekst is verwijderd, maar de rest van de pagina is niet doorzoekbaar of selecteerbaar.",
+    "howToTitle": "Zo gebruik je het",
+    "limitsLabel": "Beperkingen",
+    "privacyLabel": "Privacy",
+    "loremModeLabel": "Teksttype",
+    "loremArabic": "Arabische vultekst",
+    "loremLatin": "Latijns lorem ipsum"
   },
   "cv": {
     "personal": "Persoonsgegevens",
@@ -289,7 +299,7 @@
       "faq2a": "Nee. Deze optimalisatie is volledig verliesvrij — elke pagina ziet er exact hetzelfde uit."
     },
     "compress-image": {
-      "name": "Afbeelding verkleinen",
+      "name": "Afbeelding comprimeren",
       "desc": "Verklein afbeeldingen zoals JPG en PNG voor een kleiner bestandsformaat.",
       "long": "Slimme compressie verkleint de bestandsgrootte drastisch terwijl afbeeldingen scherp blijven. Perfect voor websites, e-mailbijlagen en formulieren met uploadlimieten.",
       "faq1q": "Hoeveel kan ik naar verwachting besparen?",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "CV-maker",
       "desc": "Maak een net, éénkolomscv met duidelijke koppen, klaar om te printen of op te slaan als PDF.",
-      "long": "Vul je ervaring, opleiding en vaardigheden in. De opmaak is bewust eenvoudig — één kolom, gewone koppen, geen tabellen of afbeeldingen — zodat het prettig leesbaar blijft op scherm en papier; lange cv's lopen automatisch door naar extra pagina's. De PDF wordt gemaakt als een afbeelding met hoge resolutie, waardoor de tekst niet selecteerbaar is.",
-      "faq1q": "Kunnen applicant tracking systems (ATS) de PDF lezen?",
-      "faq1a": "Nee. De PDF wordt als een afbeelding met hoge resolutie getekend zodat Arabisch en andere schriften correct worden weergegeven. Daardoor is de tekst niet selecteerbaar en kan ATS-software hem niet verwerken. Kopieer de tekst uit de editor als je die in een sollicitatieformulier wilt plakken.",
+      "long": "Vul je ervaring, opleiding en vaardigheden in. De opmaak is bewust eenvoudig — één kolom, gewone koppen, geen tabellen of afbeeldingen — zodat het prettig leesbaar blijft op scherm en papier; lange cv's lopen automatisch door naar extra pagina's. De PDF bevat echte, selecteerbare tekst, inclusief Arabisch, die je kunt zoeken en kopiëren.",
+      "faq1q": "Is de tekst in de PDF selecteerbaar?",
+      "faq1a": "Ja. De PDF bevat echte, zichtbare tekst in een Arabisch ondersteunend lettertype, zodat je die kunt selecteren en kopiëren. Alle sjablonen gebruiken één kolom en lange cv's lopen door naar extra pagina's.",
       "faq2q": "Mag mijn cv meer dan één pagina hebben?",
       "faq2a": "Ja — inhoud die niet op de eerste pagina past, loopt automatisch door naar extra pagina's."
     },
@@ -1053,21 +1063,12 @@
       "faq2q": "Kan ik de pagina-oriëntatie wijzigen?",
       "faq2a": "Ja. Bij A4-pagina's kun je staand of liggend kiezen; anders past de pagina elke afbeelding automatisch aan."
     },
-    "protect-pdf": {
-      "name": "PDF-wachtwoord verwijderen",
-      "desc": "Verwijder het wachtwoord en ontgrendel beveiligde PDF-bestanden.",
-      "long": "Upload een wachtwoordbeveiligde PDF waarvoor je toestemming hebt en deze tool slaat hem opnieuw op zonder het wachtwoord, volledig in je browser. Het bestand verlaat nooit je apparaat.",
-      "faq1q": "Welke versleutelde PDF's worden ondersteund?",
-      "faq1a": "PDF's die gebruikmaken van gangbare wachtwoordversleuteling kunnen meestal worden geopend en opnieuw worden opgeslagen zonder het wachtwoord. Sommige zeldzame of sterk beveiligde documenten worden mogelijk niet ondersteund.",
-      "faq2q": "Wordt het echt lokaal verwerkt?",
-      "faq2a": "Ja. Het volledige proces draait op je apparaat en er wordt niets naar een server geüpload."
-    },
     "pdf-redaction": {
-      "name": "PDF-redactie",
-      "desc": "Maak gevoelige tekst in je PDF permanent zwart.",
-      "long": "Typ de woorden die je wilt verbergen en deze tool vindt elk voorkomen op alle pagina's, waarmee er vóór het exporteren effen zwarte vakken overheen worden geverfd. De verwijderde tekst verschijnt niet meer in de uitvoer.",
+      "name": "PDF-gegevens zwart maken",
+      "desc": "Verberg gevoelige woorden in een PDF. Pagina's worden als afbeeldingen geëxporteerd, zodat de verborgen tekst echt verdwijnt.",
+      "long": "Typ de woorden die je wilt verbergen; de tool zwart ze op alle pagina's. Daarna worden de pagina's als afbeeldingen geëxporteerd: de verborgen woorden zijn uit het bestand verwijderd, maar de rest van de tekst is niet meer doorzoekbaar of selecteerbaar.",
       "faq1q": "Wordt de verborgen tekst echt verwijderd?",
-      "faq1a": "Ja. De overeenkomende tekst wordt in het geëxporteerde bestand bedekt met een permanent zwarte rechthoek, niet slechts verborgen.",
+      "faq1a": "Ja. De pagina's worden als afbeeldingen opgeslagen, dus de verborgen woorden staan niet meer in het bestand. De resterende tekst is niet selecteerbaar of doorzoekbaar.",
       "faq2q": "Werkt het op gescande PDF's?",
       "faq2a": "Het werkt op PDF's die tekst bevatten. In gescande pagina's zonder tekstlaag kunnen geen woorden worden gezocht."
     },
@@ -1081,13 +1082,13 @@
       "faq2a": "De 14 lettertypen die in PDF zijn ingebouwd zijn altijd beschikbaar, en je kunt je eigen .ttf- of .otf-bestand uploaden. Een geüpload lettertype is de enige manier om Arabisch te schrijven, omdat de ingebouwde lettertypen alleen Latijnse tekens dekken."
     },
     "pdf-to-audio": {
-      "name": "PDF naar spraak",
-      "desc": "Luister naar je PDF als gesproken audio.",
-      "long": "Haal de tekst uit je PDF en speel deze hardop af met de ingebouwde spraakengine van je browser. Pas de leessnelheid aan en bewaar de geëxtraheerde tekst desgewenst als bestand.",
+      "name": "PDF voorlezen",
+      "desc": "Laat je PDF voorlezen in de browser. Geen uploads, geen watermerken, geen registratie.",
+      "long": "Haal de tekst uit je PDF en laat de browser die voorlezen. Pas de leessnelheid aan en bewaren de geëxtraheerde tekst desgewenst als bestand. Deze tool speelt spraak in realtime af en maakt geen audiobestand.",
       "faq1q": "Werkt het offline?",
-      "faq1a": "De tekstextractie draait lokaal. De spraakweergave gebruikt de stemmen van je systeem, die meestal offline werken.",
-      "faq2q": "Wordt de audio als bestand gedownload?",
-      "faq2a": "Spraak wordt in realtime via je browser afgespeeld. Je kunt het geëxtraheerde tekstbestand ook downloaden voor ander gebruik."
+      "faq1a": "Tekstextractie werkt lokaal. Spraak maakt gebruik van de stemmen van je systeem, die meestal offline werken.",
+      "faq2q": "Kan ik een audiobestand downloaden?",
+      "faq2a": "Nee. De spraak wordt in realtime in de browser afgespeeld. Je kunt in plaats daarvan het geëxtraheerde tekstbestand downloaden."
     },
     "document-scanner": {
       "name": "Documenten scannen",
@@ -1196,11 +1197,20 @@
       "faq1a": "De kaart voldoet aan de ISO ID-1-standaard (85,6 × 54 mm, het formaat van een creditcard of identiteitsbewijs), geëxporteerd op 300 DPI.",
       "faq2q": "Codeert de barcode mijn werknemersnummer?",
       "faq2a": "Ja — zowel de CODE128-barcode als de QR-code slaan het werknemersnummer op dat u invoert, zodat de badge door standaardlezers kan worden gescand."
+    },
+    "unlock-pdf": {
+      "name": "PDF ontgrendelen",
+      "desc": "Ontgrendel een met een wachtwoord beveiligde PDF die je mag gebruiken. De ontgrendelde kopie bestaat uit pagina-afbeeldingen.",
+      "long": "Ontgrendel een met een wachtwoord beveiligde PDF die je mag gebruiken, volledig in je browser. Het bestand verlaat je apparaat nooit. De ontgrendelde kopie bestaat uit pagina-afbeeldingen, dus tekst kan niet worden geselecteerd of doorzocht.",
+      "faq1q": "Welke versleutelde PDF's worden ondersteund?",
+      "faq1a": "PDF's met gangbare wachtwoordversleuteling kunnen meestal worden geopend en zonder wachtwoord worden opgeslagen. Zeldzame of sterk beveiligde documenten worden mogelijk niet ondersteund. Het resultaat is een op afbeeldingen gebaseerde kopie, dus tekst is niet selecteerbaar.",
+      "faq2q": "Wordt het echt lokaal verwerkt?",
+      "faq2a": "Ja. Het hele proces draait op je apparaat en er wordt niets geüpload. De ontgrendelde kopie bestaat uit pagina-afbeeldingen, dus tekst kan niet worden geselecteerd of doorzocht."
     }
   },
   "footer": {
-    "rights": "Snelle, veilige tools in je browser die je gegevens beschermen en een indruk in de wereld achterlaten.",
-    "madeBy": "Gemaakt door hoursmedia",
+    "rights": "Geen scripts van derden, alleen een cookie voor de taalvoorkeur (NEXT_LOCALE).",
+    "madeBy": "Gemaakt door ChooseTools",
     "toolsCol": "Hulpmiddelen",
     "popularCol": "Populaire tools",
     "companyCol": "Bedrijf",
@@ -1220,12 +1230,12 @@
         "- Privacy. Een bestand dat nooit wordt verzonden kan nooit uitlekken, worden gelogd of worden bewaard.",
         "- Snelheid. Geen upload- of downloadtijd — zelfs grote bestanden worden direct verwerkt.",
         "- Geen verborgen limieten. Geen formaatbeperkingen, geen dagelijkse limieten, geen watermerken die je naar een betaald abonnement duwen.",
-        "## Talen",
+        "Het platform is beschikbaar in 11 talen. De Engelse bronteksten zijn door ons team geschreven; andere talen worden met automatische tools vertaald en verbeterd naarmate moedertaalsprekers ze nalopen — sommige pagina's zijn nog niet door een moedertaalspreker nagekeken. Arabische speciale tools — zoals tashkeel verwijderen, Hijri-datumconversie en tafqit — zijn voor Arabische gebruikers gebouwd, niet aangepast van het Engels.",
         "Het platform is beschikbaar in 11 talen, en alle uitleg is door mensen geschreven, niet machinaal vertaald. Exclusieve Arabische tools — zoals het verwijderen van tashkeel, de Hijri-datumconversie en tafqit — zijn gebouwd voor Arabische gebruikers, niet aangepast van het Engels.",
         "## Wie zit erachter",
-        "ChooseTools wordt gebouwd en onderhouden door hoursmedia. Er verschijnen regelmatig nieuwe tools; als er één mist, horen we dat graag.",
+        "ChooseTools wordt gebouwd en onderhouden door ChooseTools. Er verschijnen regelmatig nieuwe tools; als er één mist, horen we dat graag.",
         "## Geef terug",
-        "Dit project draaiende houden kost tijd en echte middelen. Als het jou heeft geholpen, overweeg dan de doelen op onze donatiepagina te steunen: bomen planten, schoon water brengen naar gemeenschappen en wereldwijd voor wezen zorgen."
+        "Dit project kost echte tijd en middelen. Als het je heeft geholpen, kun je de doelen op onze donatiepagina steunen; specifieke cijfers moeten nog worden bevestigd."
       ]
     },
     "contact": {
@@ -1239,20 +1249,18 @@
       "responseTitle": "Reactietijd",
       "responseDesc": "Meestal één of twee werkdagen.",
       "operatorTitle": "Beheerd door",
-      "operatorDesc": "ChooseTools wordt beheerd door hoursmedia, Nederland.",
+      "operatorDesc": "Deze website wordt beheerd door {name}. Juridische gegevens worden bevestigd.",
       "filesTitle": "Over je bestanden",
       "filesDesc": "Omdat alle verwerking in je browser plaatsvindt, kunnen we geen bestand zien of herstellen waaraan je werkte. Beschrijf bij bestandsspecifieke problemen het bestandstype en de stappen die tot het probleem leidden."
     },
     "privacy": {
       "title": "Privacybeleid",
       "body": [
-        "Laatst bijgewerkt: juli 2026. Dit beleid legt uit welke gegevens ChooseTools (beheerd door hoursmedia) wel en niet verwerkt wanneer je deze website gebruikt.",
+        "Laatst bijgewerkt: juli 2026. Dit beleid legt uit welke gegevens ChooseTools wel en niet verwerkt wanneer je deze website gebruikt.",
         "Je bestanden. Alle tools op deze site verwerken bestanden lokaal in je browser met JavaScript en WebAssembly. Je bestanden worden nooit geüpload naar, opgeslagen op of gezien door onze servers. Je kunt dit controleren door na het laden van een toolpagina de internetverbinding te verbreken — de tool blijft werken.",
-        "Analytics. We gebruiken privacy-vriendelijke geaggregeerde analyses om te begrijpen welke tools worden gebruikt en om de site te verbeteren. Dit kan pagina's die zijn bezocht, browsertype, locatie op landniveau en verwijzingsbron omvatten. Het omvat nooit de inhoud van je bestanden of teksten.",
-        "Reclame. Deze site kan advertenties tonen die door Google AdSense worden geleverd. Google en zijn partners kunnen cookies gebruiken om advertenties te tonen op basis van je eerdere bezoeken aan deze of andere websites. Je kunt gepersonaliseerde advertenties uitschakelen via Google Ads-instellingen (adssettings.google.com). Bezoekers uit de EU/EER/VK krijgen een toestemmingsbanner in overeenstemming met de AVG en krijgen niet-gepersonaliseerde advertenties te zien, tenzij toestemming wordt gegeven.",
-        "Cookies. Afgezien van de hierboven beschreven advertentie- en toestemmingscookies plaatst deze site geen trackingcookies. Je taalvoorkeur kan lokaal in je browser worden opgeslagen.",
-        "Nieuwsbrief. Als je je aanmeldt voor onze nieuwsbrief, bewaren we je e-mailadres bij onze e-mailprovider uitsluitend om je de nieuwsbrief te sturen. Elke e-mail bevat een link om je met één klik af te melden, en we gebruiken dubbele opt-in.",
-        "Jouw rechten. Op grond van de AVG heb je het recht om persoonlijke gegevens die wij over jou bewaren in te zien, te corrigeren of te verwijderen (wat voor de meeste bezoekers geen gegevens zijn). Neem contact met ons op via de gegevens op de contactpagina.",
+        "Scripts van derden. Deze site laadt geen scripts van derden en gebruikt geen analyses of advertenties.",
+        "Cookies. Het enige cookie bewaart je taalvoorkeur (NEXT_LOCALE). Er worden geen andere cookies geplaatst.",
+        "Je rechten. We verzamelen geen persoonsgegevens over bezoekers.",
         "Wijzigingen. We kunnen dit beleid bijwerken naarmate de site zich ontwikkelt; de datum hierboven weerspiegelt altijd de laatste herziening."
       ]
     },
@@ -1263,56 +1271,55 @@
         "De dienst. ChooseTools biedt bestandshulpmiddelen voor in de browser. Alle verwerking gebeurt op je apparaat; we ontvangen je bestanden nooit en kunnen ze daarom niet inzien, herstellen of er back-ups van maken.",
         "Toegestaan gebruik. Je mag de tools gebruiken voor elk wettig doel, persoonlijk of commercieel. Je mag niet proberen de dienst te verstoren, deze op misbruikende schaal te scrapen of de tools te gebruiken om materiaal te verwerken waarop je geen recht hebt.",
         "Geen garantie. De tools worden “as is” geleverd, zonder enige garantie. Hoewel we elke tool zorgvuldig testen, ben je verantwoordelijk voor het controleren van resultaten voordat je erop vertrouwt — bewaar altijd je originele bestanden.",
-        "Beperking van aansprakelijkheid. Voor zover de wet dit toestaat, is hoursmedia niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site, waaronder gegevensverlies. Omdat je originele bestanden nooit je apparaat verlaten en nooit door ons worden gewijzigd, blijven je originelen altijd in jouw bezit.",
-        "Intellectueel eigendom. Het ontwerp, de teksten en de code van de site zijn eigendom van hoursmedia. De bestanden die je verwerkt blijven volledig van jou; wij maken geen aanspraak op de rechten daarop.",
+        "Beperking van aansprakelijkheid. Voor zover de wet dit toestaat, is ChooseTools niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site, waaronder gegevensverlies. Omdat je originele bestanden nooit je apparaat verlaten en nooit door ons worden gewijzigd, blijven je originelen altijd in jouw bezit.",
+        "Intellectueel eigendom. Het ontwerp, de teksten en de code van de site zijn eigendom van ChooseTools. De bestanden die je verwerkt blijven volledig van jou; wij maken geen aanspraak op de rechten daarop.",
         "Wijzigingen. We kunnen deze voorwaarden op elk moment wijzigen of tools beëindigen. Voortgezet gebruik na wijzigingen geldt als aanvaarding."
       ]
     },
     "donate": {
       "title": "Doneren",
       "intro": [
-        "ChooseTools is er voor iedereen en dat blijft het altijd. Maar je kunt met ons iets teruggeven: bomen planten, schoon water brengen naar gemeenschappen en voor wezen over de hele wereld zorgen.",
-        "Elke oorzaak hieronder is een vertrouwde wereldwijde organisatie. Je donatie gaat er rechtstreeks naartoe: ChooseTools raakt je geld nooit aan en houdt er niets aan over."
+        "ChooseTools is voor iedereen en blijft dat. Je kunt de hieronder genoemde doelen steunen. Specifieke cijfers moeten nog worden bevestigd."
       ],
-      "trustNote": "ChooseTools is geen tussenpersoon en rekent geen vergoeding. Donaties gaan 100% rechtstreeks naar de hier genoemde organisaties.",
+      "trustNote": "ChooseTools is geen tussenpersoon en vraagt geen vergoeding. Donaties gaan naar de hier genoemde organisaties.",
       "causes": {
         "trees": {
-          "title": "Bomen planten",
-          "desc": "Eén dollar plant één boom. Herbebossing herstelt leefgebieden, koelt het klimaat en beschermt biodiversiteit."
+          "title": "Herbebossing steunen",
+          "desc": "Herbebossing kan leefgebieden herstellen en biodiversiteit beschermen. Specifieke cijfers moeten nog worden bevestigd."
         },
         "water": {
-          "title": "Schoon water en putten",
-          "desc": "Putten graven en schoon, veilig drinkwater brengen naar gemeenschappen die het missen — een transformatie voor gezondheid en dagelijks leven."
+          "title": "Schoon water steunen",
+          "desc": "Toegang tot schoon drinkwater kan de gezondheid en het dagelijks leven verbeteren. Specifieke cijfers moeten nog worden bevestigd."
         },
         "orphans": {
-          "title": "Zorg voor wezen",
-          "desc": "Kinderen zonder ouderlijke zorg een liefdevol thuis, onderwijs en een toekomst geven via wereldwijde kinderzorgorganisaties."
+          "title": "Kinderen steunen",
+          "desc": "Steun voor kinderen zonder ouderlijke zorg kan stabiliteit, onderwijs en een toekomst bieden. Specifieke cijfers moeten nog worden bevestigd."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Een bosbouwstichting die bomen plant met partners in meer dan 80 landen."
+          "desc": "Een herbebossingsorganisatie die met lokale partners werkt."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Werkgelegenheid voor dorpsbewoners om aangetaste landschappen te herstellen en miljoenen bomen te planten."
+          "desc": "Ondersteunt lokaal landschatherstel en het planten van bomen."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Brengt schoon en veilig drinkwater naar gemeenschappen in ontwikkelingslanden."
+          "desc": "Brengt schoon, veilig drinkwater naar gemeenschappen die het nodig hebben."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Graaft putten en bouwt waterzuiveringssystemen voor gemeenschappen in Afrika ten zuiden van de Sahara."
+          "desc": "Bouwt putten en systemen voor schoon water in gemeenschappen die ze nodig hebben."
         },
         "sos": {
           "name": "SOS Kinderdorpen",
-          "desc": "Biedt liefdevolle huizen en zorg aan kinderen zonder ouderlijke zorg."
+          "desc": "Biedt zorg en steun aan kinderen zonder ouderlijke opvoeding."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Het VN-agentschap dat wereldwijd gezondheidszorg, schoon water en onderwijs biedt aan kinderen."
+          "desc": "Het VN-agentschap dat zorg, schoon water en onderwijs aan kinderen levert."
         }
       },
       "donateBtn": "Doneer",
@@ -1374,10 +1381,58 @@
     "ctaTitle": "Klaar om {name} te gebruiken?",
     "openTool": "Tool openen",
     "privacyNote": "Geen aanmelding · bestanden verlaten je apparaat nooit",
-    "backToBlog": "Terug naar alle artikelen"
+    "backToBlog": "Terug naar alle artikelen",
+    "bylineBy": "Door {author}",
+    "publishedOn": "Gepubliceerd op {date}",
+    "updatedOn": "Bijgewerkt op {date}"
   },
   "common": {
     "skipToContent": "Ga naar de inhoud",
     "changeLanguage": "Taal wijzigen"
+  },
+  "toolUi": {
+    "downloadImagePng": "Afbeelding downloaden (PNG)",
+    "codePlaceholder": "Plak je code hier",
+    "typeTextPlaceholder": "Typ hier je tekst",
+    "paperLined": "Gelijnd",
+    "paperPlain": "Leeg",
+    "paperGrid": "Geruit",
+    "download": "Downloaden",
+    "reverse": "Omkeren",
+    "deleteSelected": "Selectie verwijderen",
+    "crop": "Bijsnijden",
+    "watermarkPlaceholder": "bijv. VERTROUWELIJK CONCEPT",
+    "filterGrayscale": "Grijswaarden",
+    "filterSepia": "Sepia",
+    "filterInvert": "Inverteren",
+    "filterBright": "Helderheid",
+    "filterContrast": "Contrast",
+    "blur": "Vervagen",
+    "color": "Kleur",
+    "logoOptionalCenter": "Logo optioneel in het midden",
+    "changeLogo": "Logo wijzigen",
+    "uploadLogo": "Logo uploaden",
+    "removeLogo": "Verwijderen",
+    "caseUpper": "HOOFDLETTERS",
+    "caseLower": "kleine letters",
+    "caseTitle": "Hoofdletter per woord",
+    "caseSentence": "Hoofdletter aan zinbegin",
+    "regex": "Regex",
+    "javascript": "JavaScript",
+    "slug": "Slug",
+    "format": "Formatteren",
+    "minify": "Minimaliseren",
+    "encode": "Encoderen →",
+    "decode": "← Decoderen",
+    "binaryToText": "Tekst → 01",
+    "textToBinary": "01 → Tekst",
+    "parseError": "Invoer kon niet worden gelezen.",
+    "salesTax": "Verkoopbelasting",
+    "taxNone": "Geen",
+    "term": "term",
+    "redacted": "gesaneerd",
+    "suggestedLanguage": "Deze pagina is in {current}. Bekijken in {suggested}?",
+    "switchLanguage": "Wisselen",
+    "dismissLanguage": "Taalsuggestie sluiten"
   }
 }

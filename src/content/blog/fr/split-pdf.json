@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "Comment séparer des pages PDF en ligne gratuitement : extraire des pages d'un PDF sans le téléverser",
   "description": "Séparez des pages PDF en ligne gratuitement avec ChooseTools. Divisez un grand PDF en plusieurs fichiers plus petits, extrayez des pages individuelles ou des plages, directement dans votre navigateur en toute confidentialité.",
-  "keywords": ["séparer pdf en ligne gratuitement", "diviser pdf en pages", "extraire des pages d'un pdf", "séparer un fichier pdf", "séparer les pages d'un pdf", "outil de séparation pdf", "séparer pdf sans téléverser"],
+  "keywords": [
+    "séparer pdf en ligne gratuitement",
+    "diviser pdf en pages",
+    "extraire des pages d'un pdf",
+    "séparer un fichier pdf",
+    "séparer les pages d'un pdf",
+    "outil de séparation pdf",
+    "séparer pdf sans téléverser"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Questions courantes sur la séparation de PDF",
       "paragraphs": [
-        "Puis-je séparer un PDF sans installer de logiciel ? Oui — tout fonctionne dans le navigateur, donc aucune installation n'est jamais requise. La séparation dégrade-t-elle la qualité d'impression ? Non ; les pages extraites conservent leurs vecteurs, polices intégrées et résolution d'origine. Quels formats puis-je séparer ? Tout PDF, y compris les fichiers scannés et protégés par mot de passe une fois que celui-ci a été supprimé avec les outils de [protect-pdf:sécurité PDF]. Y a-t-il une limite de pages ? Il n'y a aucune limite artificielle ; la seule limite est la mémoire disponible sur votre appareil.",
+        "Puis-je séparer un PDF sans installer de logiciel ? Oui — tout fonctionne dans le navigateur, donc aucune installation n'est jamais requise. La séparation dégrade-t-elle la qualité d'impression ? Non ; les pages extraites conservent leurs vecteurs, polices intégrées et résolution d'origine. Quels formats puis-je séparer ? Tout PDF, y compris les fichiers scannés et protégés par mot de passe une fois que celui-ci a été supprimé avec [unlock-pdf:Déverrouiller un PDF]. Y a-t-il une limite de pages ? Il n'y a aucune limite artificielle ; la seule limite est la mémoire disponible sur votre appareil.",
         "Ai-je besoin d'un compte ? Aucune inscription n'est requise, et l'absence de compte signifie aucun cookie ne suit vos documents. Et si mon fichier est très volumineux ? Le traitement local gère même des PDF extrêmement volumineux plus rapidement que tout service cloud, car vous sautez entièrement les étapes de téléchargement et de rechargement."
       ]
     }

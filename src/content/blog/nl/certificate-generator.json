@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Certificaatgenerator: Maak Gratis Aangepaste Certificaten Online",
   "description": "Gratis certificaatgenerator om mooie gepersonaliseerde certificaten van voltooiing, prestatie of deelname te maken, geëxporteerd als PDF. Privé, in je browser, geen aanmelding.",
-  "keywords": ["certificaatgenerator", "certificaat online maken", "certificaat maker", "certificaat van voltooiing", "gratis certificaat maken", "prijscertificaat", "certificaatsjabloon"],
+  "keywords": [
+    "certificaatgenerator",
+    "certificaat online maken",
+    "certificaat maker",
+    "certificaat van voltooiing",
+    "gratis certificaat maken",
+    "prijscertificaat",
+    "certificaatsjabloon"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Certificaten Binnen de Officesuite",
       "paragraphs": [
-        "Archiveer met [pdf-to-text:geëxtraheerde records], beveilig met [protect-pdf:versleuteling] en comprimeer met [compress-pdf:compressie] voor e-mail.",
+        "Archiveer met [pdf-to-text:geëxtraheerde records], ontgrendel een beveiligd certificaat indien nodig met [unlock-pdf:PDF ontgrendelen] en comprimeer met [compress-pdf:compressie] voor e-mail.",
         "De volledige suite is gratis en browsergebaseerd, en voltooit de certificaatcyclus van creatie tot levering.",
         "Van prestatiemoment tot gedeeld record, schoon en privé."
       ]

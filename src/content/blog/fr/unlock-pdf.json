@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "Déverrouiller un PDF en ligne : retirer le mot de passe",
+  "description": "Retirez gratuitement le mot de passe d'un PDF en ligne avec ChooseTools : saisissez le mot de passe connu, déverrouillez le fichier localement dans le navigateur et téléchargez une copie lisible, sans envoi.",
+  "keywords": [
+    "déverrouiller pdf",
+    "retirer mot de passe pdf",
+    "supprimer mot de passe pdf",
+    "déverrouiller pdf en ligne",
+    "ouvrir pdf protégé par mot de passe",
+    "déchiffrer pdf",
+    "pdf sans mot de passe"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "Pourquoi déverrouiller un PDF",
+      "paragraphs": [
+        "Les relevés bancaires, les contrats signés et les rapports archivés arrivent souvent protégés par un mot de passe. [unlock-pdf:Déverrouiller un PDF] lève cet obstacle lorsque vous connaissez le mot de passe, afin de pouvoir relire, imprimer ou modifier le document.",
+        "L'outil ne contourne aucune sécurité : vous devez saisir le mot de passe utilisateur existant. Il ouvre simplement le fichier localement et vous remet une copie sans protection à utiliser."
+      ]
+    },
+    {
+      "heading": "Comment retirer le mot de passe d'un PDF",
+      "paragraphs": [
+        "Ouvrez l'outil, choisissez votre PDF et saisissez le mot de passe que vous connaissez déjà.",
+        "Le fichier est déchiffré dans le navigateur et chaque page est rendue sous forme de PDF propre et déverrouillé, prêt à télécharger. La copie déverrouillée étant composée d'images de pages, le texte sélectionnable et les champs de formulaire ne sont pas conservés : gardez l'original si vous devez modifier le texte."
+      ]
+    },
+    {
+      "heading": "Ce qu'il faut préparer",
+      "paragraphs": [
+        "Il vous faut le bon mot de passe utilisateur. Une restriction de propriétaire peut parfois autoriser l'ouverture sans mot de passe, mais un fichier verrouillé demande toujours le code communiqué par l'expéditeur.",
+        "Si le mot de passe est perdu, cet outil ne peut ni le deviner ni le récupérer. Demandez le mot de passe ou la version non protégée à l'expéditeur. Pour créer une nouvelle phrase secrète, [password-generator:le générateur de mots de passe] produit des clés aléatoires solides en une seconde."
+      ]
+    },
+    {
+      "heading": "Confidentialité du déverrouillage local",
+      "paragraphs": [
+        "Envoyer un document confidentiel à un service distant uniquement pour retirer un mot de passe va à l'encontre de la confidentialité recherchée.",
+        "Ici, le déchiffrement s'effectue sur votre machine : aucun compte, aucun envoi, aucun filigrane, et le même comportement sous Windows, macOS, Linux et sur les navigateurs mobiles. Fermez l'onglet : rien concernant votre document n'est stocké sur nos serveurs."
+      ]
+    },
+    {
+      "heading": "Quand déverrouiller est utile",
+      "paragraphs": [
+        "Une fusion protégée par mot de passe peut être rouverte avec [unlock-pdf:Déverrouiller un PDF] avant de [pdf-editor:modifier le texte] ou de retirer des données sensibles avec [pdf-redaction:le caviardage]. Ensuite, nettoyez le fichier avec [pdf-metadata:nettoyer les métadonnées] ou réduisez-le avec la [compress-pdf:compression] pour l'e-mail.",
+        "La copie déverrouillée conserve la mise en page et l'apparence des pages : impression, partage et archivage restent simples."
+      ]
+    },
+    {
+      "heading": "Ne gardez que les copies nécessaires",
+      "paragraphs": [
+        "Un PDF déverrouillé est plus facile à utiliser, mais aussi à transmettre. Conservez-le avec soin et supprimez les anciennes copies dès qu'elles ne servent plus.",
+        "Partagez les documents sensibles sur un canal différent de celui des mots de passe ou des identifiants, et gardez le fichier protégé d'origine comme trace."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ai-je besoin du mot de passe du PDF ?",
+      "a": "Oui. Saisissez le mot de passe utilisateur existant pour déchiffrer le fichier ; cet outil ne contourne ni ne devine les mots de passe."
+    },
+    {
+      "q": "La copie déverrouillée garde-t-elle un texte sélectionnable ?",
+      "a": "Non. Elle est générée à partir d'images de pages : le texte et les champs de formulaire ne sont pas sélectionnables. Conservez l'original si vous devez modifier le texte."
+    },
+    {
+      "q": "Mon fichier est-il envoyé en ligne ?",
+      "a": "Non. Le déchiffrement et le rendu ont lieu localement dans votre navigateur ; le fichier et le mot de passe ne quittent jamais votre appareil."
+    },
+    {
+      "q": "Le déverrouillage est-il gratuit ?",
+      "a": "Oui. Sans compte, filigrane ni envoi, l'outil fonctionne dans tout navigateur moderne sur ordinateur ou mobile."
+    },
+    {
+      "q": "Puis-je déverrouiller un PDF dont j'ai oublié le mot de passe ?",
+      "a": "Non. La récupération de mot de passe n'est pas possible ici ; demandez le mot de passe ou une copie non protégée à l'expéditeur."
+    }
+  ]
+}

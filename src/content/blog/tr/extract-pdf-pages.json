@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Çevrimiçi Olarak Ücretsiz Bir PDF'ten Sayfalar Nasıl Ayıklanır: Bir Sayfa Aralığını Yeni PDF Olarak Kaydedin",
   "description": "ChooseTools ile çevrimiçi olarak ücretsiz bir PDF'ten sayfaları ayıklayın. Herhangi bir belgeden tek sayfaları veya aralıkları çekin ve tek bir bayt yüklemeden bunları yeni bir PDF olarak kaydedin.",
-  "keywords": ["pdf'ten sayfa ayıklama", "pdf'ten çevrimiçi ücretsiz sayfa ayıklama", "pdf sayfalarını kaydetme", "pdf'ten sayfa çıkarma", "pdf sayfalarını yeni dosyaya ayıklama", "pdf sayfa ayıklayıcı", "pdf'ten sayfa aralığı ayıklama"],
+  "keywords": [
+    "pdf'ten sayfa ayıklama",
+    "pdf'ten çevrimiçi ücretsiz sayfa ayıklama",
+    "pdf sayfalarını kaydetme",
+    "pdf'ten sayfa çıkarma",
+    "pdf sayfalarını yeni dosyaya ayıklama",
+    "pdf sayfa ayıklayıcı",
+    "pdf'ten sayfa aralığı ayıklama"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "İmzalar, Kapaklar ve Kanıtlar İçin Tek Sayfa Ayıklama",
       "paragraphs": [
         "Tek sayfa ayıklama, hukuki ve idari işlerin ekmek ve yağıdır: daha uzun bir belgeden bir imza sayfasını, bir tasdiki, bir sertifika sayfasını veya bir barkod sayfasını ayırmak.",
-        "Bu tek sayfalık PDF'ler korumalı teslim için ideal adaylardır. Ayıklamadan sonra sayfayı [protect-pdf:PDF şifreleme] ile kilitleyebilirsiniz; böylece izole edilen sertifikayı veya formu yalnızca amaçlanan alıcıların okumasını sağlarsınız.",
+        "Bu tek sayfalık PDF'ler çıkarıldıktan sonra paylaşımı kolaydır; kaynak dosya parola korumalıysa, ayrılan sertifika veya formun okunabilmesi için önce [unlock-pdf:PDF kilidini aç] ile açın.",
         "Ayıklanan sayfa kaynakta olduğu gibi görünür — aynı düzen, aynı yazı tipleri — çünkü ekran görüntüsü değil, tek başına kaydedilmiş orijinal sayfa nesnesidir.",
         "Ayıklanan sayfalar ayrıca tek bir yaprak üzerinde temiz yazdırılır; doğrulama ve uyumluluk ekiplerinin onları bu kadar sık talep etmesinin nedeni budur."
       ]

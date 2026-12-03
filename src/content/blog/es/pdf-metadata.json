@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "Cómo Editar Metadatos de un PDF Gratis en Línea: Visualiza y Cambia las Propiedades del PDF",
   "description": "Edita metadatos de un PDF gratis en línea con ChooseTools. Visualiza, edita y limpia propiedades del documento como título, autor y datos ocultos, directamente en tu navegador con total privacidad.",
-  "keywords": ["metadatos pdf", "editar metadatos pdf en línea", "visualizar propiedades pdf", "eliminar metadatos de pdf", "cambiar título autor pdf", "editor de metadatos pdf gratis", "limpiar metadatos pdf"],
+  "keywords": [
+    "metadatos pdf",
+    "editar metadatos pdf en línea",
+    "visualizar propiedades pdf",
+    "eliminar metadatos de pdf",
+    "cambiar título autor pdf",
+    "editor de metadatos pdf gratis",
+    "limpiar metadatos pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -26,7 +34,7 @@
       "paragraphs": [
         "Producidos en software corporativo, los PDFs a menudo incrustan nombres de creadores, organizaciones, rutas de servidores e historial de edición que preferirías no compartir.",
         "Limpiar metadatos es un paso de privacidad reconocido antes de compartir archivos externamente; la herramienta te permite borrar o reemplazar esos campos con unos pocos clics.",
-        "Combinado con [pdf-redaction:redactar] texto confidencial visible, la limpieza de metadatos completa una revisión cuidadosa pre-entrega."
+        "Combinado con [pdf-redaction:ocultar] texto confidencial visible, la limpieza de metadatos completa una revisión cuidadosa pre-entrega."
       ]
     },
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadatos Como Parte de Tu Lista de Verificación Final",
       "paragraphs": [
-        "Una entrega profesional frecuentemente es: [compress-pdf:comprimir], [watermark-pdf:marcar identidad], completar metadatos, proteger con [protect-pdf:encriptación].",
+        "Una entrega profesional frecuentemente es: [compress-pdf:comprimir], [watermark-pdf:marcar identidad], completar metadatos y desbloquear un archivo protegido con contraseña con [unlock-pdf:Desbloquear PDF] si necesitas revisarlo.",
         "Cada paso se ejecuta de forma gratuita y privada en el navegador, dando a los equipos una canalización completa de finalización.",
         "De invisible a impecable: el control de metadatos ahora es un trabajo de un minuto."
       ]

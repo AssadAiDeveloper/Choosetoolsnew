@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "Como Juntar Ficheiros PDF Online Grátis: Combine Documentos PDF Sem Carregar",
   "description": "Aprenda como juntar ficheiros PDF online grátis com o ChooseTools. Combine dois ou mais documentos PDF num único ficheiro no seu navegador, sem carregamentos, sem marcas de água e sem necessidade de registo.",
-  "keywords": ["juntar pdf online grátis", "combinar ficheiros pdf", "unir vários pdfs", "juntar páginas pdf", "ferramenta para unir pdf", "como juntar pdf", "combinar documentos pdf"],
+  "keywords": [
+    "juntar pdf online grátis",
+    "combinar ficheiros pdf",
+    "unir vários pdfs",
+    "juntar páginas pdf",
+    "ferramenta para unir pdf",
+    "como juntar pdf",
+    "combinar documentos pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "Quando Combinar o Unificador com Outras Ferramentas PDF",
       "paragraphs": [
         "Una junção é raramente o último passo num fluxo de trabalho documental. Combina bem com o resto da suíte para produzir um ficheiro final polido.",
-        "Comprima o resultado da junção antes de o enviar por correio eletrónico se o ficheiro combinado for grande, ou se o está a anexar a um portal de clientes que limita o tamanho — a ferramenta [compress-pdf:compressão de PDF] mantém a alta qualidade enquanto reduz o tamanho. Proteja junções confidenciais com [protect-pdf:encriptação de PDF] para que apenas os destinatários pretendidos possam abri-las, e remova metadados privados com o editor [pdf-metadata:metadados de PDF] antes da distribuição.",
+        "Comprima o resultado da junção antes de o enviar por correio eletrónico se o ficheiro combinado for grande, ou se o está a anexar a um portal de clientes que limita o tamanho — a ferramenta [compress-pdf:compressão de PDF] mantém a alta qualidade enquanto reduz o tamanho. Se o ficheiro juntado estiver protegido por palavra-passe, abra-o novamente com [unlock-pdf:Desbloquear PDF] antes de o partilhar e remova metadados privados com o editor [pdf-metadata:metadados de PDF] antes da distribuição.",
         "Para apresentações, unir vários conjuntos de diapositivos e depois converter o resultado com [pdf-to-jpg:PDF para JPG] dá-lhe uma forma rápida de transformar diapositivos em imagens partilháveis. A suíte completa foi concebida em torno destas combinações, pelo que todas as ferramentas partilham a mesma arquitetura de privacidade primeiro e sem carregamentos."
       ]
     },

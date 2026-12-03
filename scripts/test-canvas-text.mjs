@@ -10,10 +10,23 @@
  * A text block may not leave the exporter's safe margins, and no ink may land
  * in the border band of the final image.
  */
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { createCanvas } from "@napi-rs/canvas";
-import { drawFittedText, fitText, textBounds } from "../src/lib/canvasText.mjs";
+import {
+  directionForLocale,
+  drawFittedText,
+  drawTextRun,
+  fitText,
+  measureTextRun,
+  textBounds,
+} from "../src/lib/canvasText.mjs";
+import { drawPdfText } from "../src/lib/pdfText.mjs";
 import { idCardTextItems } from "../src/lib/idCardLayout.mjs";
 import { certificateLayout } from "../src/lib/certificateLayout.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 let failures = 0;
 function check(name, condition, detail) {
@@ -225,6 +238,116 @@ for (const [lang, c] of Object.entries(CERT_CASES)) {
   check("no ink outside the inner border",
     ink.minX >= CERT_SAFE && ink.maxX <= CERT_W - CERT_SAFE && ink.minY >= CERT_SAFE && ink.maxY <= CERT_H - CERT_SAFE,
     `ink [${ink.minX}, ${ink.minY}] – [${ink.maxX}, ${ink.maxY}]`);
+}
+
+// ── C3: explicit direction helpers ──────────────────────────────────────────
+console.log("\nC3 — explicit direction helpers");
+{
+  check("directionForLocale maps ar to rtl", directionForLocale("ar") === "rtl");
+  check("directionForLocale maps en to ltr", directionForLocale("en") === "ltr");
+  check("directionForLocale maps hi to ltr", directionForLocale("hi") === "ltr");
+
+  const c = createCanvas(600, 200);
+  const ctx = c.getContext("2d");
+  const wLatin = measureTextRun(ctx, "Hello", { direction: "ltr", font: "40px Arial", align: "left" });
+  check("measureTextRun measures latin", wLatin > 0, `${round(wLatin)}`);
+  const wArabic = measureTextRun(ctx, "مرحبا", { direction: "rtl", font: "40px Arial", align: "right" });
+  check("measureTextRun measures arabic", wArabic > 0, `${round(wArabic)}`);
+
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, 600, 200);
+  drawTextRun(ctx, "Hello", 100, 100, { direction: "ltr", font: "40px Arial", color: "#000000" });
+  drawTextRun(ctx, "مرحبا", 500, 100, { direction: "rtl", align: "right", font: "40px Arial", color: "#000000" });
+  const ink = inkBounds(ctx, 600, 200, darkInk);
+  check("drawTextRun draws both directions", ink.empty === false && ink.maxX > 0 && ink.minX < 600,
+    `[${ink.minX}, ${ink.maxX}]`);
+}
+
+// ── C3: PDF text anchors ────────────────────────────────────────────────────
+console.log("\nC3 — drawPdfText anchors");
+{
+  const { PDFDocument, StandardFonts } = await import("pdf-lib");
+  const doc = await PDFDocument.create();
+  const font = await doc.embedFont(StandardFonts.Helvetica);
+  const page = doc.addPage([595, 842]);
+  const l = drawPdfText(page, "LEFT", { x: 40, align: "left", pageWidth: 595, pad: 40, y: 700, size: 12, font });
+  const c = drawPdfText(page, "CENTER", { align: "center", pageWidth: 595, pad: 40, y: 680, size: 12, font });
+  const r = drawPdfText(page, "RIGHT", { align: "right", pageWidth: 595, pad: 40, y: 660, size: 12, font });
+  check("left anchor sits at the pad", near(l.x, 40), `${round(l.x)}`);
+  check("center anchor is centred", near(c.x, (595 - c.width) / 2), `${round(c.x)}`);
+  check("right anchor respects the pad", near(r.x, 595 - 40 - r.width), `${round(r.x)}`);
+  let threw = false;
+  try { drawPdfText(page, "X", { align: "middle", pageWidth: 595, y: 640, size: 12, font }); }
+  catch { threw = true; }
+  check("rejects unsupported alignment", threw);
+}
+
+// ── C3: tool source guards ──────────────────────────────────────────────────
+console.log("\nC3 — canvas/PDF text tools use the shared helpers");
+{
+  const toolSrc = (file) => readFileSync(join(ROOT, "src/components/tools", file), "utf8");
+  const cases = [
+    ["CodeSnippet.tsx", ["drawTextRun", "measureTextRun"]],
+    ["AddTextToImage.tsx", ["directionForLocale", "drawTextRun"]],
+    ["Handwriting.tsx", ["directionForLocale", "drawTextRun", "measureTextRun"]],
+    ["WatermarkPdf.tsx", ["drawPdfText"]],
+    ["PageNumbersPdf.tsx", ["drawPdfText"]],
+  ];
+  for (const [file, symbols] of cases) {
+    const src = toolSrc(file);
+    for (const sym of symbols) {
+      check(`${file} uses ${sym}`, new RegExp(`\\b${sym}\\b`).test(src));
+    }
+  }
+  check("CodeSnippet forces code to LTR", /direction:\s*"ltr"/.test(toolSrc("CodeSnippet.tsx")));
+  check("PdfEditor preview routes fillText through drawTextRun",
+    /drawTextRun\(ctx, st\.text/.test(toolSrc("PdfEditor.tsx")) && !/ctx\.fillText\(st\.text/.test(toolSrc("PdfEditor.tsx")));
+  const cvSrc = toolSrc("CvBuilder.tsx");
+  check("CV export uses the single-column renderer", /const pages = await renderLinear\(\)/.test(cvSrc));
+  const recorder = readFileSync(join(ROOT, "src/lib/cvRecorder.mjs"), "utf8");
+  check("CV recorder does not paint canvas text", !/return target\.fillText/.test(recorder));
+}
+
+// ── B1: literal ar/en ID card export, edge-pixel guarantee ────────────────
+console.log("\nB1 — literal ID-card export has no edge ink");
+{
+  const cases = [
+    { lang: "ar", name: "محمد عبد الله الأحمد الغامدي", title: "مدير تطوير الأعمال", isRtl: true,
+      company: "شركة الأفق للتقنية", idNumber: "EMP-2024-0042", hireDate: "2024-06-01",
+      labels: { name: "الاسم", title: "المسمى الوظيفي", employeeId: "الرقم الوظيفي", hire: "تاريخ التعيين" } },
+    { lang: "en", name: "Alexandra Montgomery-Carter", title: "Director of Business Development", isRtl: false,
+      company: "Horizon Technology Group", idNumber: "EMP-2024-0042", hireDate: "2024-06-01",
+      labels: { name: "Name", title: "Title", employeeId: "Employee No.", hire: "Hire date" } },
+  ];
+  for (const c of cases) {
+    const photoX = c.isRtl ? ID_W - PAD_X - PHOTO_W : PAD_X;
+    const layout = idCardTextItems({
+      W: ID_W, H: ID_H, padX: PAD_X, headerH: HEADER_H, photoX, photoW: PHOTO_W, photoY: PHOTO_Y,
+      isRtl: c.isRtl, primary: "#0e8a6c", company: c.company, name: c.name, title: c.title,
+      idNumber: c.idNumber, hireDate: c.hireDate, labels: c.labels,
+    });
+    const canvas = createCanvas(ID_W, ID_H);
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, ID_W, ID_H);
+    for (const item of [layout.company, layout.name, layout.title, layout.employeeLabel,
+      layout.employeeValue, layout.hireLabel, layout.hireValue]) {
+      drawFittedText(ctx, item.text, { ...item, color: "#000000" });
+    }
+    const data = ctx.getImageData(0, 0, ID_W, ID_H).data;
+    const nonBackground = (i) => data[i + 3] > 0 && (data[i] !== 255 || data[i + 1] !== 255 || data[i + 2] !== 255);
+    let edgeCount = 0;
+    for (let x = 0; x < ID_W; x++) {
+      if (nonBackground((x * 4))) edgeCount++;
+      if (nonBackground(((ID_H - 1) * ID_W + x) * 4)) edgeCount++;
+    }
+    for (let y = 0; y < ID_H; y++) {
+      if (nonBackground((y * ID_W) * 4)) edgeCount++;
+      if (nonBackground((y * ID_W + ID_W - 1) * 4)) edgeCount++;
+    }
+    check(`${c.lang}: four-part name fits two lines without edge ink`,
+      edgeCount === 0 && layout.name.maxLines === 2, `edge pixels=${edgeCount}`);
+  }
 }
 
 if (failures > 0) {

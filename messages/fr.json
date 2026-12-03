@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Accomplissez vos tâches en toute confidentialité.. et laissez une trace dans le monde.",
     "heroSub": [
-      "Une plateforme gratuite et entièrement sécurisée pour traiter vos fichiers directement dans le navigateur. Votre utilisation des outils contribue directement à planter des arbres, creuser des puits et soutenir des orphelins."
+      "Une plateforme sûre et gratuite pour traiter vos fichiers dans le navigateur. Les chiffres précis doivent encore être confirmés."
     ],
     "search": "Rechercher un outil… (ex. fusionner PDF)",
     "noResults": "Aucun outil ne correspond à votre recherche.",
@@ -33,23 +33,23 @@
     "why3t": "Instantané par conception",
     "why3d": "Pas de temps d'envoi, pas de file d'attente, pas d'attente de téléchargement. Un fichier de 100 Mo commence à être traité dès que vous le déposez.",
     "impactTitle": "Des outils qui rendent la pareille",
-    "impact1t": "Planter un arbre",
-    "impact1n": "1$",
-    "impact1u": "par dollar",
-    "impact1d": "Chaque dollar plante un arbre réel via nos partenaires.",
-    "impact2t": "Creuser un puits",
-    "impact2n": "1",
-    "impact2u": "puits = village",
-    "impact2d": "Un puits apporte de l'eau propre à toute une communauté.",
-    "impact3t": "Parrainer un orphelin",
-    "impact3n": "1",
-    "impact3u": "parrainage = avenir",
-    "impact3d": "Un parrainage donne à un enfant un foyer, une éducation et un avenir.",
+    "impact1t": "Soutenir la reforestation",
+    "impact1n": "—",
+    "impact1u": "à confirmer",
+    "impact1d": "Les chiffres précis doivent encore être confirmés.",
+    "impact2t": "Soutenir l'accès à l'eau",
+    "impact2n": "—",
+    "impact2u": "à confirmer",
+    "impact2d": "Les chiffres précis doivent encore être confirmés.",
+    "impact3t": "Soutenir les enfants",
+    "impact3n": "—",
+    "impact3u": "à confirmer",
+    "impact3d": "Les chiffres précis doivent encore être confirmés.",
     "impactCta": "Faire un don"
   },
   "privacy": {
     "badge": "Envoyé sur nos serveurs : 0 octet",
-    "note": "Cet outil fonctionne entièrement dans votre navigateur. Votre fichier n'est jamais envoyé où que ce soit."
+    "note": "Cet outil fonctionne entièrement dans votre navigateur. Aucun script tiers ; le seul cookie enregistre votre préférence de langue (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -172,7 +172,17 @@
     "result": "Résultat",
     "savings": "plus petit",
     "preview": "Aperçu",
-    "morePages": "pages supplémentaires"
+    "morePages": "pages supplémentaires",
+    "redactionSearchLabel": "Mots à masquer",
+    "redactionPlaceholder": "nom, numéro de carte, téléphone\nséparez-les par des virgules ou des retours à la ligne",
+    "redactionCount": "{count} termes masqués · {size}",
+    "redactionRasterNote": "Les pages masquées sont exportées sous forme d'images : le texte masqué est supprimé, mais le reste de la page n'est pas consultable ni sélectionnable.",
+    "howToTitle": "Comment l'utiliser",
+    "limitsLabel": "Limites",
+    "privacyLabel": "Confidentialité",
+    "loremModeLabel": "Type de texte",
+    "loremArabic": "Texte factice arabe",
+    "loremLatin": "Lorem ipsum latin"
   },
   "cv": {
     "personal": "Informations personnelles",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "Créateur de CV",
       "desc": "Créez un CV propre à une seule colonne avec des titres clairs, prêt à imprimer ou à enregistrer en PDF.",
-      "long": "Renseignez votre expérience, votre formation et vos compétences. La mise en page est volontairement simple — une colonne, des titres sobres, pas de tableaux ni de graphiques — pour rester facile à lire à l'écran comme sur papier ; les CV longs passent automatiquement sur des pages supplémentaires. Le PDF est généré sous forme d'image haute résolution, son texte n'est donc pas sélectionnable.",
-      "faq1q": "Les systèmes de suivi des candidatures (ATS) peuvent-ils lire le PDF ?",
-      "faq1a": "Non. Le PDF est dessiné sous forme d'image haute résolution pour que l'arabe et les autres écritures s'affichent correctement ; son texte n'est donc pas sélectionnable et les logiciels ATS ne peuvent pas l'analyser. Copiez le texte depuis l'éditeur si vous devez le coller dans un formulaire de candidature.",
+      "long": "Renseignez votre expérience, votre formation et vos compétences. La mise en page est volontairement simple — une colonne, des titres sobres, pas de tableaux ni de graphiques — pour rester facile à lire à l'écran comme sur papier ; les CV longs passent automatiquement sur des pages supplémentaires. Le PDF contient du texte réel et sélectionnable, y compris en arabe, que vous pouvez rechercher et copier.",
+      "faq1q": "Le texte du PDF est-il sélectionnable ?",
+      "faq1a": "Oui. Le PDF contient du texte réel et visible dessiné avec une police prenant en charge l'arabe ; vous pouvez le sélectionner et le copier. Tous les modèles utilisent une seule colonne et les CV longs continuent sur des pages supplémentaires.",
       "faq2q": "Mon CV peut-il faire plus d'une page ?",
       "faq2a": "Oui — le contenu qui ne tient pas sur la première page continue automatiquement sur des pages supplémentaires."
     },
@@ -1053,21 +1063,12 @@
       "faq2q": "Puis-je changer l'orientation de la page ?",
       "faq2a": "Oui. Avec des pages A4, vous pouvez choisir portrait ou paysage ; sinon, la page s'adapte automatiquement à chaque image."
     },
-    "protect-pdf": {
-      "name": "Déverrouiller un PDF",
-      "desc": "Retirez le mot de passe et déverrouillez des fichiers PDF protégés.",
-      "long": "Téléversez un PDF protégé par mot de passe que vous avez le droit d'utiliser et cet outil le ré-enregistre sans le mot de passe, entièrement dans votre navigateur. Le fichier ne quitte jamais votre appareil.",
-      "faq1q": "Quels PDF chiffrés sont pris en charge ?",
-      "faq1a": "Les PDF utilisant un chiffrement par mot de passe courant peuvent généralement être ouverts et ré-enregistrés sans le mot de passe. Certains documents rares ou fortement protégés peuvent ne pas être pris en charge.",
-      "faq2q": "Est-ce vraiment traité localement ?",
-      "faq2a": "Oui. Tout le processus s'exécute sur votre appareil et rien n'est téléversé sur un quelconque serveur."
-    },
     "pdf-redaction": {
-      "name": "Rédaction de PDF",
-      "desc": "Noircissez définitivement le texte sensible de votre PDF.",
-      "long": "Saisissez les mots à masquer et cet outil trouve chaque occurrence sur toutes les pages, peignant des boîtes noires pleines par-dessus avant l'export. Le texte supprimé n'apparaît plus dans la sortie.",
+      "name": "Masquage de données dans un PDF",
+      "desc": "Masquez les mots sensibles dans un PDF. Les pages sont exportées en images pour que le texte masqué soit réellement supprimé.",
+      "long": "Saisissez les mots à masquer : l'outil les cache sur toutes les pages. Les pages sont ensuite exportées en images : les mots masqués sont retirés du fichier, mais le reste du texte n'est plus consultable ni sélectionnable.",
       "faq1q": "Le texte caché est-il vraiment supprimé ?",
-      "faq1a": "Oui. Le texte correspondant est couvert d'un rectangle noir permanent dans le fichier exporté, pas simplement masqué.",
+      "faq1a": "Oui. Les pages sont enregistrées comme images, donc les mots masqués ne figurent plus dans le fichier. Le reste du texte n'est ni sélectionnable ni consultable.",
       "faq2q": "Cela fonctionne-t-il sur les PDF numérisés ?",
       "faq2a": "Cela fonctionne sur les PDF qui contiennent du texte. Les pages numérisées sans couche de texte ne peuvent pas être recherchées pour des mots."
     },
@@ -1081,13 +1082,13 @@
       "faq2a": "Les 14 polices intégrées au format PDF sont toujours disponibles, et vous pouvez téléverser votre propre fichier .ttf ou .otf. Une police téléversée est le seul moyen d'écrire de l'arabe, car les polices intégrées ne couvrent que les caractères latins."
     },
     "pdf-to-audio": {
-      "name": "PDF en audio",
-      "desc": "Écoutez votre PDF en audio parlé.",
-      "long": "Extrayez le texte de votre PDF et faites-le lire à voix haute par le moteur de synthèse vocale intégré de votre navigateur. Réglez la vitesse de lecture, puis conservez le texte extrait en fichier si vous le souhaitez.",
+      "name": "Lire un PDF à voix haute",
+      "desc": "Écoutez votre PDF avec la synthèse vocale du navigateur. Sans téléversement, sans filigrane, sans inscription.",
+      "long": "Extrayez le texte de votre PDF et laissez le navigateur le lire à voix haute. Ajustez la vitesse de lecture et conservez le texte extrait dans un fichier si vous le souhaitez. L'outil lit la parole en temps réel et ne crée pas de fichier audio.",
       "faq1q": "Fonctionne-t-il hors ligne ?",
-      "faq1a": "L'extraction de texte s'exécute localement. La lecture vocale utilise les voix de votre système, qui fonctionnent généralement hors ligne.",
-      "faq2q": "L'audio est-il téléchargé en fichier ?",
-      "faq2a": "La parole est lue en temps réel via votre navigateur. Vous pouvez aussi télécharger le fichier texte extrait pour d'autres usages."
+      "faq1a": "L'extraction du texte se fait localement. La lecture vocale utilise les voix du système, qui fonctionnent généralement hors ligne.",
+      "faq2q": "Puis-je télécharger un fichier audio ?",
+      "faq2a": "Non. La voix est lue en temps réel dans le navigateur. Vous pouvez télécharger le fichier de texte extrait à la place."
     },
     "document-scanner": {
       "name": "Scanner un document",
@@ -1196,11 +1197,20 @@
       "faq1a": "La carte respecte la norme ISO ID-1 (85,6 × 54 mm, la taille d'une carte bancaire ou d'une pièce d'identité), exportée en 300 DPI.",
       "faq2q": "Le code-barres encode-t-il mon numéro d'employé ?",
       "faq2a": "Oui — le code-barres CODE128 et le QR code stockent tous deux l'identifiant d'employé que vous saisissez, afin que le badge puisse être lu par les lecteurs standard."
+    },
+    "unlock-pdf": {
+      "name": "Déverrouiller un PDF",
+      "desc": "Déverrouillez un PDF protégé par mot de passe que vous êtes autorisé à utiliser. La copie déverrouillée est composée d'images de pages.",
+      "long": "Déverrouillez un PDF protégé par mot de passe que vous êtes autorisé à utiliser, entièrement dans votre navigateur. Le fichier ne quitte jamais votre appareil. La copie déverrouillée est composée d'images de pages ; le texte n'est donc ni sélectionnable ni recherchable.",
+      "faq1q": "Quels PDF chiffrés sont pris en charge ?",
+      "faq1a": "Les PDF utilisant un chiffrement par mot de passe courant peuvent généralement être ouverts et enregistrés sans le mot de passe. Certains documents rares ou très protégés peuvent ne pas être pris en charge. Le résultat est une copie en images, donc le texte n'est pas sélectionnable.",
+      "faq2q": "Le traitement est-il vraiment local ?",
+      "faq2a": "Oui. Tout le traitement se déroule sur votre appareil et rien n'est téléversé. La copie déverrouillée est composée d'images de pages ; le texte n'est donc ni sélectionnable ni recherchable."
     }
   },
   "footer": {
-    "rights": "Des outils rapides et sécurisés dans votre navigateur, qui protègent vos données et laissent une trace dans le monde.",
-    "madeBy": "Créé par hoursmedia",
+    "rights": "Aucun script tiers, seulement un cookie de préférence de langue (NEXT_LOCALE).",
+    "madeBy": "Créé par ChooseTools",
     "toolsCol": "Outils",
     "popularCol": "Outils populaires",
     "companyCol": "Entreprise",
@@ -1220,12 +1230,12 @@
         "- Confidentialité. Un fichier qui n'est jamais transmis ne peut être ni divulgué, ni journalisé, ni conservé.",
         "- Rapidité. Pas d'envoi ni de téléchargement — même les gros fichiers sont traités instantanément.",
         "- Aucune limite cachée. Pas de limite de taille, pas de quota journalier, pas de filigrane qui vous pousse vers un plan payant.",
-        "## Langues",
+        "La plateforme est disponible en 11 langues. Les textes sources anglais sont rédigés par notre équipe ; les autres langues sont traduites avec des outils automatiques et améliorées au fur et à mesure des relectures par des locuteurs natifs — certaines pages n'ont pas encore été relues. Les outils spécifiques à l'arabe — suppression des tashkeel, conversion de dates hijri et tafqit — sont conçus pour les utilisateurs arabes, et non adaptés de l'anglais.",
         "La plateforme est disponible en 11 langues. Toutes les explications sont écrites par des humains, pas traduites automatiquement. Les outils spécifiques à l'arabe — comme la suppression des tachkil, la conversion des dates hégiriennes et le tafqit — sont conçus pour les utilisateurs arabophones, pas adaptés de l'anglais.",
         "## Qui est derrière",
-        "ChooseTools est construit et maintenu par hoursmedia. De nouveaux outils sortent régulièrement ; s'il vous en manque un, nous serions ravis d'en entendre parler.",
+        "ChooseTools est construit et maintenu par ChooseTools. De nouveaux outils sortent régulièrement ; s'il vous en manque un, nous serions ravis d'en entendre parler.",
         "## Donner en retour",
-        "Faire vivre ce projet demande du temps et de vraies ressources. S'il vous a aidé, pensez à soutenir les causes de notre page de dons : planter des arbres, apporter de l'eau propre aux communautés et prendre soin des orphelins dans le monde."
+        "Ce projet demande du temps et des ressources réels. S'il vous a aidé, vous pouvez soutenir les causes de notre page de dons ; les chiffres précis doivent encore être confirmés."
       ]
     },
     "contact": {
@@ -1239,20 +1249,18 @@
       "responseTitle": "Délai de réponse",
       "responseDesc": "Généralement un ou deux jours ouvrés.",
       "operatorTitle": "Exploité par",
-      "operatorDesc": "ChooseTools est exploité par hoursmedia, aux Pays-Bas.",
+      "operatorDesc": "Ce site est exploité par {name}. Les informations légales sont en cours de confirmation.",
       "filesTitle": "À propos de vos fichiers",
       "filesDesc": "Comme tout le traitement se fait dans votre navigateur, nous ne pouvons ni voir ni récupérer un fichier sur lequel vous avez travaillé. Pour les problèmes liés à un fichier, décrivez le type de fichier et les étapes qui ont mené au problème."
     },
     "privacy": {
       "title": "Politique de confidentialité",
       "body": [
-        "Dernière mise à jour : juillet 2026. Cette politique explique quelles données ChooseTools (exploité par hoursmedia) traite et ne traite pas lorsque vous utilisez ce site.",
+        "Dernière mise à jour : juillet 2026. Cette politique explique quelles données ChooseTools traite et ne traite pas lorsque vous utilisez ce site.",
         "Vos fichiers. Tous les outils de ce site traitent les fichiers localement dans votre navigateur à l'aide de JavaScript et de WebAssembly. Vos fichiers ne sont jamais téléversés, stockés ni même vus par nos serveurs. Vous pouvez le vérifier en vous déconnectant d'Internet après le chargement d'une page d'outil — l'outil continue de fonctionner.",
-        "Analytics. Nous utilisons des statistiques agrégées respectueuses de la vie privée pour comprendre quels outils sont utilisés et améliorer le site. Cela peut inclure les pages visitées, le type de navigateur, la localisation au niveau du pays et la source de référence. Cela n'inclut jamais le contenu de vos fichiers ou de vos textes.",
-        "Publicité. Ce site peut afficher des publicités servies par Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour diffuser des annonces basées sur vos visites antérieures sur ce site ou d'autres sites. Vous pouvez désactiver la publicité personnalisée en consultant les paramètres des annonces Google (adssettings.google.com). Les visiteurs de l'UE/EEE/Royaume-Uni voient une bannière de consentement conformément au RGPD et se voient servir des publicités non personnalisées sauf si un consentement est donné.",
-        "Cookies. Hormis les cookies publicitaires et de consentement décrits ci-dessus, ce site ne dépose aucun cookie de suivi. Votre préférence de langue peut être stockée localement dans votre navigateur.",
-        "Lettre d'information. Si vous vous abonnez à notre lettre d'information, nous stockons votre adresse e-mail auprès de notre fournisseur d'e-mails uniquement pour vous l'envoyer. Chaque e-mail contient un lien de désabonnement en un clic, et nous utilisons un double opt-in.",
-        "Vos droits. En vertu du RGPD, vous avez le droit d'accéder aux données personnelles que nous détenons sur vous, de les corriger ou de les supprimer (ce qui, pour la plupart des visiteurs, ne représente rien). Contactez-nous via les coordonnées figurant sur la page Contact.",
+        "Scripts tiers. Ce site ne charge aucun script tiers et n'exécute ni analyse ni publicité.",
+        "Cookies. Le seul cookie enregistre votre préférence de langue (NEXT_LOCALE). Aucun autre cookie n'est défini.",
+        "Vos droits. Nous ne collectons aucune donnée personnelle sur les visiteurs.",
         "Modifications. Nous pouvons mettre à jour cette politique à mesure que le site évolue ; la date ci-dessus reflète toujours la dernière révision."
       ]
     },
@@ -1263,56 +1271,55 @@
         "Le service. ChooseTools fournit des utilitaires de fichiers fonctionnant dans le navigateur. Tout le traitement se déroule sur votre appareil ; nous ne recevons jamais vos fichiers et n'avons donc aucune capacité à y accéder, les restaurer ou les sauvegarder.",
         "Utilisation acceptable. Vous pouvez utiliser les outils à toute fin licite, personnelle ou commerciale. Vous ne devez pas tenter de perturber le service, de le parcourir à un volume abusif (scraping) ou de l'utiliser pour traiter des contenus que vous n'avez pas le droit de traiter.",
         "Absence de garantie. Les outils sont fournis « en l'état », sans garantie d'aucune sorte. Bien que nous testions soigneusement chaque outil, il vous incombe de vérifier les résultats avant de vous y fier — conservez toujours vos fichiers d'origine.",
-        "Limitation de responsabilité. Dans la mesure maximale permise par la loi, hoursmedia ne peut être tenu responsable de tout dommage résultant de l'utilisation de ce site, y compris la perte de données. Comme vos fichiers d'origine ne quittent jamais votre appareil et ne sont jamais modifiés par nous, vos originaux restent toujours en votre possession.",
-        "Propriété intellectuelle. Le design, les textes et le code du site sont la propriété de hoursmedia. Les fichiers que vous traitez restent entièrement les vôtres ; nous ne revendiquons aucun droit sur eux.",
+        "Limitation de responsabilité. Dans la mesure maximale permise par la loi, ChooseTools ne peut être tenu responsable de tout dommage résultant de l'utilisation de ce site, y compris la perte de données. Comme vos fichiers d'origine ne quittent jamais votre appareil et ne sont jamais modifiés par nous, vos originaux restent toujours en votre possession.",
+        "Propriété intellectuelle. Le design, les textes et le code du site sont la propriété de ChooseTools. Les fichiers que vous traitez restent entièrement les vôtres ; nous ne revendiquons aucun droit sur eux.",
         "Modifications. Nous pouvons modifier ces conditions ou abandonner des outils à tout moment. La poursuite de l'utilisation après des modifications constitue une acceptation."
       ]
     },
     "donate": {
       "title": "Faire un don",
       "intro": [
-        "ChooseTools est là pour tout le monde et le restera toujours. Mais vous pouvez vous joindre à nous pour donner en retour : planter des arbres, apporter de l'eau propre aux communautés et prendre soin des orphelins du monde entier.",
-        "Chaque cause ci-dessous est une organisation mondiale de confiance. Votre don leur parvient directement : ChooseTools ne touche jamais votre argent et n'en prélève rien."
+        "ChooseTools est pour tout le monde et le restera. Vous pouvez soutenir les causes listées ci-dessous. Les chiffres précis doivent encore être confirmés."
       ],
-      "trustNote": "ChooseTools n'est pas un intermédiaire et ne prélève aucune commission. Les dons vont à 100% directement aux organisations listées ici.",
+      "trustNote": "ChooseTools n'est pas un intermédiaire et ne prélève aucun frais. Les dons vont aux organisations listées ici.",
       "causes": {
         "trees": {
-          "title": "Planter des arbres",
-          "desc": "Un dollar plante un arbre. Soutenir le reboisement restaure les habitats, refroidit le climat et protège la biodiversité."
+          "title": "Soutenir la reforestation",
+          "desc": "Soutenir la reforestation peut restaurer les habitats et protéger la biodiversité. Les chiffres précis doivent encore être confirmés."
         },
         "water": {
-          "title": "Eau propre et puits",
-          "desc": "Creuser des puits et apporter une eau potable propre et sûre aux communautés qui en manquent — une transformation pour la santé et la vie quotidienne."
+          "title": "Soutenir l'accès à l'eau",
+          "desc": "Soutenir l'accès à l'eau potable peut améliorer la santé et la vie quotidienne. Les chiffres précis doivent encore être confirmés."
         },
         "orphans": {
-          "title": "Prendre soin des orphelins",
-          "desc": "Donner aux enfants privés de soins parentaux un foyer aimant, une éducation et un avenir grâce à des organisations mondiales de protection de l'enfance."
+          "title": "Soutenir les enfants",
+          "desc": "Soutenir les enfants privés de soins parentaux peut apporter stabilité, éducation et avenir. Les chiffres précis doivent encore être confirmés."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Une ONG de reforestation qui plante des arbres avec des partenaires dans plus de 80 pays."
+          "desc": "Une association de reforestation qui travaille avec des partenaires locaux."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Emploie des villageois pour restaurer les paysages dégradés et planter des millions d'arbres."
+          "desc": "Soutient la restauration des paysages et la plantation d'arbres localement."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Apporte une eau potable propre et sûre aux communautés des pays en développement."
+          "desc": "Apporte une eau potable sûre aux communautés qui en ont besoin."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Construit des puits et des systèmes d'eau potable pour les communautés d'Afrique subsaharienne."
+          "desc": "Construit des puits et des systèmes d'eau potable pour les communautés qui en ont besoin."
         },
         "sos": {
           "name": "Villages d'Enfants SOS",
-          "desc": "Offre des foyers aimants et une prise en charge aux enfants privés de soins parentaux."
+          "desc": "Offre soin et soutien aux enfants privés de soins parentaux."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "L'agence des Nations unies qui apporte santé, eau potable et éducation aux enfants du monde entier."
+          "desc": "L'agence des Nations unies qui apporte santé, eau potable et éducation aux enfants."
         }
       },
       "donateBtn": "Faire un don",
@@ -1374,10 +1381,58 @@
     "ctaTitle": "Prêt à utiliser {name} ?",
     "openTool": "Ouvrir l'outil",
     "privacyNote": "Sans inscription · vos fichiers ne quittent jamais votre appareil",
-    "backToBlog": "Retour à tous les articles"
+    "backToBlog": "Retour à tous les articles",
+    "bylineBy": "Par {author}",
+    "publishedOn": "Publié le {date}",
+    "updatedOn": "Mis à jour le {date}"
   },
   "common": {
     "skipToContent": "Aller au contenu",
     "changeLanguage": "Changer de langue"
+  },
+  "toolUi": {
+    "downloadImagePng": "Télécharger l'image (PNG)",
+    "codePlaceholder": "Collez votre code ici",
+    "typeTextPlaceholder": "Saisissez votre texte ici",
+    "paperLined": "Réglé",
+    "paperPlain": "Uni",
+    "paperGrid": "Quadrillé",
+    "download": "Télécharger",
+    "reverse": "Inverser",
+    "deleteSelected": "Supprimer la sélection",
+    "crop": "Recadrer",
+    "watermarkPlaceholder": "ex. BROUILLON CONFIDENTIEL",
+    "filterGrayscale": "Niveaux de gris",
+    "filterSepia": "Sépia",
+    "filterInvert": "Inverser",
+    "filterBright": "Luminosité",
+    "filterContrast": "Contraste",
+    "blur": "Flou",
+    "color": "Couleur",
+    "logoOptionalCenter": "Logo facultatif au centre",
+    "changeLogo": "Changer le logo",
+    "uploadLogo": "Téléverser le logo",
+    "removeLogo": "Retirer",
+    "caseUpper": "MAJUSCULES",
+    "caseLower": "minuscules",
+    "caseTitle": "Majuscule à chaque mot",
+    "caseSentence": "Majuscule en début de phrase",
+    "regex": "Expression régulière",
+    "javascript": "JavaScript",
+    "slug": "Slug",
+    "format": "Formater",
+    "minify": "Minifier",
+    "encode": "Encoder →",
+    "decode": "← Décoder",
+    "binaryToText": "Texte → 01",
+    "textToBinary": "01 → Texte",
+    "parseError": "Impossible d'analyser l'entrée.",
+    "salesTax": "Taxe de vente",
+    "taxNone": "Aucune",
+    "term": "terme",
+    "redacted": "masqué",
+    "suggestedLanguage": "Cette page est en {current}. La voir en {suggested} ?",
+    "switchLanguage": "Basculer",
+    "dismissLanguage": "Fermer la suggestion de langue"
   }
 }

@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Get your tasks done privately — and make an impact in the world.",
     "heroSub": [
-      "A completely safe, free platform to process your files right in your browser. Your use of the tools directly contributes to planting trees, digging wells, and caring for orphans."
+      "A safe, free platform to process your files in your browser. Cause-specific figures are to be confirmed."
     ],
     "search": "Search tools… (e.g. merge PDF)",
     "noResults": "No tool matches your search.",
@@ -33,23 +33,23 @@
     "why3t": "Instant by design",
     "why3d": "No upload time, no queue, no download wait. A 100 MB file starts processing the moment you drop it.",
     "impactTitle": "Tools that give back",
-    "impact1t": "Plant a tree",
-    "impact1n": "1$",
-    "impact1u": "per dollar",
-    "impact1d": "Every dollar plants one real tree through our partners.",
-    "impact2t": "Dig a well",
-    "impact2n": "1",
-    "impact2u": "well = village",
-    "impact2d": "One well brings clean water to an entire community.",
-    "impact3t": "Sponsor an orphan",
-    "impact3n": "1",
-    "impact3u": "sponsorship = future",
-    "impact3d": "One sponsorship gives a child a home, education and a future.",
+    "impact1t": "Support reforestation",
+    "impact1n": "—",
+    "impact1u": "to be confirmed",
+    "impact1d": "Specific figures are to be confirmed.",
+    "impact2t": "Support clean water",
+    "impact2n": "—",
+    "impact2u": "to be confirmed",
+    "impact2d": "Specific figures are to be confirmed.",
+    "impact3t": "Support children",
+    "impact3n": "—",
+    "impact3u": "to be confirmed",
+    "impact3d": "Specific figures are to be confirmed.",
     "impactCta": "Donate now"
   },
   "privacy": {
     "badge": "Uploaded to our servers: 0 bytes",
-    "note": "This tool runs entirely in your browser. Your file is never sent anywhere."
+    "note": "This tool runs entirely in your browser. No third-party scripts; the only cookie is your language preference (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -172,7 +172,17 @@
     "result": "Result",
     "savings": "smaller",
     "preview": "Preview",
-    "morePages": "more pages"
+    "morePages": "more pages",
+    "redactionSearchLabel": "Words to hide",
+    "redactionPlaceholder": "name, card number, phone\nseparate with commas or lines",
+    "redactionCount": "{count} terms redacted · {size}",
+    "redactionRasterNote": "Redacted pages are exported as images: the hidden text is removed, but the rest of the page is not searchable or selectable.",
+    "howToTitle": "How to use",
+    "limitsLabel": "Limits",
+    "privacyLabel": "Privacy",
+    "loremModeLabel": "Text type",
+    "loremArabic": "Arabic placeholder",
+    "loremLatin": "Latin lorem ipsum"
   },
   "cv": {
     "personal": "Personal details",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "CV / Resume Builder",
       "desc": "Build a clean, single-column CV with clear headings, ready to print or save as PDF. Free, offline, runs in your browser — no uploads, no accounts.",
-      "long": "Fill in your experience, education and skills. The layout is deliberately simple — one column, plain headings, no tables or graphics — so it stays easy to read on screen and on paper, and long CVs automatically flow onto extra pages. The PDF keeps your layout and includes a hidden text layer, so text is searchable and can be copied or read by résumé parsers. For the most parser-friendly result choose the single-column Classic template and avoid decorative sidebars.",
-      "faq1q": "Can applicant tracking systems (ATS) read the PDF?",
-      "faq1a": "Yes. The PDF includes a hidden text layer, so its text is searchable and can be copied or read by résumé parsers. For the most parser-friendly result choose the single-column Classic template and avoid decorative sidebars.",
+      "long": "Fill in your experience, education and skills. The layout is deliberately simple — one column, plain headings, no tables or graphics — so it stays easy to read on screen and on paper, and long CVs automatically flow onto extra pages. The PDF contains real, selectable text including Arabic, so you can search and copy it.",
+      "faq1q": "Is the text in the PDF selectable?",
+      "faq1a": "Yes. The PDF contains real, visible text drawn with an Arabic-capable font, so you can select and copy it. All templates use a single column and long CVs flow onto extra pages.",
       "faq2q": "Can my résumé have more than one page?",
       "faq2a": "Yes — content that doesn't fit the first page automatically continues onto additional pages."
     },
@@ -1053,21 +1063,12 @@
       "faq2q": "Can I change the page orientation?",
       "faq2a": "Yes. When using A4 pages you can pick portrait or landscape; otherwise the page fits each image automatically."
     },
-    "protect-pdf": {
-      "name": "Remove PDF Password",
-      "desc": "Upload a password-protected PDF you have permission to use and this tool re-saves it without the password, entirely in your browser. The unlocked copy is made of page images.",
-      "long": "Upload a password-protected PDF you have permission to use and this tool re-saves it without the password, entirely in your browser. The file never leaves your device. The unlocked copy is made of page images, so text can't be selected or searched.",
-      "faq1q": "Which encrypted PDFs are supported?",
-      "faq1a": "PDFs that use common password encryption can usually be opened and re-saved without the password. Some rare or strongly protected documents may not be supported. The result is an image-based copy, so text is not selectable.",
-      "faq2q": "Is it really processed locally?",
-      "faq2a": "Yes. The entire process runs on your device and nothing is uploaded to any server. The unlocked copy is made of page images, so text can't be selected or searched."
-    },
     "pdf-redaction": {
       "name": "PDF Redaction",
-      "desc": "Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export.",
-      "long": "Type the words you want hidden and this tool finds every occurrence across all pages, painting solid black boxes over them before you export. The removed text no longer appears in the output.",
+      "desc": "Hide sensitive words in a PDF. Pages are exported as images so the hidden text is really gone.",
+      "long": "Type the words you want hidden and this tool finds every occurrence across all pages and blacks them out. The pages are then exported as images: the hidden words are removed from the file, but the rest of the page is no longer searchable or selectable.",
       "faq1q": "Is the hidden text really removed?",
-      "faq1a": "Yes. The matching text is covered with a permanent black rectangle in the exported file, not merely hidden.",
+      "faq1a": "Yes. Pages are exported as images, so the hidden words are not in the file at all. Note that the remaining text is not selectable or searchable.",
       "faq2q": "Does it work on scanned PDFs?",
       "faq2a": "It works on PDFs that contain text. Scanned pages without a text layer cannot be searched for words."
     },
@@ -1081,13 +1082,13 @@
       "faq2a": "The 14 fonts built into the PDF format are always available, and you can upload your own .ttf or .otf file. An uploaded font is the only way to write Arabic, because the built-in fonts cover Latin characters only."
     },
     "pdf-to-audio": {
-      "name": "PDF to Audio",
-      "desc": "Listen to your PDF as spoken audio. Free, private, runs in your browser — no uploads, no watermarks. Try it free — no sign-up required.",
-      "long": "Extract the text from your PDF and play it back aloud using your browser built-in speech engine. Adjust the reading speed, then keep the extracted text as a file if you like.",
+      "name": "Read PDF aloud",
+      "desc": "Read your PDF aloud in your browser with speech playback. No uploads, no watermarks, no sign-up.",
+      "long": "Extract the text from your PDF and have your browser read it aloud. Adjust the reading speed and keep the extracted text as a file if you like. This tool plays speech in real time; it does not create an audio download.",
       "faq1q": "Does it work offline?",
-      "faq1a": "The text extraction runs locally. Speech playback uses your system voices, which usually work offline.",
-      "faq2q": "Is the audio downloaded as a file?",
-      "faq2a": "Speech plays in real time through your browser. You can also download the extracted text file for other uses."
+      "faq1a": "Text extraction runs locally. Speech playback uses your system voices, which usually work offline.",
+      "faq2q": "Can I download an audio file?",
+      "faq2a": "No. Speech plays in real time through your browser. You can download the extracted text file instead."
     },
     "document-scanner": {
       "name": "Document Scanner",
@@ -1196,11 +1197,20 @@
       "faq1a": "The card matches the ISO ID-1 standard (85.6 × 54 mm, the size of a credit card or national ID), exported at 300 DPI.",
       "faq2q": "Does the barcode encode my employee number?",
       "faq2a": "Yes – the CODE128 barcode and the QR code both store the employee ID you enter, so the badge can be scanned by standard readers."
+    },
+    "unlock-pdf": {
+      "name": "Unlock PDF",
+      "desc": "Unlock a password-protected PDF you have permission to use. The unlocked copy is made of page images.",
+      "long": "Unlock a password-protected PDF you have permission to use, entirely in your browser. The file never leaves your device. The unlocked copy is made of page images, so text cannot be selected or searched.",
+      "faq1q": "Which encrypted PDFs are supported?",
+      "faq1a": "PDFs using common password encryption can usually be opened and saved without the password. Rare or strongly protected documents may not be supported. The result is an image-based copy, so text is not selectable.",
+      "faq2q": "Is it really processed locally?",
+      "faq2a": "Yes. The entire process runs on your device and nothing is uploaded. The unlocked copy is made of page images, so text cannot be selected or searched."
     }
   },
   "footer": {
-    "rights": "Fast, safe tools in your browser that protect your data and make an impact in the world.",
-    "madeBy": "Built by hoursmedia",
+    "rights": "No third-party scripts, only a language-preference cookie (NEXT_LOCALE).",
+    "madeBy": "Built by ChooseTools",
     "toolsCol": "Tools",
     "popularCol": "Popular tools",
     "companyCol": "Company",
@@ -1220,12 +1230,11 @@
         "- Privacy. A file that is never transmitted cannot be leaked, logged or retained by anyone.",
         "- Speed. No upload or download time — even large files process instantly.",
         "- No hidden limits. No size caps, no daily quotas, no watermarks pushing you toward a paid plan.",
-        "## Languages",
-        "The platform is available in 11 languages. All explanations are written by people, not machine-translated. Arabic-specific tools — like tashkeel removal, Hijri date conversion and tafqit — are built for Arabic users, not adapted from English.",
+        "The platform is available in 11 languages. English source text is written by our team; other languages are translated with automated tools and improved over time as native reviews are completed — some pages have not been reviewed by a native speaker yet. Arabic-specific tools — like tashkeel removal, Hijri date conversion and tafqit — are built for Arabic users, not adapted from English.",
         "## Who is behind it",
-        "ChooseTools is built and maintained by hoursmedia. New tools ship regularly; if one is missing, we would like to hear about it.",
+        "ChooseTools is built and maintained by ChooseTools. New tools ship regularly; if one is missing, we would like to hear about it.",
         "## Give back",
-        "Running this project takes real time and resources. If it has helped you, consider supporting the causes on our Donate page: plant trees, bring clean water to communities and care for orphans worldwide."
+        "Running this project takes real time and resources. If it has helped you, you can support the causes on our Donate page; specific figures are to be confirmed."
       ]
     },
     "contact": {
@@ -1239,20 +1248,18 @@
       "responseTitle": "Response time",
       "responseDesc": "Usually one or two business days.",
       "operatorTitle": "Operated by",
-      "operatorDesc": "ChooseTools is operated by hoursmedia, Netherlands.",
+      "operatorDesc": "This site is operated by {name}. Legal details are being confirmed.",
       "filesTitle": "About your files",
       "filesDesc": "Because all processing happens in your browser, we cannot see or recover any file you worked on. For file-specific issues, please describe the file type and the steps that led to the problem."
     },
     "privacy": {
       "title": "Privacy Policy",
       "body": [
-        "Last updated: July 2026. This policy explains what data ChooseTools (operated by hoursmedia) does and does not process when you use this website.",
+        "Last updated: July 2026. This policy explains what data ChooseTools does and does not process when you use this website.",
         "Your files. All tools on this site process files locally in your browser using JavaScript and WebAssembly. Your files are never uploaded to, stored on, or seen by our servers. You can verify this by disconnecting from the internet after a tool page loads — the tool keeps working.",
-        "Analytics. We use privacy-respecting aggregate analytics to understand which tools are used and improve the site. This may include pages visited, browser type, country-level location and referral source. It never includes the content of your files or texts.",
-        "Advertising. This site may display advertisements served by Google AdSense. Google and its partners may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalized advertising by visiting Google Ads Settings (adssettings.google.com). EU/EEA/UK visitors are shown a consent banner in accordance with the GDPR and are served non-personalized ads unless consent is given.",
-        "Cookies. Apart from the advertising and consent cookies described above, this site sets no tracking cookies. Your language preference may be stored locally in your browser.",
-        "Newsletter. If you subscribe to our newsletter, we store your email address with our email provider solely to send you the newsletter. Every email contains a one-click unsubscribe link, and we use double opt-in.",
-        "Your rights. Under the GDPR you have the right to access, correct or delete personal data we hold about you (which, for most visitors, is none). Contact us using the details on the Contact page.",
+        "Third-party scripts. This site loads no third-party scripts and runs no analytics or advertising.",
+        "Cookies. The only cookie is your language preference (NEXT_LOCALE). No other cookies are set.",
+        "Your rights. We do not collect personal data about visitors.",
         "Changes. We may update this policy as the site evolves; the date above always reflects the latest revision."
       ]
     },
@@ -1263,56 +1270,55 @@
         "The service. ChooseTools provides browser-based file utilities. All processing happens on your device; we never receive your files and therefore have no ability to access, restore or back them up.",
         "Acceptable use. You may use the tools for any lawful purpose, personal or commercial. You may not attempt to disrupt the service, scrape it at abusive volume, or use it to process material you have no right to process.",
         "No warranty. The tools are provided “as is”, without warranty of any kind. While we test every tool carefully, you are responsible for verifying results before relying on them — always keep your original files.",
-        "Limitation of liability. To the maximum extent permitted by law, hoursmedia is not liable for any damages arising from the use of this site, including data loss. Since your original files never leave your device and are never modified by us, your originals always remain in your possession.",
-        "Intellectual property. The site design, texts and code are the property of hoursmedia. The files you process remain entirely yours; we claim no rights over them.",
+        "Limitation of liability. To the maximum extent permitted by law, ChooseTools is not liable for any damages arising from the use of this site, including data loss. Since your original files never leave your device and are never modified by us, your originals always remain in your possession.",
+        "Intellectual property. The site design, texts and code are the property of ChooseTools. The files you process remain entirely yours; we claim no rights over them.",
         "Changes. We may modify these terms or discontinue tools at any time. Continued use after changes constitutes acceptance."
       ]
     },
     "donate": {
       "title": "Donate",
       "intro": [
-        "ChooseTools is for everyone, and it always will be. Join us in giving back: plant trees, bring clean water to communities, and care for orphans around the world.",
-        "Every cause below is a trusted global organization. Your donation goes directly to them — ChooseTools never touches your money and takes nothing from it."
+        "ChooseTools is for everyone, and it always will be. You can support the causes listed below. Specific figures are to be confirmed."
       ],
-      "trustNote": "ChooseTools is not an intermediary and takes no fee. Donations go 100% directly to the organizations listed here.",
+      "trustNote": "ChooseTools is not an intermediary and takes no fee. Donations go to the organizations listed here.",
       "causes": {
         "trees": {
-          "title": "Plant trees",
-          "desc": "One dollar plants one tree. Supporting reforestation restores habitats, cools the climate and protects biodiversity."
+          "title": "Support reforestation",
+          "desc": "Supporting reforestation can restore habitats and protect biodiversity. Specific figures are to be confirmed."
         },
         "water": {
-          "title": "Clean water & wells",
-          "desc": "Dig wells and bring clean, safe drinking water to communities that lack it — transforming health and daily life."
+          "title": "Support clean water",
+          "desc": "Supporting access to clean drinking water can improve health and daily life. Specific figures are to be confirmed."
         },
         "orphans": {
-          "title": "Care for orphans",
-          "desc": "Give children without parental care a loving home, education and a future through global child-care organizations."
+          "title": "Support children",
+          "desc": "Supporting children without parental care can help provide stability, education and a future. Specific figures are to be confirmed."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "A reforestation nonprofit that plants trees with partners in more than 80 countries."
+          "desc": "A reforestation nonprofit working with local partners."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Employs local villagers to restore degraded landscapes and plant millions of trees."
+          "desc": "Supports local landscape restoration and tree planting."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Brings clean, safe drinking water to communities in developing countries."
+          "desc": "Brings clean, safe drinking water to communities in need."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Builds wells and clean water systems for communities in sub-Saharan Africa."
+          "desc": "Builds wells and clean water systems for communities in need."
         },
         "sos": {
           "name": "SOS Children's Villages",
-          "desc": "Provides loving homes and care for children without parental care."
+          "desc": "Provides care and support for children without parental care."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "The United Nations agency delivering healthcare, clean water and education to children worldwide."
+          "desc": "The United Nations agency delivering healthcare, clean water and education to children."
         }
       },
       "donateBtn": "Donate",
@@ -1374,10 +1380,58 @@
     "relatedPostsTitle": "Related guides",
     "relatedPostsHint": "Read the guide",
     "prevPost": "Previous guide",
-    "nextPost": "Next guide"
+    "nextPost": "Next guide",
+    "bylineBy": "By {author}",
+    "publishedOn": "Published {date}",
+    "updatedOn": "Updated {date}"
   },
   "common": {
     "skipToContent": "Skip to content",
     "changeLanguage": "Change language"
+  },
+  "toolUi": {
+    "downloadImagePng": "Download image (PNG)",
+    "codePlaceholder": "Paste your code here",
+    "typeTextPlaceholder": "Type your text here",
+    "paperLined": "Lined",
+    "paperPlain": "Plain",
+    "paperGrid": "Grid",
+    "download": "Download",
+    "reverse": "Reverse",
+    "deleteSelected": "Delete selected",
+    "crop": "Crop",
+    "watermarkPlaceholder": "e.g. CONFIDENTIAL DRAFT",
+    "filterGrayscale": "Grayscale",
+    "filterSepia": "Sepia",
+    "filterInvert": "Invert",
+    "filterBright": "Bright",
+    "filterContrast": "Contrast",
+    "blur": "Blur",
+    "color": "Color",
+    "logoOptionalCenter": "Logo optional center",
+    "changeLogo": "Change logo",
+    "uploadLogo": "Upload logo",
+    "removeLogo": "Remove",
+    "caseUpper": "UPPERCASE",
+    "caseLower": "lowercase",
+    "caseTitle": "Title Case",
+    "caseSentence": "Sentence case",
+    "regex": "Regex",
+    "javascript": "JavaScript",
+    "slug": "Slug",
+    "format": "Format",
+    "minify": "Minify",
+    "encode": "Encode →",
+    "decode": "← Decode",
+    "binaryToText": "Text → 01",
+    "textToBinary": "01 → Text",
+    "parseError": "Could not parse the input.",
+    "salesTax": "Sales Tax",
+    "taxNone": "None",
+    "term": "term",
+    "redacted": "redacted",
+    "suggestedLanguage": "This page is in {current}. View it in {suggested}?",
+    "switchLanguage": "Switch",
+    "dismissLanguage": "Dismiss language suggestion"
   }
 }

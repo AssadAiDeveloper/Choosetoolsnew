@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "PDF'i Çevrimiçi Ücretsiz Düzenleme: Tarayıcıda Metin, Görüntü ve Düzeni Değiştirin",
   "description": "ChooseTools ile PDF'i çevrimiçi ücretsiz düzenleyin. Canlı önizleme ve tam gizlilikle tarayıcınızda metni değiştirin, görüntüleri değiştirin ve düzeni ayarlayın. Kurulum yok, yükleme yok, filigran yok.",
-  "keywords": ["pdf düzenleme", "pdf'i çevrimiçi ücretsiz düzenleme", "pdf'te metin düzenleme", "ücretsiz pdf düzenleyici", "pdf belgesini değiştirme", "yüklemeden pdf düzenleme", "pdf içeriğini değiştirme"],
+  "keywords": [
+    "pdf düzenleme",
+    "pdf'i çevrimiçi ücretsiz düzenleme",
+    "pdf'te metin düzenleme",
+    "ücretsiz pdf düzenleyici",
+    "pdf belgesini değiştirme",
+    "yüklemeden pdf düzenleme",
+    "pdf içeriğini değiştirme"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "Son Rötuşun Bir Parçası Olarak Düzenleme",
       "paragraphs": [
-        "Yaygın son geçiş, düzenlemeleri gönderimden önce [compress-pdf:sıkıştırma], [watermark-pdf:filigran ekleme] ve [protect-pdf:şifreleme] ile birleştirir.",
+        "Yaygın son geçiş, metin düzeltmelerini [compress-pdf:sıkıştırma] ve [watermark-pdf:filigran ekleme] ile birleştirir; kaynak parola korumalıysa gönderimden önce [unlock-pdf:PDF kilidini aç] ile açın.",
         "Tek sayfalık bir düzeltme artık koca bir masaüstü paketini açmaya mal olmaz.",
         "Ücretsiz tarayıcı tabanlı düzenleme, «neredeyse final» ile «gönderildi» arasındaki boşluğu kapatır."
       ]

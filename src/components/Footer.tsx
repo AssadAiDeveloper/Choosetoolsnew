@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { CATEGORIES, POPULAR_SLUGS, TOOLS } from "@/lib/tools";
 import { SOCIAL_LINKS } from "@/lib/site";
+import { OPERATOR } from "@/lib/operator";
 import { Logo } from "./Logo";
 import { LanguageLinks } from "./LanguageLinks";
 
@@ -87,7 +88,7 @@ export function Footer() {
         </div>
         <LanguageLinks />
         <p className="mx-auto max-w-6xl px-4 py-5 text-center font-mono text-[11px] tracking-wide text-slate-600 dark:text-slate-400">
-          {t("madeBy")} · © {new Date().getFullYear()} ChooseTools
+          {t("madeBy").replace(/ChooseTools/g, OPERATOR.displayName)} · © {new Date().getFullYear()} {OPERATOR.displayName}
         </p>
       </div>
     </footer>

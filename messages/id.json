@@ -21,7 +21,7 @@
   "home": {
     "heroTitle": "Selesaikan tugas Anda dengan privasi.. dan buat jejak di dunia.",
     "heroSub": [
-      "Platform gratis yang sepenuhnya aman untuk memproses file Anda langsung di peramban. Penggunaan alat Anda berkontribusi langsung untuk menanam pohon, menggali sumur, dan merawat anak yatim."
+      "Platform aman dan gratis untuk memproses berkas di browser. Angka spesifik untuk penyebab ini masih perlu dikonfirmasi."
     ],
     "search": "Cari alat… (mis. gabungkan PDF)",
     "noResults": "Tidak ada alat yang cocok dengan pencarian Anda.",
@@ -33,23 +33,23 @@
     "why3t": "Instan sejak dirancang",
     "why3d": "Tanpa waktu unggah, tanpa antrean, tanpa menunggu unduhan. Berkas 100 MB mulai diproses begitu Anda menaruhnya.",
     "impactTitle": "Alat yang memberi kembali",
-    "impact1t": "Tanam pohon",
-    "impact1n": "1$",
-    "impact1u": "per dolar",
-    "impact1d": "Setiap dolar menanam satu pohon nyata melalui mitra kami.",
-    "impact2t": "Gali sumur",
-    "impact2n": "1",
-    "impact2u": "sumur = desa",
-    "impact2d": "Satu sumur membawa air bersih ke seluruh komunitas.",
-    "impact3t": "Bantu anak yatim",
-    "impact3n": "1",
-    "impact3u": "sponsor = masa depan",
-    "impact3d": "Satu sponsor memberi anak rumah, pendidikan, dan masa depan.",
+    "impact1t": "Dukung penghijauan",
+    "impact1n": "—",
+    "impact1u": "masih perlu dikonfirmasi",
+    "impact1d": "Angka spesifik masih perlu dikonfirmasi.",
+    "impact2t": "Dukung air bersih",
+    "impact2n": "—",
+    "impact2u": "masih perlu dikonfirmasi",
+    "impact2d": "Angka spesifik masih perlu dikonfirmasi.",
+    "impact3t": "Dukung anak-anak",
+    "impact3n": "—",
+    "impact3u": "masih perlu dikonfirmasi",
+    "impact3d": "Angka spesifik masih perlu dikonfirmasi.",
     "impactCta": "Donasi sekarang"
   },
   "privacy": {
     "badge": "Diunggah ke server kami: 0 byte",
-    "note": "Alat ini berjalan sepenuhnya di peramban Anda. Berkas Anda tidak pernah dikirim ke mana pun."
+    "note": "Alat ini berjalan sepenuhnya di browser Anda. Tidak ada skrip pihak ketiga; satu-satunya cookie menyimpan preferensi bahasa (NEXT_LOCALE)."
   },
   "categories": {
     "pdf": {
@@ -172,7 +172,17 @@
     "result": "Hasil",
     "savings": "lebih kecil",
     "preview": "Pratinjau",
-    "morePages": "halaman lainnya"
+    "morePages": "halaman lainnya",
+    "redactionSearchLabel": "Kata yang disembunyikan",
+    "redactionPlaceholder": "nama, nomor kartu, telepon\npisahkan dengan koma atau baris baru",
+    "redactionCount": "{count} kata disembunyikan · {size}",
+    "redactionRasterNote": "Halaman yang disunting diekspor sebagai gambar: teks yang disembunyikan dihapus, tetapi bagian lain halaman tidak dapat dicari atau dipilih.",
+    "howToTitle": "Cara menggunakan",
+    "limitsLabel": "Batasan",
+    "privacyLabel": "Privasi",
+    "loremModeLabel": "Jenis teks",
+    "loremArabic": "Teks placeholder Arab",
+    "loremLatin": "Lorem ipsum Latin"
   },
   "cv": {
     "personal": "Data pribadi",
@@ -966,9 +976,9 @@
     "cv-builder": {
       "name": "Pembuat CV",
       "desc": "Buat résumé satu kolom yang bersih dengan judul jelas, siap dicetak atau disimpan sebagai PDF.",
-      "long": "Isi pengalaman, pendidikan, dan keterampilan Anda. Tata letaknya sengaja dibuat sederhana — satu kolom, judul polos, tanpa tabel atau grafis — agar tetap mudah dibaca di layar dan di kertas, dan résumé panjang otomatis mengalir ke halaman tambahan. PDF dibuat sebagai gambar beresolusi tinggi, sehingga teksnya tidak dapat dipilih.",
-      "faq1q": "Bisakah sistem pelacak pelamar (ATS) membaca PDF?",
-      "faq1a": "Tidak. PDF digambar sebagai gambar beresolusi tinggi agar bahasa Arab dan aksara lain tampil dengan benar, yang berarti teksnya tidak dapat dipilih dan perangkat lunak ATS tidak dapat mengurainya. Salin teks dari editor jika Anda perlu menempelkannya ke formulir lamaran.",
+      "long": "Isi pengalaman, pendidikan, dan keterampilan Anda. Tata letaknya sengaja dibuat sederhana — satu kolom, judul jelas, tanpa tabel atau grafis — agar tetap mudah dibaca di layar dan di kertas, dan CV panjang otomatis mengalir ke halaman tambahan. PDF berisi teks asli yang dapat dipilih, termasuk bahasa Arab, sehingga dapat dicari dan disalin.",
+      "faq1q": "Apakah teks dalam PDF dapat dipilih?",
+      "faq1a": "Ya. PDF berisi teks asli dan terlihat yang digambar dengan font pendukung bahasa Arab, sehingga dapat Anda pilih dan salin. Semua templat menggunakan satu kolom dan CV panjang mengalir ke halaman tambahan.",
       "faq2q": "Bisakah résumé saya memiliki lebih dari satu halaman?",
       "faq2a": "Ya — konten yang tidak muat di halaman pertama otomatis berlanjut ke halaman tambahan."
     },
@@ -1053,21 +1063,12 @@
       "faq2q": "Bisakah saya mengubah orientasi halaman?",
       "faq2a": "Ya. Saat menggunakan halaman A4 Anda dapat memilih potret atau lanskap; jika tidak, halaman menyesuaikan dengan setiap gambar secara otomatis."
     },
-    "protect-pdf": {
-      "name": "Buka Kunci PDF",
-      "desc": "Buka kunci dan hapus kata sandi dari file PDF.",
-      "long": "Unggah PDF berproteksi kata sandi yang Anda berhak gunakan dan alat ini menyimpannya ulang tanpa kata sandi, sepenuhnya di peramban Anda. Berkas tidak pernah meninggalkan perangkat Anda.",
-      "faq1q": "PDF terenkripsi apa saja yang didukung?",
-      "faq1a": "PDF yang menggunakan enkripsi kata sandi umum biasanya dapat dibuka dan disimpan ulang tanpa kata sandi. Beberapa dokumen langka atau yang diproteksi kuat mungkin tidak didukung.",
-      "faq2q": "Apakah benar-benar diproses secara lokal?",
-      "faq2a": "Ya. Seluruh proses berjalan di perangkat Anda dan tidak ada yang diunggah ke server mana pun."
-    },
     "pdf-redaction": {
-      "name": "Redaksi PDF",
-      "desc": "Hitungam teks sensitif secara permanen dalam PDF Anda.",
-      "long": "Ketik kata-kata yang ingin disembunyikan dan alat ini menemukan setiap kemunculannya di semua halaman, mengecat kotak hitam pejal di atasnya sebelum Anda mengekspor. Teks yang dihapus tidak lagi muncul di keluaran.",
+      "name": "Penyembunyian data dalam PDF",
+      "desc": "Sembunyikan kata sensitif dalam PDF. Halaman diekspor sebagai gambar agar teks yang disembunyikan benar-benar hilang.",
+      "long": "Ketik kata yang ingin disembunyikan; alat ini menutupinya di semua halaman. Halaman lalu diekspor sebagai gambar: kata yang disembunyikan dihapus dari berkas, tetapi bagian lain tidak dapat dicari atau dipilih.",
       "faq1q": "Apakah teks tersembunyi benar-benar dihapus?",
-      "faq1a": "Ya. Teks yang cocok ditutup dengan persegi panjang hitam permanen di berkas yang diekspor, bukan sekadar disembunyikan.",
+      "faq1a": "Ya. Halaman disimpan sebagai gambar, jadi kata yang disembunyikan tidak ada lagi dalam berkas. Teks lainnya tidak dapat dipilih atau dicari.",
       "faq2q": "Apakah ini berfungsi pada PDF pindaian?",
       "faq2a": "Ini berfungsi pada PDF yang mengandung teks. Halaman pindaian tanpa lapisan teks tidak dapat dicari kata-katanya."
     },
@@ -1081,13 +1082,13 @@
       "faq2a": "Keempat belas font yang tertanam dalam format PDF selalu tersedia, dan Anda dapat mengunggah berkas .ttf atau .otf sendiri. Font yang diunggah adalah satu-satunya cara menulis Arab karena font bawaan hanya mencakup karakter Latin."
     },
     "pdf-to-audio": {
-      "name": "PDF ke Audio",
-      "desc": "Dengarkan PDF Anda sebagai audio yang diucapkan.",
-      "long": "Ekstrak teks dari PDF Anda dan putar kembali dengan lantang menggunakan mesin ucapan bawaan peramban Anda. Sesuaikan kecepatan baca, lalu simpan teks yang diekstrak sebagai berkas jika Anda suka.",
-      "faq1q": "Apakah ini berfungsi secara offline?",
-      "faq1a": "Ekstraksi teks berjalan secara lokal. Pemutaran ucapan menggunakan suara sistem Anda, yang biasanya berfungsi secara offline.",
-      "faq2q": "Apakah audionya diunduh sebagai berkas?",
-      "faq2a": "Ucapan diputar secara real-time melalui peramban Anda. Anda juga dapat mengunduh berkas teks yang diekstrak untuk keperluan lain."
+      "name": "Bacakan PDF dengan suara",
+      "desc": "Dengarkan PDF Anda dengan suara browser. Tanpa unggahan, tanpa watermark, tanpa pendaftaran.",
+      "long": "Ekstrak teks dari PDF Anda dan biarkan browser membacakannya dengan suara. Atur kecepatan membaca dan simpan teks yang diekstrak sebagai berkas jika mau. Alat ini memutar suara secara langsung dan tidak membuat berkas audio.",
+      "faq1q": "Apakah bekerja offline?",
+      "faq1a": "Ekstraksi teks berjalan secara lokal. Pemutaran suara menggunakan suara sistem, yang biasanya bekerja offline.",
+      "faq2q": "Bisakah saya mengunduh berkas audio?",
+      "faq2a": "Tidak. Suara diputar langsung di browser. Anda dapat mengunduh berkas teks yang diekstrak sebagai gantinya."
     },
     "document-scanner": {
       "name": "Pindai Dokumen",
@@ -1196,11 +1197,20 @@
       "faq1a": "Kartu mengikuti standar ISO ID-1 (85,6 × 54 mm, ukuran kartu kredit atau KTP), diekspor pada 300 DPI.",
       "faq2q": "Apakah kode batang menyimpan nomor karyawan saya?",
       "faq2a": "Ya — kode batang CODE128 dan kode QR sama-sama menyimpan ID karyawan yang Anda masukkan, sehingga lencana dapat dipindai oleh pemindai standar."
+    },
+    "unlock-pdf": {
+      "name": "Buka Kunci PDF",
+      "desc": "Buka kunci PDF berkata sandi yang boleh Anda gunakan. Salinan yang terbuka terdiri dari gambar halaman.",
+      "long": "Buka kunci PDF berkata sandi yang boleh Anda gunakan, sepenuhnya di browser Anda. Berkas tidak pernah meninggalkan perangkat Anda. Salinan yang terbuka terdiri dari gambar halaman, sehingga teks tidak dapat dipilih atau dicari.",
+      "faq1q": "PDF terenkripsi mana yang didukung?",
+      "faq1a": "PDF dengan enkripsi kata sandi umum biasanya dapat dibuka dan disimpan tanpa kata sandi. Dokumen langka atau sangat terlindungi mungkin tidak didukung. Hasilnya adalah salinan berbasis gambar, sehingga teks tidak dapat dipilih.",
+      "faq2q": "Apakah benar-benar diproses secara lokal?",
+      "faq2a": "Ya. Seluruh proses berjalan di perangkat Anda dan tidak ada yang diunggah. Salinan yang terbuka terdiri dari gambar halaman, sehingga teks tidak dapat dipilih atau dicari."
     }
   },
   "footer": {
-    "rights": "Alat cepat dan aman di peramban Anda yang melindungi data Anda dan membuat jejak di dunia.",
-    "madeBy": "Dibuat oleh hoursmedia",
+    "rights": "Tanpa skrip pihak ketiga, hanya cookie preferensi bahasa (NEXT_LOCALE).",
+    "madeBy": "Dibuat oleh ChooseTools",
     "toolsCol": "Alat",
     "popularCol": "Alat populer",
     "companyCol": "Perusahaan",
@@ -1220,12 +1230,12 @@
         "- Privasi. Berkas yang tidak pernah dikirim tidak akan pernah bisa bocor, dicatat, atau disimpan.",
         "- Kecepatan. Tidak ada waktu unggah atau unduh — bahkan berkas besar pun diproses secara instan.",
         "- Tanpa batasan tersembunyi. Tanpa batas ukuran, tanpa kuota harian, tanpa tanda air yang mendorong Anda ke paket berbayar.",
-        "## Bahasa",
+        "Platform ini tersedia dalam 11 bahasa. Teks sumber bahasa Inggris ditulis tim kami; bahasa lain diterjemahkan dengan alat otomatis dan terus diperbaiki saat peninjauan penutur asli selesai — beberapa halaman belum ditinjau penutur asli. Alat khusus bahasa Arab — seperti penghapusan tashkeel, konversi tanggal Hijriah dan tafqit — dibuat untuk pengguna Arab, bukan diadaptasi dari bahasa Inggris.",
         "Platform ini tersedia dalam 11 bahasa, dan setiap penjelasan ditulis oleh manusia, bukan terjemahan mesin. Alat khusus bahasa Arab — seperti penghapusan tashkeel, konversi tanggal Hijriah, dan tafqit — dibuat untuk pengguna Arab, bukan diadaptasi dari bahasa Inggris.",
         "## Siapa di baliknya",
-        "ChooseTools dibangun dan dikelola oleh hoursmedia. Alat baru dirilis secara rutin; jika ada yang Anda rasa kurang, kami akan senang mendengarnya.",
+        "ChooseTools dibangun dan dikelola oleh ChooseTools. Alat baru dirilis secara rutin; jika ada yang Anda rasa kurang, kami akan senang mendengarnya.",
         "## Beri kembali",
-        "Menjalankan proyek ini membutuhkan waktu dan sumber daya nyata. Jika ini membantu Anda, pertimbangkan untuk mendukung sebab-sebab di halaman donasi kami: tanam pohon, bawa air bersih ke komunitas, dan rawat anak yatim di seluruh dunia."
+        "Menjalankan proyek ini membutuhkan waktu dan sumber daya nyata. Jika membantu Anda, Anda dapat mendukung penyebab di halaman Donasi; angka spesifik masih perlu dikonfirmasi."
       ]
     },
     "contact": {
@@ -1239,20 +1249,18 @@
       "responseTitle": "Waktu respons",
       "responseDesc": "Biasanya satu atau dua hari kerja.",
       "operatorTitle": "Dikelola oleh",
-      "operatorDesc": "ChooseTools dikelola oleh hoursmedia, Belanda.",
+      "operatorDesc": "Situs ini dikelola oleh {name}. Detail hukum sedang dikonfirmasi.",
       "filesTitle": "Tentang file Anda",
       "filesDesc": "Karena semua pemrosesan terjadi di peramban Anda, kami tidak dapat melihat atau memulihkan file apa pun yang Anda kerjakan. Untuk masalah khusus file, jelaskan jenis file dan langkah-langkah yang menyebabkan masalah tersebut."
     },
     "privacy": {
       "title": "Kebijakan Privasi",
       "body": [
-        "Terakhir diperbarui: Juli 2026. Kebijakan ini menjelaskan data apa yang diproses dan tidak diproses oleh ChooseTools (dioperasikan oleh hoursmedia) saat Anda menggunakan situs web ini.",
+        "Terakhir diperbarui: Juli 2026. Kebijakan ini menjelaskan data apa yang diproses dan tidak diproses oleh ChooseTools saat Anda menggunakan situs ini.",
         "Berkas Anda. Semua alat di situs ini memproses berkas secara lokal di peramban Anda menggunakan JavaScript dan WebAssembly. Berkas Anda tidak pernah diunggah ke, disimpan di, atau dilihat oleh server kami. Anda dapat memverifikasinya dengan memutus koneksi internet setelah halaman alat dimuat — alat tersebut tetap berfungsi.",
-        "Analitik. Kami menggunakan analitik agregat yang menghormati privasi untuk memahami alat mana yang digunakan dan meningkatkan situs ini. Ini dapat mencakup halaman yang dikunjungi, jenis peramban, lokasi tingkat negara, dan sumber rujukan. Ini tidak pernah mencakup isi berkas atau teks Anda.",
-        "Iklan. Situs ini dapat menampilkan iklan yang disajikan oleh Google AdSense. Google dan mitranya dapat menggunakan cookie untuk menayangkan iklan berdasarkan kunjungan Anda sebelumnya ke situs ini atau situs lain. Anda dapat memilih keluar dari iklan yang dipersonalisasi dengan mengunjungi Pengaturan Iklan Google (adssettings.google.com). Pengunjung UE/EEA/Inggris ditampilkan banner persetujuan sesuai dengan GDPR dan disajikan iklan non-personalisasi kecuali persetujuan diberikan.",
-        "Cookie. Selain cookie iklan dan persetujuan yang dijelaskan di atas, situs ini tidak memasang cookie pelacakan. Preferensi bahasa Anda dapat disimpan secara lokal di peramban Anda.",
-        "Newsletter. Jika Anda berlangganan newsletter kami, kami menyimpan alamat email Anda dengan penyedia email kami semata-mata untuk mengirimkan newsletter kepada Anda. Setiap email berisi tautan berhenti berlangganan sekali klik, dan kami menggunakan persetujuan ganda (double opt-in).",
-        "Hak Anda. Berdasarkan GDPR, Anda berhak mengakses, mengoreksi, atau menghapus data pribadi yang kami simpan tentang Anda (yang, bagi sebagian besar pengunjung, tidak ada). Hubungi kami menggunakan detail di halaman Kontak.",
+        "Skrip pihak ketiga. Situs ini tidak memuat skrip pihak ketiga dan tidak menjalankan analitik atau iklan.",
+        "Cookie. Satu-satunya cookie menyimpan preferensi bahasa (NEXT_LOCALE). Tidak ada cookie lain yang dipasang.",
+        "Hak Anda. Kami tidak mengumpulkan data pribadi pengunjung.",
         "Perubahan. Kami dapat memperbarui kebijakan ini seiring berkembangnya situs; tanggal di atas selalu mencerminkan revisi terbaru."
       ]
     },
@@ -1263,56 +1271,55 @@
         "Layanan. ChooseTools menyediakan utilitas berkas berbasis peramban. Semua pemrosesan terjadi di perangkat Anda; kami tidak pernah menerima berkas Anda dan karena itu tidak memiliki kemampuan untuk mengakses, memulihkan, atau mencadangkannya.",
         "Penggunaan yang dapat diterima. Anda dapat menggunakan alat ini untuk tujuan apa pun yang sah, pribadi atau komersial. Anda tidak boleh mencoba mengganggu layanan, mengeruknya dengan volume yang berlebihan, atau menggunakannya untuk memproses materi yang tidak berhak Anda proses.",
         "Tanpa jaminan. Alat-alat ini disediakan 'sebagaimana adanya', tanpa jaminan dalam bentuk apa pun. Meskipun kami menguji setiap alat secara cermat, Anda bertanggung jawab untuk memverifikasi hasil sebelum mengandalkannya — selalu simpan berkas asli Anda.",
-        "Batasan tanggung jawab. Sejauh yang diizinkan oleh hukum, hoursmedia tidak bertanggung jawab atas kerusakan apa pun yang timbul dari penggunaan situs ini, termasuk kehilangan data. Karena berkas asli Anda tidak pernah meninggalkan perangkat Anda dan tidak pernah dimodifikasi oleh kami, berkas asli Anda selalu tetap berada dalam kepemilikan Anda.",
-        "Kekayaan intelektual. Desain situs, teks, dan kode adalah milik hoursmedia. Berkas yang Anda proses sepenuhnya tetap milik Anda; kami tidak mengklaim hak apa pun atas berkas tersebut.",
+        "Batasan tanggung jawab. Sejauh yang diizinkan oleh hukum, ChooseTools tidak bertanggung jawab atas kerusakan apa pun yang timbul dari penggunaan situs ini, termasuk kehilangan data. Karena berkas asli Anda tidak pernah meninggalkan perangkat Anda dan tidak pernah dimodifikasi oleh kami, berkas asli Anda selalu tetap berada dalam kepemilikan Anda.",
+        "Kekayaan intelektual. Desain situs, teks, dan kode adalah milik ChooseTools. Berkas yang Anda proses sepenuhnya tetap milik Anda; kami tidak mengklaim hak apa pun atas berkas tersebut.",
         "Perubahan. Kami dapat mengubah ketentuan ini atau menghentikan alat kapan saja. Penggunaan yang berlanjut setelah perubahan merupakan penerimaan."
       ]
     },
     "donate": {
       "title": "Donasi",
       "intro": [
-        "ChooseTools untuk semua orang dan akan selalu begitu. Tapi Anda bisa bergabung memberi kembali: menanam pohon, membawa air bersih ke komunitas, dan merawat anak yatim di seluruh dunia.",
-        "Setiap sebab di bawah adalah organisasi global terpercaya. Donasi Anda langsung sampai ke mereka — ChooseTools tidak pernah menyentuh uang Anda dan tidak mengambil apa pun darinya."
+        "ChooseTools untuk semua orang dan akan tetap demikian. Anda dapat mendukung penyebab yang tercantum di bawah. Angka spesifik masih perlu dikonfirmasi."
       ],
-      "trustNote": "ChooseTools bukan perantara dan tidak memungut biaya. Donasi 100% langsung ke organisasi yang tercantum di sini.",
+      "trustNote": "ChooseTools bukan perantara dan tidak mengambil biaya. Donasi langsung ke organisasi yang tercantum di sini.",
       "causes": {
         "trees": {
-          "title": "Menanam pohon",
-          "desc": "Satu dolar menanam satu pohon. Mendukung reboisasi memulihkan habitat, mendinginkan iklim, dan melindungi keanekaragaman hayati."
+          "title": "Dukung penghijauan",
+          "desc": "Mendukung penghijauan dapat memulihkan habitat dan melindungi keanekaragaman hayati. Angka spesifik masih perlu dikonfirmasi."
         },
         "water": {
-          "title": "Air bersih dan sumur",
-          "desc": "Menggali sumur dan membawa air minum bersih yang aman ke komunitas yang kekurangan — transformasi untuk kesehatan dan kehidupan sehari-hari."
+          "title": "Dukung air bersih",
+          "desc": "Mendukung akses air minum bersih dapat meningkatkan kesehatan dan kehidupan sehari-hari. Angka spesifik masih perlu dikonfirmasi."
         },
         "orphans": {
-          "title": "Merawat anak yatim",
-          "desc": "Memberi anak tanpa pengasuhan orang tua rumah yang penuh kasih, pendidikan, dan masa depan lewat organisasi perawatan anak global."
+          "title": "Dukung anak-anak",
+          "desc": "Mendukung anak-anak tanpa perawatan orang tua dapatmemberikan stabilitas, pendidikan, dan masa depan. Angka spesifik masih perlu dikonfirmasi."
         }
       },
       "orgs": {
         "oneTreePlanted": {
           "name": "One Tree Planted",
-          "desc": "Organisasi nirlaba penghijauan yang menanam pohon bersama mitra di lebih dari 80 negara."
+          "desc": "Organisasi penghijauan yang bekerja dengan mitra lokal."
         },
         "eden": {
           "name": "Eden Reforestation Projects",
-          "desc": "Mempekerjakan warga desa untuk memulihkan lahan yang rusak dan menanam jutaan pohon."
+          "desc": "Mendukung restorasi lanskap dan penanaman pohon secara lokal."
         },
         "charityWater": {
           "name": "charity: water",
-          "desc": "Membawa air minum yang bersih dan aman bagi masyarakat di negara berkembang."
+          "desc": "Menyediakan air minum bersih dan aman bagi masyarakat yang membutuhkannya."
         },
         "waterProject": {
           "name": "The Water Project",
-          "desc": "Membangun sumur dan sistem air bersih bagi masyarakat di Afrika sub-Sahara."
+          "desc": "Membangun sumur dan sistem air bersih bagi masyarakat yang membutuhkannya."
         },
         "sos": {
           "name": "SOS Children's Villages",
-          "desc": "Menyediakan rumah dan pengasuhan yang penuh kasih bagi anak tanpa pengasuhan orang tua."
+          "desc": "Memberikan perawatan dan dukungan bagi anak-anak tanpa perawatan orang tua."
         },
         "unicef": {
           "name": "UNICEF",
-          "desc": "Badan PBB yang menghadirkan layanan kesehatan, air bersih, dan pendidikan bagi anak-anak dunia."
+          "desc": "Badan PBB yang menyediakan layanan kesehatan, air bersih, dan pendidikan bagi anak-anak."
         }
       },
       "donateBtn": "Donasi",
@@ -1374,10 +1381,58 @@
     "ctaTitle": "Siap menggunakan {name}?",
     "openTool": "Buka alat",
     "privacyNote": "Tanpa daftar · file tidak pernah meninggalkan perangkat Anda",
-    "backToBlog": "Kembali ke semua artikel"
+    "backToBlog": "Kembali ke semua artikel",
+    "bylineBy": "Oleh {author}",
+    "publishedOn": "Diterbitkan {date}",
+    "updatedOn": "Diperbarui {date}"
   },
   "common": {
     "skipToContent": "Lompat ke konten",
     "changeLanguage": "Ganti bahasa"
+  },
+  "toolUi": {
+    "downloadImagePng": "Unduh gambar (PNG)",
+    "codePlaceholder": "Tempel kode Anda di sini",
+    "typeTextPlaceholder": "Ketik teks Anda di sini",
+    "paperLined": "Bergaris",
+    "paperPlain": "Polos",
+    "paperGrid": "Kotak-kotak",
+    "download": "Unduh",
+    "reverse": "Balik",
+    "deleteSelected": "Hapus pilihan",
+    "crop": "Potong",
+    "watermarkPlaceholder": "mis. DRAF RAHASIA",
+    "filterGrayscale": "Skala abu",
+    "filterSepia": "Sepia",
+    "filterInvert": "Invert",
+    "filterBright": "Terang",
+    "filterContrast": "Kontras",
+    "blur": "Kabur",
+    "color": "Warna",
+    "logoOptionalCenter": "Logo opsional di tengah",
+    "changeLogo": "Ganti logo",
+    "uploadLogo": "Unggah logo",
+    "removeLogo": "Hapus",
+    "caseUpper": "HURUF BESAR",
+    "caseLower": "huruf kecil",
+    "caseTitle": "Huruf Awal Setiap Kata",
+    "caseSentence": "Huruf Awal Kalimat",
+    "regex": "Regex",
+    "javascript": "JavaScript",
+    "slug": "Slug",
+    "format": "Format",
+    "minify": "Minifikasi",
+    "encode": "Enkode →",
+    "decode": "← Dekode",
+    "binaryToText": "Teks → 01",
+    "textToBinary": "01 → Teks",
+    "parseError": "Input tidak dapat diurai.",
+    "salesTax": "Pajak Penjualan",
+    "taxNone": "Tidak ada",
+    "term": "istilah",
+    "redacted": "disensor",
+    "suggestedLanguage": "Halaman ini dalam {current}. Lihat dalam {suggested}?",
+    "switchLanguage": "Ganti",
+    "dismissLanguage": "Tutup saran bahasa"
   }
 }

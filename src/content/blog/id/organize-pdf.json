@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "Cara Mengorganisir Halaman PDF Online Gratis: Urutkan, Putar, dan Bersihkan PDF dalam Satu Alat",
   "description": "Organisir halaman PDF online gratis dengan ChooseTools. Urutkan, putar, hapus, dan susun ulang halaman dari satu alat seperti dasbor, semuanya di browser dengan privasi penuh.",
-  "keywords": ["organisir halaman pdf", "organisir pdf online gratis", "kelola halaman pdf", "urutkan halaman pdf online", "pengelola halaman pdf", "organisir file pdf", "susun ulang dan hapus halaman pdf"],
+  "keywords": [
+    "organisir halaman pdf",
+    "organisir pdf online gratis",
+    "kelola halaman pdf",
+    "urutkan halaman pdf online",
+    "pengelola halaman pdf",
+    "organisir file pdf",
+    "susun ulang dan hapus halaman pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Bangun Produk Akhir: Dari Halaman Terorganisir ke File yang Dikirimkan",
       "paragraphs": [
-        "Setelah halaman pada tempatnya, Anda memiliki langkah perakitan akhir. Gabungkan materi tambahan dengan [merge-pdf:gabungkan PDF], amankan hasilnya dengan [protect-pdf:enkripsi PDF], dan buang data pribadi yang disematkan dengan [pdf-metadata:bersihkan metadata].",
+        "Setelah halaman pada tempatnya, Anda memiliki langkah perakitan akhir. Gabungkan materi tambahan dengan [merge-pdf:gabungkan PDF], buka kunci sumber yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] jika perlu merevisinya, dan buang data pribadi yang disematkan dengan [pdf-metadata:bersihkan metadata].",
         "Setiap tahap alur kerja itu juga berjalan secara lokal, mempertahankan jaminan privasi dari awal hingga akhir.",
         "Intinya: dengan pengorganisasian halaman gratis di browser, mengubah tumpukan halaman yang berantakan menjadi PDF profesional yang siap dibagikan kini adalah rutinitas yang hanya membutuhkan waktu beberapa menit alih-alih pekerjaan multi-alat.",
         "Apa pun dokumennya — tender, tesis, berkas, atau laporan tahunan — hasil yang terorganisir siap mewakili pekerjaan di baliknya."

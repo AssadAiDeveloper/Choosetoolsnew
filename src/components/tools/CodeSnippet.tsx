@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale } from "next-intl";
+import { useTranslations } from "next-intl";
 import { PrimaryButton } from "../ToolShell";
 import { downloadBlob } from "@/lib/download";
+import { drawTextRun, measureTextRun } from "@/lib/canvasText.mjs";
 
 const THEMES = [
   { id: "dark", bg: "#1e1e2e", panel: "#181825", text: "#cdd6f4", keyword: "#cba6f7", string: "#a6e3a1", comment: "#6c7086", num: "#fab387" },
@@ -23,16 +24,10 @@ function highlight(code: string, theme: typeof THEMES[0]) {
 }
 
 export default function CodeSnippet() {
-  const locale = useLocale();
+  const tu = useTranslations("toolUi");
   const [code, setCode] = useState("function greet(name) {\n  return `Hello, ${name}!`;\n}");
   const [title, setTitle] = useState("snippet.js");
   const [theme, setTheme] = useState(THEMES[0]);
-
-  const L = locale === "ar"
-    ? { placeholder: "الصق الكود هنا", download: "تنزيل الصورة (PNG)" }
-    : locale === "es"
-    ? { placeholder: "Pega tu código aquí", download: "Descargar imagen (PNG)" }
-    : { placeholder: "Paste your code here", download: "Download image (PNG)" };
 
   const download = async () => {
     const lines = code.split("\n");
@@ -67,27 +62,30 @@ export default function CodeSnippet() {
       ctx.fill();
     });
 
-    ctx.fillStyle = theme.comment;
-    ctx.font = "13px ui-monospace, monospace";
-    ctx.textAlign = "center";
-    ctx.fillText(title, width / 2, 27);
+    // Code is always LTR, even on the Arabic site: inherit nothing from the page.
+    drawTextRun(ctx, title, width / 2, 27, {
+      direction: "ltr",
+      align: "center",
+      font: "13px ui-monospace, monospace",
+      color: theme.comment,
+    });
 
     // Code lines — simple token coloring done manually per-token (no HTML/DOM rasterization needed)
-    ctx.textAlign = "left";
-    ctx.font = `${fontSize}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+    const codeFont = `${fontSize}px ui-monospace, SFMono-Regular, Menlo, monospace`;
     lines.forEach((line, i) => {
       const y = padTop + i * lineH;
       const tokens = line.split(/(\/\/.*$|"[^"]*"|'[^']*'|`[^`]*`|\b\d+\b|\b(?:function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)\b)/);
       let x = padX;
       for (const tok of tokens) {
         if (!tok) continue;
-        if (/^\/\//.test(tok)) ctx.fillStyle = theme.comment;
-        else if (/^["'`]/.test(tok)) ctx.fillStyle = theme.string;
-        else if (/^\d+$/.test(tok)) ctx.fillStyle = theme.num;
-        else if (/^(function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)$/.test(tok)) ctx.fillStyle = theme.keyword;
-        else ctx.fillStyle = theme.text;
-        ctx.fillText(tok, x, y);
-        x += ctx.measureText(tok).width;
+        let color = theme.text;
+        if (/^\/\//.test(tok)) color = theme.comment;
+        else if (/^["'`]/.test(tok)) color = theme.string;
+        else if (/^\d+$/.test(tok)) color = theme.num;
+        else if (/^(function|const|let|var|return|if|else|for|while|import|export|from|class|new|await|async)$/.test(tok)) color = theme.keyword;
+        const style = { direction: "ltr" as const, align: "left" as const, font: codeFont, color };
+        drawTextRun(ctx, tok, x, y, style);
+        x += measureTextRun(ctx, tok, style);
       }
     });
 
@@ -111,7 +109,7 @@ export default function CodeSnippet() {
         value={code}
         onChange={(e) => setCode(e.target.value)}
         rows={10}
-        placeholder={L.placeholder}
+        placeholder={tu("codePlaceholder")}
         className="w-full resize-y rounded-card border border-line bg-surface p-4 font-mono text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
       />
       <div
@@ -128,7 +126,7 @@ export default function CodeSnippet() {
           style={{ color: theme.text }}
           dangerouslySetInnerHTML={{ __html: highlight(code, theme) }} />
       </div>
-      <PrimaryButton onClick={download}>{L.download}</PrimaryButton>
+      <PrimaryButton onClick={download}>{tu("downloadImagePng")}</PrimaryButton>
     </div>
   );
 }

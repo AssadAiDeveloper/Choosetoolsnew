@@ -2,7 +2,15 @@
   "slug": "pdf-redaction",
   "title": "PDF online kostenlos schwärzen: Sensiblen Text dauerhaft entfernen",
   "description": "Schwärzen Sie PDF-Text online kostenlos mit ChooseTools. Blenden Sie vertrauliche Wörter, Zahlen und Abschnitte in Ihrer PDF im Browser dauerhaft aus und entfernen Sie sie — mit vollständiger Privatsphäre.",
-  "keywords": ["pdf schwärzen", "sensiblen text aus pdf entfernen", "text in pdf schwärzen", "pdf online kostenlos schwärzen", "pdf-schwärzungstool", "wörter in pdf schwärzen", "vertraulichen text aus pdf löschen"],
+  "keywords": [
+    "pdf schwärzen",
+    "sensiblen text aus pdf entfernen",
+    "text in pdf schwärzen",
+    "pdf online kostenlos schwärzen",
+    "pdf-schwärzungstool",
+    "wörter in pdf schwärzen",
+    "vertraulichen text aus pdf löschen"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -70,7 +78,7 @@
     {
       "heading": "Schwärzung in der Checkliste vor dem Teilen",
       "paragraphs": [
-        "Vor externer Verteilung: die konkreten Inhalte schwärzen, [pdf-metadata:Metadaten] auf versteckte Daten bereinigen und die Datei mit [protect-pdf:verschlüsseln] für die Übertragung sichern.",
+        "Vor externer Verteilung: die konkreten Inhalte schwärzen, [pdf-metadata:Metadaten] auf versteckte Daten bereinigen und eine passwortgeschützte Quelle mit [unlock-pdf:PDF entsperren] öffnen, bevor Sie daran arbeiten.",
         "Für die Archivierung mit [compress-pdf:Komprimierung] kombinieren, damit die bereinigten Unterlagen schlank bleiben.",
         "Sensible Inhalte verdienen dauerhafte Entfernung — jetzt kostenlos und rein im Browser verfügbar.",
         "Wer dieser Checkliste folgt, macht aus einer riskanten Veröffentlichung ein kontrolliertes, bewusst erstelltes Dokument, das Sie gern teilen."

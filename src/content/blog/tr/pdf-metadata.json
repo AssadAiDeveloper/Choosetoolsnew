@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "PDF Meta Verisini Çevrimiçi Ücretsiz Düzenleme: PDF Özelliklerini Görüntüleyin ve Değiştirin",
   "description": "ChooseTools ile PDF meta verisini çevrimiçi ücretsiz düzenleyin. Başlık, yazar ve gizli veriler gibi belge özelliklerini tam gizlilikle doğrudan tarayıcınızda görüntüleyin, düzenleyin ve temizleyin.",
-  "keywords": ["pdf meta verisi", "pdf meta verisini çevrimiçi düzenleme", "pdf özelliklerini görüntüleme", "pdf'den meta veri kaldırma", "pdf başlık yazar değiştirme", "ücretsiz pdf meta veri düzenleyici", "pdf meta verisini temizleme"],
+  "keywords": [
+    "pdf meta verisi",
+    "pdf meta verisini çevrimiçi düzenleme",
+    "pdf özelliklerini görüntüleme",
+    "pdf'den meta veri kaldırma",
+    "pdf başlık yazar değiştirme",
+    "ücretsiz pdf meta veri düzenleyici",
+    "pdf meta verisini temizleme"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Son Rötuş Kontrol Listenizin Bir Parçası Olarak Meta Veri",
       "paragraphs": [
-        "Profesyonel bir teslim genellikle şöyledir: [compress-pdf:sıkıştırın], [watermark-pdf:kimlik işaretleyin], meta veriyi doldurun, [protect-pdf:şifreleme] ile koruyun.",
+        "Profesyonel bir teslim genellikle şöyledir: [compress-pdf:sıkıştırın], [watermark-pdf:kimlik işaretleyin], meta veriyi doldurun ve düzenlemeniz gerekiyorsa parola korumalı dosyayı [unlock-pdf:PDF kilidini aç] ile açın.",
         "Her adım tarayıcıda ücretsiz ve özel çalışır; ekiplere eksiksiz bir sonlandırma yolu sunar.",
         "Görünmezden kusursuza — meta veri kontrolü artık bir dakikalık bir iştir."
       ]

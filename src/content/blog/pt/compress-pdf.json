@@ -2,7 +2,15 @@
   "slug": "compress-pdf",
   "title": "Como Comprimir um PDF Online Grátis: Reduzir o Tamanho do PDF Sem Perder Qualidade",
   "description": "Comprima um PDF online grátis com a ChooseTools. Reduza o tamanho do ficheiro PDF para e-mail e armazenamento mantendo o texto nítido, diretamente no seu navegador, com total privacidade e sem marcas de água.",
-  "keywords": ["comprimir pdf", "reduzir tamanho pdf", "comprimir pdf online grátis", "reduzir ficheiro pdf", "tornar pdf mais pequeno", "compressor de pdf pequeno", "comprimir pdf sem perda de qualidade"],
+  "keywords": [
+    "comprimir pdf",
+    "reduzir tamanho pdf",
+    "comprimir pdf online grátis",
+    "reduzir ficheiro pdf",
+    "tornar pdf mais pequeno",
+    "compressor de pdf pequeno",
+    "comprimir pdf sem perda de qualidade"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -62,7 +70,7 @@
     {
       "heading": "Compressão Dentro de um Fluxo Completo de PDF",
       "paragraphs": [
-        "Integre a compressão ondequer que o tamanho importe: após [merge-pdf:juntar] vários ficheiros, antes de [protect-pdf:proteger] um ficheiro para clientes, ou após [pdf-to-jpg:conversão de imagens] quando as páginas aumentam.",
+        "Integre a compressão onde o tamanho importa: após [merge-pdf:juntar] vários ficheiros, após desbloquear um ficheiro protegido por palavra-passe com [unlock-pdf:Desbloquear PDF], ou após [pdf-to-jpg:conversão de imagens] quando as páginas aumentam.",
         "Comprima primeiro, depois envie — o documento final permanece limpo, rápido e profissional.",
         "Com compressão gratuita e com privacidade em primeiro lugar disponível a qualquer momento, PDFs excessivamente grandes deixam de ser um obstáculo a concluir o trabalho.",
         "Combinado com o resto da suíte, o pipeline de edição até entrega permanece local, previsível e gratuito."

@@ -308,8 +308,35 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join("   •   "), contentW - 40, "24px system-ui, sans-serif")) {
-        ctx.fillText(line, W / 2, y);
+      // wrapText() normalises whitespace, so the wrapped line contains this
+      // exact separator. Splitting on it keeps Arabic and Latin contact parts
+      // in separate runs (otherwise the whole line is shaped as RTL).
+      const contactSep = " • ";
+      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
+        const segs = line.split(contactSep);
+        const totalW = ctx.measureText(line).width;
+        const leftX = W / 2 - totalW / 2;
+        let cursor = 0;
+        const oldAlign = ctx.textAlign;
+        const oldDir = ctx.direction;
+        ctx.textAlign = "left";
+        for (let i = 0; i < segs.length; i++) {
+          if (i > 0) {
+            const sepStart = line.indexOf(contactSep, cursor);
+            ctx.direction = "ltr";
+            // Measure the prefix so each run lands exactly where it would in
+            // the single collapsed line drawn before this split.
+            ctx.fillText(contactSep, leftX + ctx.measureText(line.slice(0, sepStart)).width, y);
+            cursor = sepStart + contactSep.length;
+          }
+          const seg = segs[i];
+          const clean = seg.replace(/[\u2066\u2069]/g, "");
+          ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
+          ctx.fillText(clean, leftX + ctx.measureText(line.slice(0, cursor)).width, y);
+          cursor += seg.length;
+        }
+        ctx.textAlign = oldAlign;
+        ctx.direction = oldDir;
         y += 26;
       }
       ctx.strokeStyle = accent;
@@ -355,8 +382,33 @@ export default function CvBuilder() {
       }
       ctx.font = "24px system-ui, sans-serif";
       ctx.fillStyle = "#6b7280";
-      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join("   •   "), contentW - 40, "24px system-ui, sans-serif")) {
-        ctx.fillText(line, centerX, y);
+      // Same normalised separator as the minimal header above. The prefix
+      // measurements preserve the original centred layout while giving each
+      // contact part its own direction and its own PDF text run.
+      const contactSep = " • ";
+      for (const line of wrapText(contactParts.map((p) => isRtl ? `\u2066${p}\u2069` : p).join(contactSep), contentW - 40, "24px system-ui, sans-serif")) {
+        const segs = line.split(contactSep);
+        const totalW = ctx.measureText(line).width;
+        const leftX = centerX - totalW / 2;
+        let cursor = 0;
+        const oldAlign = ctx.textAlign;
+        const oldDir = ctx.direction;
+        ctx.textAlign = "left";
+        for (let i = 0; i < segs.length; i++) {
+          if (i > 0) {
+            const sepStart = line.indexOf(contactSep, cursor);
+            ctx.direction = "ltr";
+            ctx.fillText(contactSep, leftX + ctx.measureText(line.slice(0, sepStart)).width, y);
+            cursor = sepStart + contactSep.length;
+          }
+          const seg = segs[i];
+          const clean = seg.replace(/[\u2066\u2069]/g, "");
+          ctx.direction = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(clean) ? "rtl" : "ltr";
+          ctx.fillText(clean, leftX + ctx.measureText(line.slice(0, cursor)).width, y);
+          cursor += seg.length;
+        }
+        ctx.textAlign = oldAlign;
+        ctx.direction = oldDir;
         y += 40;
       }
       const headerBottom = y + 10;
@@ -768,7 +820,9 @@ export default function CvBuilder() {
   const generate = async () => {
     setStage("busy");
     try {
-      const pages = template === "modern" ? await renderModern() : await renderLinear();
+      // B2: every export uses one text column. The sidebar layout is retired
+      // because a second column makes PDF text extraction order ambiguous.
+      const pages = await renderLinear();
       const bytes = await toPdf(pages);
       setOut(new Blob([bytes as unknown as ArrayBuffer], { type: "application/pdf" }));
       setStage("done");

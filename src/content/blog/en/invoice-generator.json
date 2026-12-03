@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Invoice Generator: Create Professional Invoices Online Free",
   "description": "Free invoice generator to create professional invoices with items, taxes and totals, downloadable as PDF, right in your browser. No sign-up, no uploads, fully private.",
-  "keywords": ["invoice generator", "create invoice online free", "invoice maker", "free invoice template", "make an invoice", "invoice generator pdf", "freelance invoice"],
+  "keywords": [
+    "invoice generator",
+    "create invoice online free",
+    "invoice maker",
+    "free invoice template",
+    "make an invoice",
+    "invoice generator pdf",
+    "freelance invoice"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Invoice Work Within the Document Suite",
       "paragraphs": [
-        "Export, then [compress-pdf:compress] for email, [protect-pdf:encrypt] for confidentiality, or [pdf-to-text:extract text] for bookkeeping.",
+        "Export, then [compress-pdf:compress] for email, unlock a password-protected statement with [unlock-pdf:Unlock PDF] when you need to edit it, or [pdf-to-text:extract text] for bookkeeping.",
         "The full suite is free and browser-based, covering the entire billing and archiving lifecycle.",
         "From work done to invoice paid, smoothly and privately."
       ]

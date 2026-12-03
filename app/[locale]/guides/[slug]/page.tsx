@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { ogImage, ogImageUrl, ogLocale } from "@/i18n/og";
 import { SITE_URL, SITE_NAME } from "@/lib/tools";
+import { OPERATOR } from "@/lib/operator";
 import { getGuide, guideAvailable, guideSlugs } from "@/lib/guides";
 import { InlineText } from "@/components/InlineText";
 import { INDEXABLE_LOCALES, isIndexableBlogSlug, isIndexableLocale } from "@/lib/indexing";
@@ -92,8 +93,8 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
       url: SITE_URL + guidePathFor(locale, slug),
       datePublished: guide.datePublished,
       dateModified: guide.dateModified,
-      author: guide.author === "ChooseTools Team"
-        ? { "@type": "Organization", name: "ChooseTools", url: "https://www.choosetools.com" }
+      author: guide.author === OPERATOR.displayName
+        ? { "@type": "Organization", name: OPERATOR.displayName, url: SITE_URL }
         : { "@type": "Person", name: guide.author },
       publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
       inLanguage: locale,

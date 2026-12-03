@@ -1,14 +1,22 @@
 {
   "slug": "pdf-to-audio",
-  "title": "Como Converter PDF em Áudio Online Grátis: Ouça os Seus Documentos",
-  "description": "Ouça os seus PDFs com o conversor gratuito de PDF para áudio online da ChooseTools. Transforme documentos de texto em áudio falado no seu navegador com total privacidade — sem carregamentos.",
-  "keywords": ["pdf para áudio", "pdf para fala", "transformar pdf em áudio", "ouvir pdf", "texto para fala pdf", "leitor de pdf áudio online", "pdf para áudio grátis"],
+  "title": "Ler PDF em voz alta online grátis: ouça os seus documentos",
+  "description": "Leia o seu PDF em voz alta no navegador com reprodução de voz. Sem carregamentos, marcas de água ou registo. Não é criado nenhum ficheiro de áudio.",
+  "keywords": [
+    "ler pdf em voz alta",
+    "pdf texto para voz",
+    "ouvir pdf",
+    "leitor de pdf em voz alta",
+    "reprodução de voz pdf",
+    "ler pdf em voz alta grátis"
+  ],
   "readingTime": 7,
   "sections": [
     {
       "heading": "Dê um Descanso aos Seus Olhos: Ouvir PDFs",
       "paragraphs": [
-        "Documentos longos cansam os olhos, e há momentos em que as suas mãos estão ocupadas mas a sua mente está livre: deslocar-se, cozinhar, exercitar-se. [pdf-to-audio:Converter PDF em áudio] permite-lhe absorver relatórios, estudos e artigos da mesma forma que absorve podcasts.",
+        "Nota: esta ferramenta lê o PDF em voz alta com o motor de voz do navegador. Não cria um ficheiro de áudio; pode descarregar o texto extraído como .txt.",
+        "Documentos longos cansam os olhos, e há momentos em que as suas mãos estão ocupadas mas a sua mente está livre: deslocar-se, cozinhar, exercitar-se. [pdf-to-audio:Ler PDF em voz alta] permite-lhe absorver relatórios, estudos e artigos da mesma forma que absorve podcasts.",
         "Para estudantes, profissionais e pessoas com fadiga visual ou deficiências visuais, um pipeline fiável de texto para fala transforma documentos estáticos num companheiro acessível.",
         "A ChooseTools realiza a conversão localmente no seu navegador. O texto extraído é falado e sintetizado num ficheiro de áudio na sua máquina — ninguém mais ouve o seu documento."
       ]
@@ -101,8 +109,8 @@
   ],
   "faqs": [
     {
-      "q": "A ferramenta de PDF para áudio funciona para qualquer documento?",
-      "a": "Funciona com qualquer PDF que contenha uma camada de texto legível pelo extrator, convertendo o conteúdo num ficheiro de áudio falado diretamente no seu navegador."
+      "q": "A leitura de PDF em voz alta funciona para qualquer documento?",
+      "a": "Funciona com qualquer PDF que tenha uma camada de texto legível. O texto é lido em voz alta no navegador; não é criado nenhum ficheiro de áudio."
     },
     {
       "q": "A privacidade do meu documento é protegida durante a conversão?",
@@ -117,8 +125,8 @@
       "a": "A ferramenta indica que o documento não possui uma camada de texto. Pode executar o processamento de OCR primeiro para extrair texto selecionável, depois converter o PDF resultante, agora com texto, em áudio."
     },
     {
-      "q": "Que tamanho têm os ficheiros de áudio gerados?",
-      "a": "O áudio de palavra falada requer taxas de bits relativamente baixas, pelo que os ficheiros de saída são pequenos o suficiente para enviar por e-mail, armazenar em dispositivos móveis ou transferir por ligações padrão sem dificuldade."
+      "q": "O que posso descarregar desta ferramenta?",
+      "a": "Apenas o ficheiro .txt com o texto extraído. A voz é reproduzida em tempo real no navegador; obter áudio exigiria uma etapa de gravação separada."
     }
   ]
 }

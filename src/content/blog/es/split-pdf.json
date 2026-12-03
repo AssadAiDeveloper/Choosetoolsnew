@@ -2,7 +2,15 @@
   "slug": "split-pdf",
   "title": "Cómo Dividir Páginas de PDF Online Gratis: Extrae Páginas de un PDF Sin Subir Archivos",
   "description": "Divide páginas de PDF online gratis con ChooseTools. Separa un PDF grande en varios archivos más pequeños, extrae páginas individuales o rangos, directamente en tu navegador con total privacidad.",
-  "keywords": ["dividir pdf online gratis", "separar pdf en páginas", "extraer páginas de pdf", "dividir archivo pdf", "separar páginas de pdf", "herramienta para dividir pdf", "dividir pdf sin subir"],
+  "keywords": [
+    "dividir pdf online gratis",
+    "separar pdf en páginas",
+    "extraer páginas de pdf",
+    "dividir archivo pdf",
+    "separar páginas de pdf",
+    "herramienta para dividir pdf",
+    "dividir pdf sin subir"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -48,7 +56,7 @@
     {
       "heading": "Preguntas Frecuentes Sobre la División de PDFs",
       "paragraphs": [
-        "¿Puedo dividir un PDF sin instalar software? Sí, todo funciona en el navegador, por lo que nunca se requiere instalación. ¿La división degrada la calidad de impresión? No; las páginas extraídas conservan sus vectores originales, fuentes incrustadas y resolución. ¿Qué formatos puedo dividir? Cualquier PDF, incluidos escaneados y protegidos con contraseña una vez que la contraseña se haya eliminado con herramientas de [protect-pdf:seguridad de PDF]. ¿Hay un límite de páginas? No hay un límite artificial; la única restricción es la memoria disponible en tu dispositivo.",
+        "¿Puedo dividir un PDF sin instalar software? Sí, todo funciona en el navegador, por lo que nunca se requiere instalación. ¿La división degrada la calidad de impresión? No; las páginas extraídas conservan sus vectores originales, fuentes incrustadas y resolución. ¿Qué formatos puedo dividir? Cualquier PDF, incluidos escaneados y protegidos con contraseña una vez que la contraseña se haya eliminado con [unlock-pdf:Desbloquear PDF]. ¿Hay un límite de páginas? No hay un límite artificial; la única restricción es la memoria disponible en tu dispositivo.",
         "¿Necesito una cuenta? No se requiere registro en absoluto, y sin cuenta no hay cookies que rastreen tus documentos. ¿Qué pasa si mi archivo es muy grande? El procesamiento local maneja incluso PDFs extremadamente grandes más rápido que cualquier servicio en la nube, porque omites los pasos de subida y descarga por completo."
       ]
     }

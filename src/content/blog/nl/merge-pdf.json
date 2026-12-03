@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "Hoe u PDF-bestanden gratis online kunt samenvoegen: PDF-documenten combineren zonder uploaden",
   "description": "Leer hoe u met ChooseTools gratis online PDF-bestanden kunt samenvoegen. Combineer twee of meer PDF-documenten in uw browser tot één bestand — zonder uploaden, zonder watermerken en zonder registratie.",
-  "keywords": ["pdf gratis online samenvoegen", "pdf-bestanden combineren", "meerdere pdf's samenvoegen", "pdf-pagina's samenvoegen", "pdf-samenvoegtool", "hoe pdf-bestanden samenvoegen", "pdf-documenten combineren"],
+  "keywords": [
+    "pdf gratis online samenvoegen",
+    "pdf-bestanden combineren",
+    "meerdere pdf's samenvoegen",
+    "pdf-pagina's samenvoegen",
+    "pdf-samenvoegtool",
+    "hoe pdf-bestanden samenvoegen",
+    "pdf-documenten combineren"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "De samenvoegtool combineren met andere PDF-tools",
       "paragraphs": [
         "Een samenvoeging is zelden de laatste stap in een documentworkflow. Hij combineert goed met de rest van de suite om een gepolijst eindbestand te produceren.",
-        "Comprimeer de samengevoegde uitvoer vóór het versturen per e-mail als uw gecombineerde bestand groot is, of als u het aan een klantportaal met een groottebeperking toevoegt — de [compress-pdf:PDF-compressie]-tool houdt de kwaliteit hoog terwijl het formaat krimpt. Bescherm vertrouwelijke samenvoegingen met [protect-pdf:PDF-codering], zodat alleen beoogde ontvangers ze kunnen openen, en verwijder privémetagegevens met de [pdf-metadata:PDF-metagegevens]-editor vóór distributie.",
+        "Comprimeer de samengevoegde uitvoer vóór het versturen per e-mail als uw gecombineerde bestand groot is, of als u het aan een klantportaal met een groottebeperking toevoegt — de [compress-pdf:PDF-compressie]-tool houdt de kwaliteit hoog terwijl het formaat krimpt. Als het samengevoegde bestand met een wachtwoord beveiligd is, open het opnieuw met [unlock-pdf:PDF ontgrendelen] voordat u het deelt en verwijder privémetagegevens met de [pdf-metadata:PDF-metagegevens]-editor vóór distributie.",
         "Voor presentaties kunt u verschillende slidendecks samenvoegen en het resultaat daarna met [pdf-to-jpg:PDF naar JPG] converteren voor een snelle manier om dia's om te zetten in deelbare afbeeldingen. De volledige suite is rond deze combinaties ontworpen, waardoor alle tools dezelfde privacy-first, uploadvrije architectuur delen."
       ]
     },

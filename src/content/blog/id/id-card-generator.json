@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "ID Card Generator: Buat Kartu Identitas Karyawan dan Siswa Online Gratis",
   "description": "Pembuat kartu identitas gratis untuk membuat kartu identitas karyawan, siswa, dan acara dengan foto dan detail, diekspor sebagai PDF. Privat, di browser Anda, tanpa pendaftaran.",
-  "keywords": ["pembuat kartu id", "buat kartu id online", "pembuat kartu identitas", "kartu id karyawan", "kartu id siswa", "buat kartu id gratis", "pembuat lencana"],
+  "keywords": [
+    "pembuat kartu id",
+    "buat kartu id online",
+    "pembuat kartu identitas",
+    "kartu id karyawan",
+    "kartu id siswa",
+    "buat kartu id gratis",
+    "pembuat lencana"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Kartu Identitas dalam Rangkaian Kantor",
       "paragraphs": [
-        "Sederhanakan foto terlebih dahulu dengan [id-photo:persiapan foto ID], lalu bangun kartu di sini dan lindungi arsip dengan [protect-pdf:enkripsi].",
+        "Sederhanakan foto terlebih dahulu dengan [id-photo:persiapan foto ID], lalu bangun kartu di sini dan buka kunci arsip yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] saat perlu memperbaruinya.",
         "Rangkaian lengkap gratis dan berbasis browser.",
         "Dari foto hingga lencana berlaminasi, secara internal."
       ]

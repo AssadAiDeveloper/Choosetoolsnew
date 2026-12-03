@@ -14,7 +14,7 @@ export default function JpgToPdf() {
   const [files, setFiles] = useState<File[]>([]);
   const [stage, setStage] = useState<"pick" | "busy" | "done" | "error">("pick");
   const [out, setOut] = useState<Blob | null>(null);
-  const [pageSize, setPageSize] = useState<ImagePdfPageSize>("fit");
+  const [pageSize, setPageSize] = useState<ImagePdfPageSize>("a4");
   const [orientation, setOrientation] = useState<ImagePdfOrientation>("portrait");
   const [margin, setMargin] = useState(0);
 

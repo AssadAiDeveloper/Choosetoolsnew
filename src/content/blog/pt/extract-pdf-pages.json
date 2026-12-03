@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "Como Extrair Páginas de Um PDF Online Grátis: Guarde Um Intervalo de Páginas Como Novo PDF",
   "description": "Extraia páginas de um PDF online grátis com o ChooseTools. Retire páginas únicas ou intervalos de qualquer documento e guarde-as como novo PDF sem carregar um único byte.",
-  "keywords": ["extrair páginas de pdf", "extrair página de pdf online grátis", "guardar páginas pdf", "retirar páginas do pdf", "extrair páginas pdf para novo ficheiro", "extrator de páginas pdf", "extrair intervalo de páginas de pdf"],
+  "keywords": [
+    "extrair páginas de pdf",
+    "extrair página de pdf online grátis",
+    "guardar páginas pdf",
+    "retirar páginas do pdf",
+    "extrair páginas pdf para novo ficheiro",
+    "extrator de páginas pdf",
+    "extrair intervalo de páginas de pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Extração de Página Únara Para Assinaturas, Capas e Provas",
       "paragraphs": [
         "A extração de página única é o pão de cada dia do trabalho jurídico e administrativo: isolar uma página de assinatura, uma atestação, uma página de certificado ou uma folha de código de barras de um documento mais longo.",
-        "Estes PDFs de uma página são candidatos ideais para entrega protegida. Após a extração pode trancar a página com [protect-pdf:encriptação de PDF], garantindo que apenas os destinatários pretendidos podem ler o certificado ou formulário isolado.",
+        "Estes PDFs de uma página são fáceis de partilhar após a extração; se o ficheiro de origem estiver protegido por palavra-passe, abra-o primeiro com [unlock-pdf:Desbloquear PDF] para que o certificado ou formulário isolado seja legível.",
         "A página extraída parece exatamente como estava na fonte — mesmo layout, mesmas fontes — porque é o objeto de página original guardado sozinho, não uma captura de ecrã.",
         "As páginas isoladas também se imprimem limpa e corretamente numa única folha, o que é porque as equipas de verificação e conformidade as solicitam tão frequentemente."
       ]

@@ -2,7 +2,15 @@
   "slug": "pdf-redaction",
   "title": "How to Redact a PDF Online Free: Permanently Remove Sensitive Text",
   "description": "Redact PDF text online free with ChooseTools. Permanently black out and remove confidential words, numbers and sections from your PDF in the browser with total privacy.",
-  "keywords": ["redact pdf", "remove sensitive text from pdf", "black out text in pdf", "redact pdf online free", "pdf redaction tool", "censor words in pdf", "delete confidential text pdf"],
+  "keywords": [
+    "redact pdf",
+    "remove sensitive text from pdf",
+    "black out text in pdf",
+    "redact pdf online free",
+    "pdf redaction tool",
+    "censor words in pdf",
+    "delete confidential text pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -70,7 +78,7 @@
     {
       "heading": "Redaction in the Pre-Sharing Checklist",
       "paragraphs": [
-        "Before external distribution: redact the specific content, clean [pdf-metadata:metadata] for hidden data, and [protect-pdf:encrypt] the file for transmission.",
+        "Before external distribution: redact the specific content, clean [pdf-metadata:metadata] for hidden data, and unlock a password-protected source with [unlock-pdf:Unlock PDF] before you work on it.",
         "For archival, pair with [compress-pdf:compression] to keep the cleaned records lean.",
         "Sensitive content deserves permanent removal, now available free, purely in-browser.",
         "Following this checklist turns a risky release into a controlled, deliberate document you are confident to share."

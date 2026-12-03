@@ -2,7 +2,15 @@
   "slug": "extract-pdf-pages",
   "title": "How to Extract Pages From a PDF Online Free: Save a Page Range as a New PDF",
   "description": "Extract pages from a PDF online free with ChooseTools. Pull single pages or ranges out of any document and save them as a new PDF without uploading a single byte.",
-  "keywords": ["extract pages from pdf", "extract page from pdf online free", "save pdf pages", "pull pages out of pdf", "extract pdf pages to new file", "pdf page extractor", "extract a range of pages from pdf"],
+  "keywords": [
+    "extract pages from pdf",
+    "extract page from pdf online free",
+    "save pdf pages",
+    "pull pages out of pdf",
+    "extract pdf pages to new file",
+    "pdf page extractor",
+    "extract a range of pages from pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -27,7 +35,7 @@
       "heading": "Single-Page Extraction for Signatures, Covers and Proofs",
       "paragraphs": [
         "Single-page extraction is the bread and butter of legal and administrative work: isolating a signature page, an attestation, a certificate page or a barcode sheet from a longer document.",
-        "These one-page PDFs are ideal candidates for protected delivery. After extraction you can lock the page with [protect-pdf:Remove PDF Password], ensuring only intended recipients can read the isolated certificate or form.",
+        "These one-page PDFs are easy to share after extraction; if a source file is password-protected, open it first with [unlock-pdf:Unlock PDF] so the isolated certificate or form is readable.",
         "The extracted page looks exactly as it did in the source — same layout, same fonts — because it is the original page object saved alone, not a screenshot.",
         "The isolated pages also print cleanly on a single sheet, which is why verification and compliance teams request them so often."
       ]

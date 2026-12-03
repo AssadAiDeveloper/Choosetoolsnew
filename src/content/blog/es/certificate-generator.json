@@ -2,7 +2,15 @@
   "slug": "certificate-generator",
   "title": "Generador de Certificados: Crea Certificados Personalizados Online Gratis",
   "description": "Generador de certificados gratuito para crear hermosos certificados personalizados de finalización, logro o asistencia, exportados como PDF. Privado, en tu navegador, sin registro.",
-  "keywords": ["generador de certificados", "hacer certificado online", "creador de certificados", "certificado de finalización", "crear certificado gratis", "certificado de reconocimiento", "plantilla de certificado"],
+  "keywords": [
+    "generador de certificados",
+    "hacer certificado online",
+    "creador de certificados",
+    "certificado de finalización",
+    "crear certificado gratis",
+    "certificado de reconocimiento",
+    "plantilla de certificado"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Certificados Integrados en la Suite de Oficina",
       "paragraphs": [
-        "Archiva con [pdf-to-text:registros extraídos], protege con [protect-pdf:cifrado] y comprime con [compress-pdf:compresión] para envío por correo electrónico.",
+        "Archiva con [pdf-to-text:registros extraídos], desbloquea un certificado protegido con contraseña con [unlock-pdf:Desbloquear PDF] si hace falta y comprime con [compress-pdf:compresión] para enviarlo por correo.",
         "La suite completa es gratuita y funciona en el navegador, completando el ciclo de vida de los certificados desde la creación hasta la entrega.",
         "Desde el momento del logro hasta el registro compartido, de forma limpia y privada."
       ]

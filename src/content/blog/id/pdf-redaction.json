@@ -2,13 +2,21 @@
   "slug": "pdf-redaction",
   "title": "Cara Meredaksi PDF Online Gratis: Hapus Teks Sensitif Secara Permanen",
   "description": "Redaksi teks PDF online gratis dengan ChooseTools. Hitamkan dan hapus kata-kata, angka, dan bagian rahasia dari PDF Anda secara permanen di browser dengan privasi total.",
-  "keywords": ["redaksi pdf", "hapus teks sensitif dari pdf", "hitamkan teks di pdf", "redaksi pdf online gratis", "alat redaksi pdf", "sensor kata di pdf", "hapus teks rahasia pdf"],
+  "keywords": [
+    "redaksi pdf",
+    "hapus teks sensitif dari pdf",
+    "hitamkan teks di pdf",
+    "redaksi pdf online gratis",
+    "alat redaksi pdf",
+    "sensor kata di pdf",
+    "hapus teks rahasia pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
       "heading": "Redaksi Bukan Menutupi, Tapi Menghapus",
       "paragraphs": [
-        "Meletakkan kotak hitam di atas teks di pembaca menyembunyikannya secara visual tetapi meninggalkan kata-kata dasar di dalam file, yang dapat dipulihkan oleh siapa pun yang tahu cara mencarinya. [pdf-redaction:Redaksi PDF] yang sebenarnya menghapus konten secara permanen sehingga tidak dapat diambil sama sekali.",
+        "Meletakkan kotak hitam di atas teks di pembaca menyembunyikannya secara visual tetapi meninggalkan kata-kata dasar di dalam file, yang dapat dipulihkan oleh siapa pun yang tahu cara mencarinya. [pdf-redaction:Penyembunyian data PDF] yang sebenarnya menghapus konten secara permanen sehingga tidak dapat diambil sama sekali.",
         "Pemerintah, firma hukum, kantor medis, dan tim keuangan semuanya melakukan redaksi: nomor pribadi, klausul istimewa, data kesehatan, rahasia dagang.",
         "ChooseTools melakukan redaksi nyata secara lokal di browser Anda. Area yang dipilih dihapus dari konten halaman secara permanen, dan PDF yang telah dibersihkan diunduh tanpa unggahan."
       ]
@@ -70,7 +78,7 @@
     {
       "heading": "Redaksi dalam Checklist Prabagian",
       "paragraphs": [
-        "Sebelum distribusi eksternal: redaksi konten spesifik, bersihkan [pdf-metadata:metadata] untuk data tersembunyi, dan [protect-pdf:enkripsi] file untuk transmisi.",
+        "Sebelum distribusi eksternal: redaksi konten spesifik, bersihkan [pdf-metadata:metadata] untuk data tersembunyi, dan buka kunci sumber yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] sebelum mengerjakannya.",
         "Untuk pengarsipan, padukan dengan [compress-pdf:kompresi] untuk menjaga catatan yang telah dibersihkan tetap ringan.",
         "Konten sensitif layak mendapat penghapusan permanen, kini tersedia gratis, murni di browser.",
         "Mengikuti checklist ini mengubah rilis berisiko menjadi dokumen yang terkontrol dan disengaja yang Anda bagikan dengan percaya diri."

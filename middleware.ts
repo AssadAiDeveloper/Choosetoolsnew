@@ -1,26 +1,35 @@
 import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./src/i18n/routing";
+import { hasExplicitLocale, legacyRedirect } from "./src/lib/routingRedirects";
 
 const intl = createMiddleware(routing);
 
-const LOCALE_RE = /^\/(ar|es|nl|fr|de|ru|hi|id|tr|pt)(?=\/|$)/;
+// next-intl's `as-needed` mode redirects an explicitly prefixed default
+// locale (/en/...) to the unprefixed URL. That is correct for canonicalisation
+// of internal links, but a URL the visitor typed or followed must stay on the
+// locale it names (audit B4). Such requests go through a second middleware
+// instance configured as `always`, which serves /en/... in place with no
+// redirect. The dismissible language suggestion banner handles a disagreeing
+// NEXT_LOCALE cookie instead of redirecting.
+const explicitLocaleIntl = createMiddleware({
+  ...routing,
+  localePrefix: "always",
+});
 
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // The default locale (en) is served without a prefix. next-intl's own
-  // rewrite for /en is temporary (307); answer these with a permanent 308 so
-  // search engines update the URL in one hop instead of keeping /en indexed.
-  if (pathname === "/en" || pathname.startsWith("/en/")) {
+  const legacy = legacyRedirect(pathname);
+  if (legacy) {
     const target = request.nextUrl.clone();
-    target.pathname = pathname === "/en" ? "/" : pathname.slice(4);
-    return NextResponse.redirect(target, 308);
+    target.pathname = legacy;
+    return NextResponse.redirect(target, 301);
   }
 
-  const response = intl(request);
+  const response = hasExplicitLocale(pathname) ? explicitLocaleIntl(request) : intl(request);
   if (response) {
-    const locale = pathname.match(LOCALE_RE)?.[1] ?? "en";
+    const locale = pathname.match(/^\/(ar|es|nl|fr|de|ru|hi|id|tr|pt|en)(?=\/|$)/)?.[1] ?? "en";
     response.headers.set("Content-Language", locale);
   }
   return response;

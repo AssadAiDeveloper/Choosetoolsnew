@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Hoe u gratis online een PDF plat maakt: bewerkingen, formulieren en lagen in één laag branden",
   "description": "Maak gratis online een PDF plat met ChooseTools. Brand annotaties, formuliervelden en transparantielagen in één eenvoudige laag, zodat formules, velden en effecten overal identiek worden weergegeven.",
-  "keywords": ["pdf plat maken", "pdf online gratis plat maken", "pdf-formulieren plat maken", "pdf-bewerkingen branden", "transparantie in pdf plat maken", "lagen uit pdf verwijderen", "pdf-flattool"],
+  "keywords": [
+    "pdf plat maken",
+    "pdf online gratis plat maken",
+    "pdf-formulieren plat maken",
+    "pdf-bewerkingen branden",
+    "transparantie in pdf plat maken",
+    "lagen uit pdf verwijderen",
+    "pdf-flattool"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Wanneer binnen een bredere PDF-workflow plat maken",
       "paragraphs": [
-        "Typische pijplijnen flaten aan het einde: vul een formulier, bescherm het, en maak daarna de definitieve versie plat voor een vergrendeld archief. Combineer hier met [protect-pdf:PDF-codering] voor een bestand dat zowel onbewerkbaar als toegangsgecontroleerd is.",
+        "Typische pijplijnen flaten aan het einde: vul een formulier in, maak de definitieve versie plat voor een stabiel archief en ontgrendel een beveiligde bron met [unlock-pdf:PDF ontgrendelen] wanneer u erop wilt terugkomen.",
         "U kunt het document ook eerst normaliseren met [rotate-pdf:rotatie] en [delete-pdf-pages:paginacontrole], als laatste plat maken, en het afgewerkte artefact met [compress-pdf:PDF-compressie] comprimeren.",
         "De volledige suite deelt hetzelfde no-upload-privacymodel, zodat u stappen van begin tot eind vol vertrouwen kunt aaneenschakelen.",
         "Elke opeenvolgende tool werkt op het al-lokale bestand, dus een lange pijplijn verplaatst nog steeds nul bytes over het netwerk."

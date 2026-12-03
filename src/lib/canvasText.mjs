@@ -209,3 +209,56 @@ export function textBounds(opts, fitted) {
 
   return { left, right, top, bottom: top + n * fitted.lineHeight };
 }
+
+/**
+ * Direction for a UI locale. Only Arabic is RTL in this project; callers that
+ * render mixed-direction code or numbers should pass "ltr" explicitly instead
+ * of inheriting the page direction.
+ * @param {string} locale
+ * @returns {Direction}
+ */
+export function directionForLocale(locale) {
+  return locale === "ar" ? "rtl" : "ltr";
+}
+
+function applyTextStyle(ctx, opts) {
+  ctx.direction = opts.direction ?? "ltr";
+  ctx.textAlign = opts.align ?? "left";
+  ctx.textBaseline = opts.baseline ?? "alphabetic";
+  if (opts.font) ctx.font = opts.font;
+  if (opts.color) ctx.fillStyle = opts.color;
+  if (opts.strokeStyle) ctx.strokeStyle = opts.strokeStyle;
+  if (opts.lineWidth !== undefined) ctx.lineWidth = opts.lineWidth;
+}
+
+/**
+ * Measure one run with an explicit direction/font. Never inherits page direction.
+ * @param {CanvasRenderingContext2D} ctx
+ * @param {string} text
+ * @param {{direction?: Direction, align?: Align, baseline?: Baseline, font?: string, color?: string}} [opts]
+ */
+export function measureTextRun(ctx, text, opts = {}) {
+  ctx.save();
+  applyTextStyle(ctx, opts);
+  const width = ctx.measureText(text).width;
+  ctx.restore();
+  return width;
+}
+
+/**
+ * Draw one run with an explicit direction and left/right/center alignment.
+ * Used by tools that cannot use `drawFittedText` because they position text
+ * token-by-token or wrap it themselves.
+ * @param {CanvasRenderingContext2D} ctx
+ * @param {string} text
+ * @param {number} x
+ * @param {number} y
+ * @param {{direction?: Direction, align?: Align, baseline?: Baseline, font?: string, color?: string, strokeStyle?: string, lineWidth?: number, maxWidth?: number, stroke?: boolean}} [opts]
+ */
+export function drawTextRun(ctx, text, x, y, opts = {}) {
+  ctx.save();
+  applyTextStyle(ctx, opts);
+  if (opts.stroke) ctx.strokeText(text, x, y, opts.maxWidth);
+  ctx.fillText(text, x, y, opts.maxWidth);
+  ctx.restore();
+}

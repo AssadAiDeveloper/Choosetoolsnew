@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Générateur de lettres : Rédigez des lettres professionnelles en ligne gratuitement",
   "description": "Générateur de lettres gratuit pour créer des lettres formelles et professionnelles avec une structure correcte, exportées en PDF. Privé, dans votre navigateur, sans inscription, sans téléchargement.",
-  "keywords": ["générateur de lettres", "rédiger une lettre formelle", "lettre professionnelle", "rédacteur de lettres en ligne", "créer une lettre en ligne gratuite", "modèle de lettre formelle", "fabricant de lettres"],
+  "keywords": [
+    "générateur de lettres",
+    "rédiger une lettre formelle",
+    "lettre professionnelle",
+    "rédacteur de lettres en ligne",
+    "créer une lettre en ligne gratuite",
+    "modèle de lettre formelle",
+    "fabricant de lettres"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Les lettres au sein de la suite documentaire",
       "paragraphs": [
-        "Joignez un [cv-builder:CV] pour les candidatures, [merge-pdf:fusionnez] les pages complémentaires et [protect-pdf:chiffrez] la correspondance sensible.",
+        "Joignez un [cv-builder:CV] pour les candidatures, [merge-pdf:fusionnez] les pages complémentaires et déverrouillez la correspondance protégée par mot de passe avec [unlock-pdf:Déverrouiller un PDF] si vous devez la reprendre.",
         "La suite est gratuite et native au navigateur, formant un circuit documentaire complet.",
         "De la page blanche à la lettre envoyée, en douceur et en toute confidentialité."
       ]

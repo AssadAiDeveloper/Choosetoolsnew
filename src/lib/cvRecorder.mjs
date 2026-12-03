@@ -1,5 +1,7 @@
-// Recorder wrapper for canvas 2d context. Intercepts fillText to record runs.
-// Everything else delegates to the real context.
+// Recorder wrapper for canvas 2d context. The only raw fillText call sites left
+// in CvBuilder are this recorder's: they capture each run for the PDF text
+// layer and intentionally do NOT paint it into the export canvas, so the PDF
+// has one visible copy of the text. Everything else delegates to the real ctx.
 export function recordCtx(realCtx, runs) {
   const state = { font: realCtx.font, direction: realCtx.direction, textAlign: realCtx.textAlign, fillStyle: realCtx.fillStyle };
   const stack = [];
@@ -24,7 +26,9 @@ export function recordCtx(realCtx, runs) {
               color: state.fillStyle || "#000",
             });
           }
-          return target.fillText(text, x, y);
+          // Suppress the canvas copy: buildCvPdf draws visible, selectable
+          // text with the Arabic-capable font instead.
+          return;
         };
       }
       if (prop === "save") {

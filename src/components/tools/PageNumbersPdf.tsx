@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SinglePdfShell } from "./SinglePdfShell";
+import { drawPdfText } from "@/lib/pdfText.mjs";
 
 export default function PageNumbersPdf() {
   const [style, setStyle] = useState<"n" | "nOfTotal">("n");
@@ -30,9 +31,9 @@ export default function PageNumbersPdf() {
           const { width } = page.getSize();
           const label = style === "n" ? String(i + 1) : `${i + 1} / ${total}`;
           const size = 10;
-          const w = font.widthOfTextAtSize(label, size);
-          page.drawText(label, {
-            x: width / 2 - w / 2,
+          drawPdfText(page, label, {
+            align: "center",
+            pageWidth: width,
             y: 24,
             size,
             font,

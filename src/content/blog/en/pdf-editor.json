@@ -2,7 +2,16 @@
   "slug": "pdf-editor",
   "title": "How to Edit Text in a PDF Online: Change Words and Fonts in the Browser",
   "description": "Edit the text already in your PDF with ChooseTools. Click any text, rewrite it, and change its font, size and colour. Runs entirely in your browser, no upload, no watermark.",
-  "keywords": ["edit pdf", "edit pdf online free", "edit text in pdf", "pdf editor free", "modify pdf document", "edit pdf without uploading", "change pdf font", "change font in pdf"],
+  "keywords": [
+    "edit pdf",
+    "edit pdf online free",
+    "edit text in pdf",
+    "pdf editor free",
+    "modify pdf document",
+    "edit pdf without uploading",
+    "change pdf font",
+    "change font in pdf"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -81,7 +90,7 @@
     {
       "heading": "Editing as Part of the Final Polish",
       "paragraphs": [
-        "The common final pass pairs text corrections with [compress-pdf:compression], [watermark-pdf:watermarking] and [protect-pdf:encryption] before dispatch.",
+        "The common final pass pairs text corrections with [compress-pdf:compression] and [watermark-pdf:watermarking]; if the source is password-protected, open it with [unlock-pdf:Unlock PDF] before dispatch.",
         "Page structure, rotation and extraction have their own tools: [rotate-pdf:rotating], [delete-pdf-pages:removing pages] and [reorder-pdf:reordering] cover those jobs without loading a full editor.",
         "Free browser-based editing closes the gap between \"nearly final\" and \"sent\"."
       ]

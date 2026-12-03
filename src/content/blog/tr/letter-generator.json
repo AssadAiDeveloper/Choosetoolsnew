@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Mektup Oluşturucu: Çevrimiçi Ücretsiz Profesyonel Mektuplar Yazın",
   "description": "Doğru yapıya sahip resmi ve profesyonel mektuplar oluşturmak için ücretsiz mektup oluşturucu; PDF olarak dışa aktarılır. Gizli, tarayıcınızda, kayıt yok, yükleme yok.",
-  "keywords": ["mektup oluşturucu", "resmi mektup yazma", "profesyonel mektup", "çevrimiçi mektup yazıcı", "çevrimiçi ücretsiz mektup oluşturma", "resmi mektup şablonu", "mektup hazırlayıcı"],
+  "keywords": [
+    "mektup oluşturucu",
+    "resmi mektup yazma",
+    "profesyonel mektup",
+    "çevrimiçi mektup yazıcı",
+    "çevrimiçi ücretsiz mektup oluşturma",
+    "resmi mektup şablonu",
+    "mektup hazırlayıcı"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Belge Paketi İçinde Mektuplar",
       "paragraphs": [
-        "Başvurular için bir [cv-builder:CV] ekleyin, destekleyici sayfaları [merge-pdf:birleştirin] ve hassas yazışmaları [protect-pdf:şifreleyin].",
+        "Başvurular için bir [cv-builder:CV] ekleyin, destekleyici sayfaları [merge-pdf:birleştirin] ve üzerinde çalışacağınızda parola korumalı yazışmayı [unlock-pdf:PDF kilidini aç] ile açın.",
         "Araç seti ücretsizdir ve tarayıcı yerelidir; eksiksiz bir belge iş akışı oluşturur.",
         "Boş sayfadan postalanmış mektuba, sorunsuz ve gizli şekilde."
       ]

@@ -1,0 +1,81 @@
+{
+  "slug": "unlock-pdf",
+  "title": "PDF kilidini aç: PDF parolasını kaldır",
+  "description": "ChooseTools ile PDF parolasını ücretsiz kaldırın: bildiğiniz parolayı girin, dosyayı tarayıcıda yerel olarak açın ve yüklemeden kullanılabilir bir kopya indirin.",
+  "keywords": [
+    "pdf kilidini aç",
+    "pdf parolasını kaldır",
+    "pdf şifresini kaldır",
+    "pdf kilidini aç online",
+    "parola korumalı pdf aç",
+    "pdf şifresini çöz",
+    "parolasız pdf aç"
+  ],
+  "readingTime": 6,
+  "sections": [
+    {
+      "heading": "PDF neden kilidini açılmalı",
+      "paragraphs": [
+        "Banka ekstreleri, imzalı sözleşmeler ve arşivlenmiş raporlar çoğu zaman parola korumalı gelir. [unlock-pdf:PDF kilidini aç], parolayı bildiğinizde bu engeli kaldırır; belgeyi yeniden okuyabilir, yazdırabilir veya düzenleyebilirsiniz.",
+        "Araç güvenliği aşmaz: mevcut kullanıcı parolasını girmeniz gerekir. Dosyayı yalnızca yerel olarak açar ve üzerinde çalışabileceğiniz, korumasız bir kopya verir."
+      ]
+    },
+    {
+      "heading": "PDF parolası nasıl kaldırılır",
+      "paragraphs": [
+        "Aracı açın, PDF'nizi seçin ve bildiğiniz parolayı girin.",
+        "Dosya tarayıcıda şifresizleştirilir ve her sayfa, hemen indirebileceğiniz temiz ve açık bir PDF olarak oluşturulur. Açılan kopya sayfa görüntülerinden yapıldığı için seçilebilir metin ve form alanları korunmaz; metni düzenlemeniz gerekiyorsa orijinali saklayın."
+      ]
+    },
+    {
+      "heading": "Başlamadan önce gerekenler",
+      "paragraphs": [
+        "Doğru kullanıcı parolasına ihtiyacınız var. Sahip kısıtlamaları bazen parolasız açmaya izin verebilir; ancak kilitli bir dosya yine de gönderenin paylaştığı parolayı ister.",
+        "Parola unutulduysa araç onu tahmin edemez veya geri getiremez; gönderenden parolayı ya da korumasız orijinal dosyayı isteyin. Yeni bir parola oluşturmak için [password-generator:parola oluşturucu] saniyeler içinde güçlü rastgele anahtarlar üretir."
+      ]
+    },
+    {
+      "heading": "Yerel açmanın gizliliği",
+      "paragraphs": [
+        "Gizli bir belgeyi yalnızca parolayı kaldırmak için uzak bir servise göndermek, gizlilik amacıyla çelişir.",
+        "Burada şifre çözme cihazınızda yapılır: hesap yok, yükleme yok, filigran yok; Windows, macOS, Linux ve mobil tarayıcılarda aynı davranış söz konusudur. Sekmeyi kapatın; belgenizle ilgili hiçbir şey sunucularımızda saklanmaz."
+      ]
+    },
+    {
+      "heading": "Açma işlemi iş akışınıza ne zaman uyar",
+      "paragraphs": [
+        "Parola korumalı birleştirilmiş dosya, [pdf-editor:düzenleme] yapmadan önce veya [pdf-redaction:karartma] ile hassas ayrıntıları kaldırmadan önce [unlock-pdf:PDF kilidini aç] ile yeniden açılabilir. Ardından dosyayı [pdf-metadata:meta verileri temizleme] ile düzenleyin veya e-posta için [compress-pdf:sıkıştırma] ile küçültün.",
+        "Açılan kopya sayfa düzenini ve görünümünü korur; yazdırmak, paylaşmak ve arşivlemek kolaylaşır."
+      ]
+    },
+    {
+      "heading": "Yalnızca gereken kopyaları saklayın",
+      "paragraphs": [
+        "Açılmış bir PDF ile çalışmak kolaydır, ancak iletilmesi de kolaydır. Özenle saklayın ve artık gerekmeyen eski kopyaları silin.",
+        "Hassas belgeleri parola veya erişim bilgilerinden farklı bir kanaldan paylaşın; kayıt için korumalı orijinal dosyayı saklayın."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "PDF parolasına ihtiyacım var mı?",
+      "a": "Evet. Dosyayı şifresizleştirmek için mevcut kullanıcı parolasını girin; araç parolaları aşmaz veya tahmin etmez."
+    },
+    {
+      "q": "Açılan PDF'te seçilebilir metin kalır mı?",
+      "a": "Hayır. Kopya sayfa görüntülerinden oluşturulur; metin ve form alanları seçilemez. Metni düzenlemeniz gerekiyorsa orijinali saklayın."
+    },
+    {
+      "q": "Dosyam yükleniyor mu?",
+      "a": "Hayır. Şifre çözme ve görüntüleme tarayıcınızda yerel olarak yapılır; dosya ve parola cihazınızdan çıkmaz."
+    },
+    {
+      "q": "Kilidini açmak ücretsiz mi?",
+      "a": "Evet. Hesap, filigran veya yükleme yoktur; araç masaüstü ve mobil cihazlarda modern her tarayıcıda çalışır."
+    },
+    {
+      "q": "Parolasını unuttuğum bir PDF'i açabilir miyim?",
+      "a": "Hayır. Parola kurtarma burada mümkün değildir; belgeyi gönderen kişiden parolayı veya korumasız bir kopyayı isteyin."
+    }
+  ]
+}

@@ -2,7 +2,15 @@
   "slug": "id-card-generator",
   "title": "Gerador de Cartões de Identificação: Crie Cartões para Funcionários e Estudantes Online Grátis",
   "description": "Gerador de cartões de identificação gratuito para criar cartões para funcionários, estudantes e eventos, com foto e dados, exportados como PDF. Privado, no seu navegador, sem registo.",
-  "keywords": ["gerador de cartão de identificação", "criar cartão de identificação online", "criador de cartões de identificação", "cartão de identificação de funcionário", "cartão de estudante", "criar cartão de identificação grátis", "gerador de crachás"],
+  "keywords": [
+    "gerador de cartão de identificação",
+    "criar cartão de identificação online",
+    "criador de cartões de identificação",
+    "cartão de identificação de funcionário",
+    "cartão de estudante",
+    "criar cartão de identificação grátis",
+    "gerador de crachás"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -81,7 +89,7 @@
     {
       "heading": "Cartões de Identificação no Conjunto de Ferramentas de Escritório",
       "paragraphs": [
-        "Simplifique primeiro as fotos com [id-photo:preparação de foto para identificação], depois construa os cartões aqui e proteja os arquivos com [protect-pdf:encriptação].",
+        "Simplifique primeiro as fotos com [id-photo:preparação de foto para identificação], depois construa os cartões aqui e desbloqueie um arquivo protegido por palavra-passe com [unlock-pdf:Desbloquear PDF] quando precisar de o atualizar.",
         "O conjunto completo é gratuito e baseado no navegador.",
         "Da foto ao crachá plastificado, internamente."
       ]

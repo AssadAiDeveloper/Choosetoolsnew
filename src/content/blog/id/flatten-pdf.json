@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Cara Meratakkan PDF Online Gratis: Bakar Editan, Formulir, dan Lapisan ke Satu Lapisan",
   "description": "Ratakan PDF online gratis dengan ChooseTools. Bakar anotasi, bidang formulir, dan lapisan transparan ke satu lapisan polos sehingga formula, bidang, dan efek ditampilkan secara identik di mana pun.",
-  "keywords": ["ratakan pdf", "ratakan pdf online gratis", "ratakan formulir pdf", "bakar editan pdf", "ratakan transparansi pdf", "hapus lapisan dari pdf", "alat ratakan pdf"],
+  "keywords": [
+    "ratakan pdf",
+    "ratakan pdf online gratis",
+    "ratakan formulir pdf",
+    "bakar editan pdf",
+    "ratakan transparansi pdf",
+    "hapus lapisan dari pdf",
+    "alat ratakan pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Kapan Meratakan dalam Alur Kerja PDF yang Lebih Luas",
       "paragraphs": [
-        "Alur kerja khas meratakan di akhir: isi formulir, lindungi, lalu ratakan versi akhir untuk arsip yang terkunci. Kombinasikan di sini dengan [protect-pdf:enkripsi PDF] untuk file yang sekaligus tidak dapat diedit dan terkontrol aksesnya.",
+        "Alur kerja khas meratakan di akhir: isi formulir, ratakan versi akhir untuk arsip yang stabil, dan buka kunci sumber yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] saat Anda perlu mengunjunginya kembali.",
         "Alternatifnya, normalkan dokumen terlebih dahulu dengan [rotate-pdf:rotasi] dan [delete-pdf-pages:pembersihan halaman], ratakan terakhir, dan kompres artefak yang sudah selesai dengan [compress-pdf:kompresi PDF].",
         "Suite lengkap berbagi model privasi tanpa unggahan yang sama, memungkinkan Anda menghubungkan langkah-langkah dengan percaya diri dari awal hingga akhir.",
         "Setiap alat berikutnya bekerja pada file yang sudah lokal, sehingga alur kerja panjang tetap memindahkan nol byte melalui jaringan."

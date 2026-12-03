@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Briefgenerator: Schrijf Gratis Professionele Brieven Online",
   "description": "Gratis briefgenerator om formele en professionele brieven te maken met de juiste structuur, geëxporteerd als PDF. Privé, in je browser, geen aanmelding, geen uploads.",
-  "keywords": ["briefgenerator", "formele brief schrijven", "professionele brief", "brieven online schrijven", "gratis brief online maken", "formeel briefsjabloon", "brief maker"],
+  "keywords": [
+    "briefgenerator",
+    "formele brief schrijven",
+    "professionele brief",
+    "brieven online schrijven",
+    "gratis brief online maken",
+    "formeel briefsjabloon",
+    "brief maker"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Brieven Binnen de Documentsuite",
       "paragraphs": [
-        "Voeg een [cv-builder:cv] toe bij sollicitaties, [merge-pdf:voeg samen] ondersteunende pagina's en [protect-pdf:versleutel] gevoelige correspondentie.",
+        "Voeg een [cv-builder:cv] toe bij sollicitaties, [merge-pdf:voeg samen] ondersteunende pagina's en ontgrendel beveiligde correspondentie met [unlock-pdf:PDF ontgrendelen] wanneer u ermee wilt werken.",
         "De suite is gratis en browsergebaseerd, en vormt een volledige documentworkflow.",
         "Van lege pagina tot verzonden brief, soepel en privé."
       ]

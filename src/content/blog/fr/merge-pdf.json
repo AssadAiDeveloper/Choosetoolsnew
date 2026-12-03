@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "Comment fusionner des fichiers PDF en ligne gratuitement : assembler des documents PDF sans les téléverser",
   "description": "Découvrez comment fusionner des fichiers PDF en ligne gratuitement avec ChooseTools. Combinez deux documents PDF ou plus en un seul fichier directement dans votre navigateur, sans téléchargement, sans filigrane et sans inscription.",
-  "keywords": ["fusionner pdf en ligne gratuitement", "combiner des fichiers pdf", "fusionner plusieurs pdf", "joindre des pages pdf", "outil de fusion pdf", "comment fusionner un pdf", "combiner des documents pdf"],
+  "keywords": [
+    "fusionner pdf en ligne gratuitement",
+    "combiner des fichiers pdf",
+    "fusionner plusieurs pdf",
+    "joindre des pages pdf",
+    "outil de fusion pdf",
+    "comment fusionner un pdf",
+    "combiner des documents pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "Quand associer l'outil de fusion à d'autres outils PDF",
       "paragraphs": [
         "La fusion est rarement la dernière étape d'un flux de travail documentaire. Elle s'associe bien au reste de la suite pour produire un fichier final soigné.",
-        "Compressez la sortie fusionnée avant de l'envoyer par e-mail si votre fichier combiné est volumineux, ou si vous le joignez à un portail client qui limite la taille — l'outil de [compress-pdf:compression PDF] maintient une haute qualité tout en réduisant la taille. Protégez les fusions confidentielles avec [protect-pdf:l'encryption PDF] pour que seuls les destinataires prévus puissent les ouvrir, et supprimez les métadonnées privées avec l'éditeur de [pdf-metadata:métadonnées PDF] avant la distribution.",
+        "Compressez la sortie fusionnée avant de l'envoyer par e-mail si votre fichier combiné est volumineux, ou si vous le joignez à un portail client qui limite la taille — l'outil de [compress-pdf:compression PDF] maintient une haute qualité tout en réduisant la taille. Si le fichier fusionné est protégé par mot de passe, rouvrez-le avec [unlock-pdf:Déverrouiller un PDF] avant de le partager, et supprimez les métadonnées privées avec l'éditeur de [pdf-metadata:métadonnées PDF] avant la distribution.",
         "Pour les présentations, fusionner plusieurs diaporamas puis convertir le résultat avec [pdf-to-jpg:PDF en JPG] vous donne un moyen rapide de transformer des diapositives en images partageables. La suite complète est conçue autour de ces combinaisons, de sorte que tous les outils partagent la même architecture respectueuse de la vie privée, sans téléchargement."
       ]
     },

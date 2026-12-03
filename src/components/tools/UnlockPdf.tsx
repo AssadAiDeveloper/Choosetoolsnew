@@ -8,7 +8,7 @@ import { downloadBlob, formatBytes } from "@/lib/download";
 import { PdfPreview } from "./PdfPreview";
 import { unlockPdf } from "@/lib/pdfUnlock";
 
-export default function ProtectPdf() {
+export default function UnlockPdf() {
   const t = useTranslations("tool");
   const [file, setFile] = useState<File | null>(null);
   const [stage, setStage] = useState<"pick" | "busy" | "password" | "done" | "error">("pick");

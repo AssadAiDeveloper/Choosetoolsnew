@@ -17,14 +17,6 @@ interface Params {
   slug: string;
 }
 
-/**
- * Tool slugs whose guide article covers a different job than the tool itself.
- * `protect-pdf` is "Remove PDF Password", but its only article explains how to
- * *add* a password — linking it from the tool is misleading (audit T2d). Drop
- * the entry once a dedicated "remove a PDF password" guide exists.
- */
-const GUIDE_LINK_EXCLUDED = new Set(["protect-pdf"]);
-
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
     TOOLS.map((t) => ({ locale, category: t.category, slug: t.slug }))
@@ -95,7 +87,21 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
     }))
   );
 
-  const hasGuide = hasArticle(locale, slug) && !GUIDE_LINK_EXCLUDED.has(slug);
+  const hasGuide = hasArticle(locale, slug);
+
+  const content = TOOL_CONTENT[slug];
+  const showContent = locale === "en" || process.env.SHOW_DRAFT_CONTENT === "1";
+  const contentRelated = await Promise.all(
+    (content?.related ?? []).map(async (relatedSlug) => {
+      const other = TOOLS.find((x) => x.slug === relatedSlug);
+      if (!other) return null;
+      return {
+        slug: relatedSlug,
+        href: `/${other.category}/${relatedSlug}`,
+        name: (await getTranslations(`tools.${relatedSlug}`))("name"),
+      };
+    })
+  );
 
   const faqs = [
     { q: t("faq1q"), a: t("faq1a") },
@@ -166,54 +172,49 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
         <p className="leading-relaxed text-ink-soft">{t("long")}</p>
       </section>
 
-      {(() => {
-        const content = TOOL_CONTENT[slug];
-        const show = locale === "en" || process.env.SHOW_DRAFT_CONTENT === "1";
-        if (!content || !show) return null;
-        return (
-          <section className="mt-10 space-y-8">
-            <div>
-              <h2 className="text-xl font-bold">How to use</h2>
-              <ol className="mt-3 list-decimal space-y-1 ps-5 text-ink-soft">
-                {content.howTo.map((s, i) => (
-                  <li key={i}>{s}</li>
-                ))}
-              </ol>
+      {content && showContent && (
+        <section className="mt-10 space-y-8">
+          <div>
+            <h2 className="text-xl font-bold">{tt("howToTitle")}</h2>
+            <ol className="mt-3 list-decimal space-y-1 ps-5 text-ink-soft">
+              {content.howTo.map((s, i) => (
+                <li key={i}>{s}</li>
+              ))}
+            </ol>
+          </div>
+          <div>
+            <h2 className="text-xl font-bold">{tt("faqTitle")}</h2>
+            <div className="mt-3 space-y-3">
+              {content.faqs.map((f, i) => (
+                <details key={i} className="group rounded-card border border-slate-300 bg-surface p-4">
+                  <summary className="cursor-pointer font-semibold text-slate-800">{f.q}</summary>
+                  <p className="mt-2 text-slate-600">{f.a}</p>
+                </details>
+              ))}
             </div>
+          </div>
+          <div className="text-sm text-ink-soft">
+            <p><strong>{tt("limitsLabel")}</strong> {content.limits}</p>
+            <p className="mt-1"><strong>{tt("privacyLabel")}</strong> {content.privacy}</p>
+          </div>
+          {contentRelated.some(Boolean) && (
             <div>
-              <h2 className="text-xl font-bold">FAQ</h2>
-              <div className="mt-3 space-y-3">
-                {content.faqs.map((f, i) => (
-                  <details key={i} className="group rounded-card border border-slate-300 bg-surface p-4">
-                    <summary className="cursor-pointer font-semibold text-slate-800">{f.q}</summary>
-                    <p className="mt-2 text-slate-600">{f.a}</p>
-                  </details>
+              <h2 className="text-xl font-bold">{tt("relatedTitle")}</h2>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {contentRelated.filter((r) => r !== null).map((r) => (
+                  <Link
+                    key={r.slug}
+                    href={r.href}
+                    className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium transition hover:border-brand-500 hover:text-brand-700"
+                  >
+                    {r.name}
+                  </Link>
                 ))}
               </div>
             </div>
-            <div className="text-sm text-ink-soft">
-              <p><strong>Limits:</strong> {content.limits}</p>
-              <p className="mt-1"><strong>Privacy:</strong> {content.privacy}</p>
-            </div>
-            {content.related.length > 0 && (
-              <div>
-                <h2 className="text-xl font-bold">Related tools</h2>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {content.related.map((r) => (
-                    <Link
-                      key={r}
-                      href={`/${tool.category}/${r}`}
-                      className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium transition hover:border-brand-500 hover:text-brand-700"
-                    >
-                      {r}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            )}
-          </section>
-        );
-      })()}
+          )}
+        </section>
+      )}
 
       <section className="mt-10">
         <h2 className="text-xl font-bold">{tt("faqTitle")}</h2>

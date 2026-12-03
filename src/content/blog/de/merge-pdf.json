@@ -2,7 +2,15 @@
   "slug": "merge-pdf",
   "title": "PDF-Dateien kostenlos online zusammenführen: PDF-Dokumente ohne Hochladen kombinieren",
   "description": "Erfahren Sie, wie Sie PDF-Dateien kostenlos online mit ChooseTools zusammenführen. Kombinieren Sie zwei oder mehr PDF-Dokumente in Ihrem Browser — ohne Uploads, ohne Wasserzeichen und ohne Registrierung.",
-  "keywords": ["pdf kostenlos online zusammenführen", "pdf-dateien kombinieren", "mehrere pdfs zusammenführen", "pdf-seiten verbinden", "pdf-merger", "wie man pdf zusammenführt", "pdf-dokumente kombinieren"],
+  "keywords": [
+    "pdf kostenlos online zusammenführen",
+    "pdf-dateien kombinieren",
+    "mehrere pdfs zusammenführen",
+    "pdf-seiten verbinden",
+    "pdf-merger",
+    "wie man pdf zusammenführt",
+    "pdf-dokumente kombinieren"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -57,7 +65,7 @@
       "heading": "Wann Sie den Merger mit anderen PDF-Tools kombinieren sollten",
       "paragraphs": [
         "Eine Zusammenführung ist selten der letzte Schritt in einem Dokument-Workflow. Sie passt gut zum Rest der Suite, um eine ausgefeilte Enddatei zu erzeugen.",
-        "Komprimieren Sie das zusammengeführte Ergebnis vor dem E-Mail-Versand, wenn Ihre kombinierte Datei groß ist oder wenn Sie sie an ein Kundenportal anhängen, das Größen begrenzt — die [compress-pdf:PDF-Komprimierung] erhält hohe Qualität und verkleinert zugleich die Größe. Schützen Sie vertrauliche Zusammenführungen mit [protect-pdf:PDF-Verschlüsselung], sodass nur vorgesehene Empfänger sie öffnen können, und entfernen Sie private Metadaten mit dem [pdf-metadata:PDF-Metadaten]-Editor vor dem Verteilen.",
+        "Komprimieren Sie das zusammengeführte Ergebnis vor dem E-Mail-Versand, wenn Ihre kombinierte Datei groß ist oder wenn Sie sie an ein Kundenportal anhängen, das Größen begrenzt — die [compress-pdf:PDF-Komprimierung] erhält hohe Qualität und verkleinert zugleich die Größe. Ist die zusammengeführte Datei passwortgeschützt, öffnen Sie sie vor dem Teilen erneut mit [unlock-pdf:PDF entsperren] und entfernen Sie private Metadaten mit dem [pdf-metadata:PDF-Metadaten]-Editor vor dem Verteilen.",
         "Für Präsentationen können Sie mehrere Slide-Decks zusammenführen und das Ergebnis anschließend mit [pdf-to-jpg:PDF zu JPG] konvertieren — das ergibt einen schnellen Weg, Folien in teilbare Bilder zu verwandeln. Die gesamte Suite ist auf solche Kombinationen ausgelegt, sodass alle Tools dieselbe datenschutzorientierte Architektur ohne Uploads teilen."
       ]
     },

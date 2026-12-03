@@ -46,7 +46,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     privacy: PRIVACY,
     related: ["pdf-to-excel", "pdf-to-text", "merge-pdf"],
   },
-  "protect-pdf": {
+  "unlock-pdf": {
     howTo: ["Upload a password-protected PDF.", "Enter the password when prompted.", "Download the unlocked PDF."],
     faqs: [
       { q: "Does it add a password?", a: "No, this tool removes a password." },
@@ -198,10 +198,10 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "cv-builder": {
     howTo: ["Fill in your details.", "Choose a template.", "Export the PDF."],
     faqs: [
-      { q: "Is the PDF selectable?", a: "No, the export is a single raster image." },
-      { q: "ATS compatible?", a: "No, the PDF is a raster image without a text layer." },
+      { q: "Is the PDF selectable?", a: "Yes, the PDF contains real, visible text with Arabic support." },
+      { q: "Does it support long CVs?", a: "Yes, the single-column layout flows onto additional pages." },
     ],
-    limits: "Single-page A4 raster export.",
+    limits: "Single-column A4 layout; long CVs flow onto extra pages.",
     privacy: PRIVACY,
     related: ["invoice-generator", "certificate-generator", "id-card-generator"],
   },

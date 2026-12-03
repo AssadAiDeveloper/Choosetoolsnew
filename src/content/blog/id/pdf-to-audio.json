@@ -1,14 +1,22 @@
 {
   "slug": "pdf-to-audio",
-  "title": "Cara Mengubah PDF ke Audio Online Gratis: Dengarkan Dokumen Anda",
-  "description": "Dengarkan PDF Anda dengan konverter PDF ke audio online gratis dari ChooseTools. Ubah dokumen teks menjadi audio bersuara di browser Anda dengan privasi penuh — tanpa unggahan.",
-  "keywords": ["pdf ke audio", "pdf ke suara", "jadikan pdf sebagai audio", "dengarkan pdf", "teks ke suara pdf", "pembaca pdf audio online", "pdf ke audio gratis"],
+  "title": "Bacakan PDF dengan Suara Online Gratis: Dengarkan Dokumen Anda",
+  "description": "Bacakan PDF Anda di browser dengan pemutaran suara. Tanpa unggahan, watermark, atau pendaftaran. Tidak ada berkas audio yang dibuat.",
+  "keywords": [
+    "bacakan pdf dengan suara",
+    "pdf text to speech",
+    "dengarkan pdf",
+    "pembaca pdf suara",
+    "pemutaran suara pdf",
+    "bacakan pdf gratis"
+  ],
   "readingTime": 7,
   "sections": [
     {
       "heading": "Istirahatkan Mata Anda: Dengarkan PDF",
       "paragraphs": [
-        "Dokumen panjang membuat mata lelah, dan ada momen ketika tangan Anda sibuk tapi pikiran Anda bebas: bepergian, memasak, berolahraga. [pdf-to-audio:Mengonversi PDF ke audio] memungkinkan Anda menyerap laporan, studi, dan artikel dengan cara Anda menyerap podcast.",
+        "Catatan: alat ini membacakan PDF dengan mesin suara browser. Alat ini tidak membuat berkas audio; Anda dapat mengunduh teks yang diekstrak sebagai .txt.",
+        "Dokumen panjang membuat mata lelah, dan ada momen ketika tangan Anda sibuk tapi pikiran Anda bebas: bepergian, memasak, berolahraga. [pdf-to-audio:Bacakan PDF dengan suara] memungkinkan Anda menyerap laporan, studi, dan artikel dengan cara Anda menyerap podcast.",
         "Bagi mahasiswa, profesional, dan orang dengan kelelahan membaca atau gangguan penglihatan, alur kerja teks-ke-suara yang andal mengubah dokumen statis menjadi pendamping yang dapat diakses.",
         "ChooseTools melakukan konversi secara lokal di browser Anda. Teks yang diekstrak diucapkan dan disintesis menjadi file audio di mesin Anda — tidak ada orang lain yang pernah mendengar dokumen Anda."
       ]
@@ -101,8 +109,8 @@
   ],
   "faqs": [
     {
-      "q": "Apakah alat PDF ke audio berfungsi untuk dokumen apa pun?",
-      "a": "Alat ini berfungsi dengan PDF apa pun yang mengandung lapisan teks yang dapat dibaca oleh ekstraktor, mengonversi konten menjadi file audio bersuara langsung di browser Anda."
+      "q": "Apakah bacakan PDF dengan suara bekerja untuk dokumen apa pun?",
+      "a": "Alat ini bekerja pada PDF apa pun yang memiliki lapisan teks yang dapat dibaca. Teks dibacakan di browser; tidak ada berkas audio yang dibuat."
     },
     {
       "q": "Apakah privasi dokumen saya terlindungi selama konversi?",
@@ -117,8 +125,8 @@
       "a": "Alat ini melaporkan bahwa dokumen tersebut kekurangan lapisan teks. Anda dapat menjalankan pemrosesan OCR terlebih dahulu untuk mengekstrak teks yang dapat dipilih, lalu mengonversi PDF yang kaya teks tersebut ke audio."
     },
     {
-      "q": "Seberapa besar file audio yang dihasilkan?",
-      "a": "Audio kata bersuara memerlukan bit rate yang relatif rendah, sehingga file output cukup kecil untuk diemail, disimpan di perangkat seluler, atau ditransfer melalui koneksi standar tanpa kesulitan."
+      "q": "Apa yang dapat saya unduh dari alat ini?",
+      "a": "Hanya berkas .txt berisi teks yang diekstrak. Suara diputar secara langsung di browser; untuk mendapatkan audio diperlukan langkah perekaman terpisah."
     }
   ]
 }

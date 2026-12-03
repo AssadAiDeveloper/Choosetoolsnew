@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Générateur de factures : Créez des factures professionnelles en ligne gratuitement",
   "description": "Générateur de factures gratuit pour créer des factures professionnelles avec lignes, taxes et totaux, téléchargeables en PDF, directement dans votre navigateur. Sans inscription, sans téléchargement, totalement privé.",
-  "keywords": ["générateur de factures", "créer facture en ligne gratuit", "facturier", "modèle de facture gratuit", "faire une facture", "générateur facture PDF", "facture freelance"],
+  "keywords": [
+    "générateur de factures",
+    "créer facture en ligne gratuit",
+    "facturier",
+    "modèle de facture gratuit",
+    "faire une facture",
+    "générateur facture PDF",
+    "facture freelance"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "La facture au sein de la suite documentaire",
       "paragraphs": [
-        "Exportez, puis [compress-pdf:compressez] pour un envoi par courriel, [protect-pdf:chiffrez] pour la confidentialité, ou [pdf-to-text:extraction de texte] pour la comptabilité.",
+        "Exportez, puis [compress-pdf:compressez] pour un envoi par courriel, déverrouillez un relevé protégé par mot de passe avec [unlock-pdf:Déverrouiller un PDF] si vous devez le modifier, ou [pdf-to-text:extraction de texte] pour la comptabilité.",
         "La suite complète est gratuite et basée sur navigateur, couvrant l'ensemble du cycle de facturation et d'archivage.",
         "Du travail réalisé à la facture payée, en douceur et en toute confidentialité."
       ]

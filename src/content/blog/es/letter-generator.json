@@ -2,7 +2,15 @@
   "slug": "letter-generator",
   "title": "Generador de Cartas: Escribe Cartas Profesionales Online Gratis",
   "description": "Generador de cartas gratuito para crear cartas formales y profesionales con una estructura adecuada, exportadas como PDF. Privado, en tu navegador, sin registro, sin subidas.",
-  "keywords": ["generador de cartas", "escribir carta formal", "carta profesional", "escritor de cartas online", "crear carta online gratis", "plantilla de carta formal", "creador de cartas"],
+  "keywords": [
+    "generador de cartas",
+    "escribir carta formal",
+    "carta profesional",
+    "escritor de cartas online",
+    "crear carta online gratis",
+    "plantilla de carta formal",
+    "creador de cartas"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -96,7 +104,7 @@
     {
       "heading": "Cartas dentro de la Suite Documental",
       "paragraphs": [
-        "Adjunta un [cv-builder:CV] para solicitudes, [merge-pdf:fusiona] páginas de soporte y [protect-pdf:cifra] la correspondencia sensible.",
+        "Adjunta un [cv-builder:CV] para solicitudes, [merge-pdf:fusiona] páginas de soporte y abre la correspondencia protegida con contraseña con [unlock-pdf:Desbloquear PDF] cuando necesites trabajar en ella.",
         "La suite es gratuita y funciona en el navegador, formando un flujo de trabajo documental completo.",
         "Desde la página en blanco hasta la carta enviada, de forma fluida y privada."
       ]

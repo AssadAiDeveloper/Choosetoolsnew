@@ -2,7 +2,15 @@
   "slug": "pdf-editor",
   "title": "Hoe een PDF Gratis Online Bewerken: Wijzig Tekst, Afbeeldingen en Lay-out in de Browser",
   "description": "Bewerk een PDF gratis online met ChooseTools. Wijzig tekst, vervang afbeeldingen en pas de lay-out aan in je browser met live voorvertoning en totale privacy. Geen installatie, geen upload, geen watermerk.",
-  "keywords": ["pdf bewerken", "pdf online gratis bewerken", "tekst bewerken in pdf", "pdf editor gratis", "pdf-document wijzigen", "pdf bewerken zonder uploaden", "pdf-inhoud wijzigen"],
+  "keywords": [
+    "pdf bewerken",
+    "pdf online gratis bewerken",
+    "tekst bewerken in pdf",
+    "pdf editor gratis",
+    "pdf-document wijzigen",
+    "pdf bewerken zonder uploaden",
+    "pdf-inhoud wijzigen"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -73,7 +81,7 @@
     {
       "heading": "Bewerking als Onderdeel van de Eindafwerking",
       "paragraphs": [
-        "De gangbare laatste doorloop combineert bewerkingen met [compress-pdf:compressie], [watermark-pdf:watermerken] en [protect-pdf:encryptie] vóór verzending.",
+        "De gangbare laatste doorloop combineert tekstcorrecties met [compress-pdf:compressie] en [watermark-pdf:watermerken]; als de bron met een wachtwoord beveiligd is, open die dan met [unlock-pdf:PDF ontgrendelen] vóór verzending.",
         "Een één-pagina fix kost niet langer het openen van een volledige desktopsuite.",
         "Gratis browsergebaseerde bewerking dicht de kloof tussen bijna finaal en verzonden."
       ]

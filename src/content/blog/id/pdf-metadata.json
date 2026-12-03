@@ -2,7 +2,15 @@
   "slug": "pdf-metadata",
   "title": "Cara Mengedit Metadata PDF Online Gratis: Lihat dan Ubah Properti PDF",
   "description": "Edit metadata PDF online gratis dengan ChooseTools. Lihat, edit, dan bersihkan properti dokumen seperti judul, penulis, dan data tersembunyi, langsung di browser Anda dengan privasi total.",
-  "keywords": ["metadata pdf", "edit metadata pdf online", "lihat properti pdf", "hapus metadata dari pdf", "ubah judul penulis pdf", "editor metadata pdf gratis", "bersihkan metadata pdf"],
+  "keywords": [
+    "metadata pdf",
+    "edit metadata pdf online",
+    "lihat properti pdf",
+    "hapus metadata dari pdf",
+    "ubah judul penulis pdf",
+    "editor metadata pdf gratis",
+    "bersihkan metadata pdf"
+  ],
   "readingTime": 8,
   "sections": [
     {
@@ -26,7 +34,7 @@
       "paragraphs": [
         "Dihasilkan dalam perangkat lunak korporat, PDF sering menanamkan nama pembuat, organisasi, path server, dan riwayat pengeditan yang lebih baik tidak Anda bagikan.",
         "Membersihkan metadata adalah langkah privasi yang diakui sebelum berbagi file secara eksternal; alat ini memungkinkan Anda mengosongkan atau mengganti bidang-bidang tersebut dengan beberapa ketukan.",
-        "Dipasangkan dengan [pdf-redaction:meredaksi] teks rahasia yang terlihat, pembersihan metadata melengkapi tinjauan prapengiriman yang cermat."
+        "Dipasangkan dengan [pdf-redaction:menyembunyikan] teks rahasia yang terlihat, pembersihan metadata melengkapi tinjauan prapengiriman yang cermat."
       ]
     },
     {
@@ -64,7 +72,7 @@
     {
       "heading": "Metadata sebagai Bagian dari Checklist Sentuhan Akhir Anda",
       "paragraphs": [
-        "Serah terima profesional sering kali: [compress-pdf:kompresi], [watermark-pdf:cap identitas], isi metadata, lindungi dengan [protect-pdf:enkripsi].",
+        "Serah terima profesional sering kali: [compress-pdf:kompresi], [watermark-pdf:cap identitas], isi metadata, dan buka kunci file yang dilindungi kata sandi dengan [unlock-pdf:Buka Kunci PDF] jika perlu merevisinya.",
         "Setiap langkah berjalan gratis dan privat di browser, memberikan tim jalur finalisasi yang lengkap.",
         "Dari tak terlihat menjadi sempurna — kendali metadata kini menjadi pekerjaan satu menit."
       ]

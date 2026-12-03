@@ -2,7 +2,15 @@
   "slug": "flatten-pdf",
   "title": "Bir PDF'i Çevrimiçi Olarak Ücretsiz Nasıl Düzleştirilir: Düzenlemeleri, Formları ve Katmanları Tek Katmana İşleyin",
   "description": "ChooseTools ile bir PDF'i çevrimiçi olarak ücretsiz düzleştirin. Açıklamaları, form alanlarını ve şeffaflık katmanlarını tek bir düz katmana işleyin; böylece formüller, alanlar ve efektler her yerde aynı şekilde görünsün.",
-  "keywords": ["pdf düzleştirme", "pdf çevrimiçi ücretsiz düzleştirme", "pdf form düzleştirme", "pdf düzenlemelerini işleme", "şeffaflık pdf düzleştirme", "pdf'ten katman kaldırma", "pdf düzleştirme aracı"],
+  "keywords": [
+    "pdf düzleştirme",
+    "pdf çevrimiçi ücretsiz düzleştirme",
+    "pdf form düzleştirme",
+    "pdf düzenlemelerini işleme",
+    "şeffaflık pdf düzleştirme",
+    "pdf'ten katman kaldırma",
+    "pdf düzleştirme aracı"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Daha Geniş Bir PDF İş Akışında Ne Zaman Düzleştirmeli",
       "paragraphs": [
-        "Tipik boru hatları sonda düzleştirir: bir formu doldurun, koruyun, ardından kilitli bir arşiv için son sürümü düzleştirin. Burada hem düzenlenemez hem de erişim kontrollü bir dosya için [protect-pdf:PDF şifreleme] ile birleştirin.",
+        "Tipik boru hatları sonda düzleştirir: bir formu doldurun, kalıcı bir arşiv için son sürümü düzleştirin ve geri dönmeniz gerektiğinde parola korumalı kaynağı [unlock-pdf:PDF kilidini aç] ile açın.",
         "Alternatif olarak belgeyi önce [rotate-pdf:döndürme] ve [delete-pdf-pages:sayfa temizliği] ile normalleştirin, en son düzleştirin ve bitmiş eseri [compress-pdf:PDF sıkıştırma] ile sıkıştırın.",
         "Süitin tamamı aynı yüklemesiz gizlilik modelini paylaşır; baştan sona adımları güvenle zincirlemenizi sağlar.",
         "Ardışık her araç zaten yerel olan dosya üzerinde çalışır; böylece uzun bir boru hattı bile ağ üzerinde sıfır bayt hareket ettirir."

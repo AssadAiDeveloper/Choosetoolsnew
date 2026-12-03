@@ -107,6 +107,30 @@ for (const c of CASES) {
   check(touchesBox, `${c.label}: scales up to touch the margin box`);
 }
 
+// --- explicit 4000x3000 A4 case ---------------------------------------------
+{
+  const { pageW, pageH, image } = resolvePage({
+    size: "a4",
+    orientation: "portrait",
+    imgW: 4000,
+    imgH: 3000,
+    marginPt: 18,
+  });
+  const expected = pageSizePt("a4", "portrait");
+  check(nearPair([pageW, pageH], expected), "4000x3000: page stays A4 portrait");
+  check(near(image.x, 18) && image.y > 18, "4000x3000: image starts inside the margin");
+  check(
+    near(image.width, expected[0] - 36, 0.01) && image.height < expected[1] - 36,
+    "4000x3000: wide image fills the A4 width without cropping",
+  );
+  check(near(image.width / image.height, 4000 / 3000, 0.001), "4000x3000: aspect ratio is preserved");
+  check(
+    near(image.x + image.width, pageW - 18, 0.01) &&
+      near(image.y, pageH - image.y - image.height, 0.01),
+    "4000x3000: image is centred on A4",
+  );
+}
+
 // --- placeImage edge cases --------------------------------------------------
 {
   const box = placeImage(100, 100, 100, 100, 1000);
@@ -137,6 +161,10 @@ for (const file of ["JpgToPdf.tsx", "PngToPdf.tsx", "ImagesToPdf.tsx"]) {
   check(/resolvePage\(/.test(src), `${file} resolves pages with resolvePage()`);
   check(/pxToPt\(/.test(src), `${file} converts the margin with pxToPt()`);
   check(/<ImagePdfOptions/.test(src), `${file} renders the shared page-size control`);
+  check(
+    /useState<ImagePdfPageSize>\("a4"\)/.test(src),
+    `${file} defaults to A4 (not the image's pixel size)`,
+  );
 }
 
 // --- the six labels exist in every locale -----------------------------------

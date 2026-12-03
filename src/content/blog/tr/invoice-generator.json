@@ -2,7 +2,15 @@
   "slug": "invoice-generator",
   "title": "Fatura Oluşturucu: Çevrimiçi Ücretsiz Profesyonel Fatura Oluşturun",
   "description": "Kalemler, vergiler ve toplamlarla profesyonel faturalar oluşturmak için ücretsiz fatura oluşturucu; PDF olarak doğrudan tarayıcınızda indirilebilir. Kayıt yok, yükleme yok, tamamen gizli.",
-  "keywords": ["fatura oluşturucu", "çevrimiçi ücretsiz fatura oluşturma", "fatura hazırlayıcı", "ücretsiz fatura şablonu", "fatura hazırlama", "pdf fatura oluşturucu", "serbest çalışan faturası"],
+  "keywords": [
+    "fatura oluşturucu",
+    "çevrimiçi ücretsiz fatura oluşturma",
+    "fatura hazırlayıcı",
+    "ücretsiz fatura şablonu",
+    "fatura hazırlama",
+    "pdf fatura oluşturucu",
+    "serbest çalışan faturası"
+  ],
   "readingTime": 9,
   "sections": [
     {
@@ -88,7 +96,7 @@
     {
       "heading": "Belge Paketi İçinde Fatura İş Akışı",
       "paragraphs": [
-        "Dışa aktarın, ardından e-posta için [compress-pdf:sıkıştırın], gizlilik için [protect-pdf:şifreleyin] veya muhasebe için [pdf-to-text:metin çıkarın].",
+        "Dışa aktarın, ardından e-posta için [compress-pdf:sıkıştırın], düzenlemeniz gerektiğinde parola korumalı belgeyi [unlock-pdf:PDF kilidini aç] ile açın veya muhasebe için [pdf-to-text:metin çıkarın].",
         "Tüm araç seti ücretsizdir ve tarayıcı tabanlıdır; faturalama ve arşivleme döngüsünün tamamını kapsar.",
         "Tamamlanan işten ödenen faturaya, sorunsuz ve gizli şekilde."
       ]

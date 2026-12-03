@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "PDF Sayfalarını Çevrimiçi Olarak Ücretsiz Nasıl Düzenlenir: Tek Araçla Bir PDF'i Sıralayın, Döndürün ve Temizleyin",
   "description": "ChooseTools ile PDF sayfalarını çevrimiçi olarak ücretsiz düzenleyin. Sayfaları pano-benzeri tek bir araçtan sıralayın, döndürün, silin ve yeniden düzenleyin; hepsi tarayıcınızda ve tam gizlilikle.",
-  "keywords": ["pdf sayfalarını düzenleme", "pdf çevrimiçi ücretsiz düzenleme", "pdf sayfalarını yönetme", "pdf sayfalarını çevrimiçi sıralama", "pdf sayfa yöneticisi", "pdf dosyasını düzenleme", "pdf sayfalarını yeniden düzenleme ve silme"],
+  "keywords": [
+    "pdf sayfalarını düzenleme",
+    "pdf çevrimiçi ücretsiz düzenleme",
+    "pdf sayfalarını yönetme",
+    "pdf sayfalarını çevrimiçi sıralama",
+    "pdf sayfa yöneticisi",
+    "pdf dosyasını düzenleme",
+    "pdf sayfalarını yeniden düzenleme ve silme"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Nihai Ürünü Oluşturun: Düzenlenmiş Sayfalardan Teslim Edilen Dosyaya",
       "paragraphs": [
-        "Sayfalar yerine oturduğunda son birleştirme adımı size aittir. Ek materyali [merge-pdf:PDF birleştirme] ile ekleyin, sonucu [protect-pdf:PDF şifreleme] ile güvenliğe alın ve gömülü özel verileri [pdf-metadata:meta verileri temizleme] ile çıkarın.",
+        "Sayfalar yerine oturduğunda son birleştirme adımı size aittir. Ek materyali [merge-pdf:PDF birleştirme] ile ekleyin, düzenlemeniz gerekiyorsa parola korumalı kaynağı [unlock-pdf:PDF kilidini aç] ile açın ve gömülü özel verileri [pdf-metadata:meta verileri temizleme] ile çıkarın.",
         "Bu boru hattının her aşaması da yerel olarak çalışır; gizlilik garantisini baştan sona korur.",
         "Özet: ücretsiz, tarayıcı içi sayfa düzenlemeyle başına buyruk bir sayfa yığınını profesyonel, paylaşıma hazır bir PDF'e dönüştürmek artık çok araçlı bir angarya değil, dakikalar süren bir rutindir.",
         "Belge ne olursa olsun — ihale, tez, dosya veya yıllık rapor — düzenlenmiş sonuç, arkasındaki işi temsil etmeye hazırdır."

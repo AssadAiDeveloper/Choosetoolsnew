@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "Hoe u gratis online PDF-pagina's organiseert: sorteer, roteer en maak een PDF schoon in één tool",
   "description": "Organiseer gratis online PDF-pagina's met ChooseTools. Sorteer, roteer, verwijder en herschik pagina's vanuit één dashboardachtige tool, allemaal in uw browser met volledige privacy.",
-  "keywords": ["pdf-pagina's organiseren", "pdf online gratis organiseren", "pdf-pagina's beheren", "pdf-pagina's online sorteren", "pdf-paginabeheer", "pdf-bestand organiseren", "pdf-pagina's herschikken en verwijderen"],
+  "keywords": [
+    "pdf-pagina's organiseren",
+    "pdf online gratis organiseren",
+    "pdf-pagina's beheren",
+    "pdf-pagina's online sorteren",
+    "pdf-paginabeheer",
+    "pdf-bestand organiseren",
+    "pdf-pagina's herschikken en verwijderen"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Bouw het eindproduct: van georganiseerde pagina's tot geleverd bestand",
       "paragraphs": [
-        "Zodra de pagina's op hun plaats staan, is de laatste assemblagestap aan u. Voeg aanvullend materiaal samen met [merge-pdf:PDF samenvoegen], beveilig het resultaat met [protect-pdf:PDF-codering] en strip ingebedde privégegevens met [pdf-metadata:metagegevens opschonen].",
+        "Zodra de pagina's op hun plaats staan, is de laatste assemblagestap aan u. Voeg aanvullend materiaal samen met [merge-pdf:PDF samenvoegen], ontgrendel een beveiligde bron met [unlock-pdf:PDF ontgrendelen] als u die wilt herzien en strip ingebedde privégegevens met [pdf-metadata:metagegevens opschonen].",
         "Elke fase van die pijplijn draait ook lokaal, waardoor de privacygarantie van begin tot eind behouden blijft.",
         "De conclusie: met gratis pagingorganisatie in de browser is het omvormen van een onhandelbare stapel pagina's tot een professioneel, deelbaar PDF nu een routine van enkele minuten in plaats van een karwei met meerdere tools.",
         "Welk document het ook is — aanbesteding, scriptie, dossier of jaarverslag — het georganiseerde resultaat is klaar om het werk erachter te vertegenwoordigen."

@@ -2,7 +2,15 @@
   "slug": "organize-pdf",
   "title": "Cómo Organizar Páginas de PDF Online Gratis: Ordena, Rota y Limpia un PDF en Una Sola Herramienta",
   "description": "Organiza páginas de PDF online gratis con ChooseTools. Ordena, rota, elimina y reorganiza páginas desde una herramienta tipo panel de control, todo en tu navegador con total privacidad.",
-  "keywords": ["organizar páginas de pdf", "organizar pdf online gratis", "gestionar páginas de pdf", "ordenar páginas de pdf online", "administrador de páginas pdf", "organizar archivo pdf", "reorganizar y eliminar páginas pdf"],
+  "keywords": [
+    "organizar páginas de pdf",
+    "organizar pdf online gratis",
+    "gestionar páginas de pdf",
+    "ordenar páginas de pdf online",
+    "administrador de páginas pdf",
+    "organizar archivo pdf",
+    "reorganizar y eliminar páginas pdf"
+  ],
   "readingTime": 7,
   "sections": [
     {
@@ -53,7 +61,7 @@
     {
       "heading": "Construye el Producto Final: De Páginas Organizadas a Archivo Entregado",
       "paragraphs": [
-        "Una vez que las páginas están en su lugar, tú controlas el paso final de ensamblaje. Fusiona material adicional con [merge-pdf:fusionar PDF], asegura el resultado con [protect-pdf:cifrado de PDF] y elimina datos privados incrustados con [pdf-metadata:limpiar metadatos].",
+        "Una vez que las páginas están en su lugar, tú controlas el paso final de ensamblaje. Fusiona material adicional con [merge-pdf:fusionar PDF], desbloquea una fuente protegida con contraseña con [unlock-pdf:Desbloquear PDF] si necesitas revisarla y elimina datos privados incrustados con [pdf-metadata:limpiar metadatos].",
         "Cada etapa de esa cadena también se ejecuta localmente, preservando la garantía de privacidad de principio a fin.",
         "La conclusión: con la organización de páginas gratuita en el navegador, convertir un montón desordenado de páginas en un PDF profesional y listo para compartir es ahora una rutina de minutos en lugar de una tarea de múltiples herramientas.",
         "Sea cual sea el documento — licitación, tesis, dossier o informe anual — el resultado organizado está listo para representar el trabajo que hay detrás."
